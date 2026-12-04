@@ -506,6 +506,9 @@ modification/new_main_caliber_cannons/desc;Replacing the gun liner reduces fire 
 modification/ship_mortar;Mortar
 modification/ship_mortar/desc;Allows the installation and use of a mortar.
 ;
+modification/ship_main_deguassing;Degaussing Coils
+modification/ship_main_degaussing/desc;Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.
+;
 ;
 ;
 <AAM Mods>;
