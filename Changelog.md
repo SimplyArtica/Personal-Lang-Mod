@@ -16,7 +16,8 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- 
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
-	- 
+	- Qiqihar → Yínchuān
+	- Type 054A → Zhōushān
 
  
  - ### Weaponry:
