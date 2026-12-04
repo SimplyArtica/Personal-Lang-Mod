@@ -1225,17 +1225,17 @@ f-4j_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
 F-4J-34-MC Phantom II";
 f-4j_1;F-4J;
 f-4j_2;F-4;
-fa_18a_shop;F/A-18A-18;
+fa_18a_shop;FA-18A-18;
 fa_18a_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-F/A-18A-18-MC Hornet";
-fa_18a_1;F/A-18A;
-fa_18a_2;F/A-18;
-fa_18c_late_shop;F/A-18C-48;
+FA-18A-18-MC Hornet";
+fa_18a_1;FA-18A;
+fa_18a_2;FA-18;
+fa_18c_late_shop;FA-18C-48;
 fa_18c_late_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-F/A-18C-48-MC Hornet
+FA-18C-48-MC Hornet
 <color=#c0c0c0>Lot 18</color>";
-fa_18c_late_1;F/A-18C;
-fa_18c_late_2;F/A-18;
+fa_18c_late_1;FA-18C;
+fa_18c_late_2;FA-18;
 f_14a_early_shop;F-14A-65;
 f_14a_early_0;"<color=#87a4f5>Grumman Aerospace Corporation</color>
 F-14A-65-GR Tomcat";
@@ -1251,11 +1251,11 @@ f_14d_vf_11_0;"<color=#87a4f5>Grumman Aerospace Corporation</color>
 F-14D-165-GR Tomcat";
 f_14d_vf_11_1;F-14D;
 f_14d_vf_11_2;F-14;
-fa_18e_block_2_shop;F/A-18E-2;
+fa_18e_block_2_shop;FA-18E-2;
 fa_18e_block_2_0;"<color=#87a4f5>Boeing Defense, Space & Security</color>
-F/A-18E-2-MC Super Hornet";
-fa_18e_block_2_1;F/A-18E;
-fa_18e_block_2_2;F/A-18;
+FA-18E-2-MC Super Hornet";
+fa_18e_block_2_1;FA-18E;
+fa_18e_block_2_2;FA-18;
 os2u_1_shop;OS2U-1;
 os2u_1_0;"<color=#87a4f5>Chance Vought</color>
 OS2U-1 Kingfisher";
@@ -1743,12 +1743,14 @@ f4d_1_1;F4D-1;
 f4d_1_2;F4D;
 f-5c_shop;F-5C-20;
 f-5c_0;"<color=#87a4f5>Northrop Corporation</color>
-F-5C-20-NO Freedom Fighter";
+F-5C-20-NO Freedom Fighter
+<color=#c0c0c0>With AN/ALE-40</color>";
 f-5c_1;F-5C;
 f-5c_2;F-5;
 f-5a_shop;YF-5A;
 f-5a_0;"<color=#87a4f5>Northrop Corporation</color>
-YF-5A-NO Freedom Fighter";
+YF-5A-NO Freedom Fighter
+<color=#c0c0c0>With AN/ALE-40</color>";
 f-5a_1;YF-5A;
 f-5a_2;YF-5;
 a_6e_tram_shop;A-6E (WCSI);
@@ -1838,12 +1840,12 @@ F-117A-1-LO Nighthawk
 <color=#c0c0c0>Offensive Capability Improvement Program II</color>";
 f_117_1;F-117A;
 f_117a_2;F-117;
-fa_18c_early_shop;F/A-18C-30;
+fa_18c_early_shop;FA-18C-30;
 fa_18c_early_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-F/A-18C-30-MC Hornet
+FA-18C-30-MC Hornet
 <color=#c0c0c0>Lot 12</color>";
-fa_18c_early_1;F/A-18C;
-fa_18c_early_2;F/A-18;
+fa_18c_early_1;FA-18C;
+fa_18c_early_2;FA-18;
 f_14d_shop;F-14D-160;
 f_14d_0;"<color=#87a4f5>Grumman Aerospace Corporation</color>
 F-14D-160-GR Tomcat";
@@ -1865,12 +1867,12 @@ B-52H-140-BW Stratofortress
 <color=#c0c0c0>Modification 1979</color>";
 b_52h_1;B-52H;
 b_52h_2;B-52;
-fa_18d_late_shop;F/A-18D-52;
+fa_18d_late_shop;FA-18D-52;
 fa_18d_late_0;"<color=#87a4f5>Boeing Military Aircraft Company</color>
-F/A-18D-52-MC Hornet
+FA-18D-52-MC Hornet
 <color=#c0c0c0>Lot 20</color>";
-fa_18d_late_1;F/A-18D;
-fa_18d_late_2;F/A-18;
+fa_18d_late_1;FA-18D;
+fa_18d_late_2;FA-18;
 ;;
 ;;
 ;;
@@ -4339,6 +4341,11 @@ germ_sub_type_7_0;"<color=#87a4f5>U-Boot Typ VIIC/41-Klasse</color>
 U 995";
 germ_sub_type_7_1;U 995;
 germ_sub_type_7_2;Type VII Class [SS];
+germ_sub_type_21_shop;U 2540;
+germ_sub_type_21_0;"<color=#87a4f5>U-Boot Typ XXI-Klasse</color>
+U 2540";
+germ_sub_type_21_1;U 2540;
+germ_sub_type_21_2;Type XXI Class [SS];
 germ_destroyer_class1924_iltis_shop;Luchs;
 germ_destroyer_class1924_iltis_0;"<color=#87a4f5>Torpedoboot Typ 1924</color>
 Luchs
@@ -5735,9 +5742,9 @@ yak_141_0;"<color=#87a4f5>Yakovlev Design Bureau | OKB-115</color>
 Yak-41";
 yak_141_1;Yak-41;
 yak_141_2;Yak-41;
-mig_29kr_9_41r_shop;MiG-29Kr;
+mig_29kr_9_41r_shop;MiG-29K;
 mig_29kr_9_41r_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</color>
-MiG-29Kr
+MiG-29K
 <color=#c0c0c0>izdeliye 9-41R</color>";
 mig_29kr_9_41r_1;MiG-29K;
 mig_29kr_9_41r_2;MiG-29;
@@ -5874,12 +5881,12 @@ MiG-29SMT-R
 <color=#c0c0c0>izdeliye 9-19R</color>";
 mig_29smt_9_19_1;MiG-29SM;
 mig_29smt_9_19_2;MiG-29;
-mig_35_shop;MiG-35S;
+mig_35_shop;MiG-35;
 mig_35_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</color>
-MiG-35S
+MiG-35
 <color=#c0c0c0>izdeliye 9-41SR</color>
 <color=#c0c0c0>S radiolokatsionnoy stantsiyey N010AE</color>";
-mig_35_1;MiG-35S;
+mig_35_1;MiG-35;
 mig_35_2;MiG-35;
 i-15_1934_shop;I-15;
 i-15_1934_0;"<color=#87a4f5>Polikarpov Design Bureau</color>
@@ -15006,9 +15013,9 @@ uk_olifant_mk_1a_shop;Olifant Mk.1A;
 uk_olifant_mk_1a_0;Olifant Mk.1A;
 uk_olifant_mk_1a_1;Olifant Mk.1A;
 uk_olifant_mk_1a_2;Main Battle Tank;
-uk_badger_shop;Badger;
-uk_badger_0;Badger Infantry Combat Vehicle;
-uk_badger_1;Badger;
+uk_badger_shop;Badger FSV;
+uk_badger_0;Badger Fire Support Variant;
+uk_badger_1;Badger FSV;
 uk_badger_2;Infantry Fighting Vehicle;
 uk_rooikat_mttd_shop;MTTD;
 uk_rooikat_mttd_0;Rooikat Medium Turret Technology Demonstrator;
@@ -16064,7 +16071,8 @@ f-84g_thailand_1;⚌F-84G;
 f-84g_thailand_2;⚌F-84;
 f-5a_thailand_shop;⚌F-5A;
 f-5a_thailand_0;"<color=#87a4f5>Northrop Corporation</color>
-⚌F-5A Freedom Fighter";
+⚌F-5A Freedom Fighter
+<color=#c0c0c0>With AN/ALE-40</color>";
 f-5a_thailand_1;⚌F-5A;
 f-5a_thailand_2;⚌F-5;
 f-5e_fcu_thailand_shop;⚌F-5T (1988);
@@ -16601,7 +16609,8 @@ f-104g_china_1;☀F-104G;
 f-104g_china_2;☀F-104;
 f-5a_china_shop;☀F-5A-25;
 f-5a_china_0;"<color=#87a4f5>Northrop Corporation</color>
-☀F-5A-25-NO Freedom Fighter";
+☀F-5A-25-NO Freedom Fighter
+<color=#c0c0c0>With AN/ALE-40</color>";
 f-5a_china_1;☀F-5A;
 f-5a_china_2;☀F-5;
 f-5e_aidc_shop;☀F-5E;
@@ -18180,14 +18189,15 @@ HMS Ark Royal (R09)";
 uk_aircraftcarrier_ark_royal_ai_1;Ark Royal;
 uk_aircraftcarrier_ark_royal_ai_2;Audacious Class [CV];
 ;;
-cn_frigate_type054a_shop;Type 054A;
-cn_frigate_type054a_0;Type 054A;
-cn_frigate_type054a_1;Type 054;
+cn_frigate_type054a_shop;Zhōushān;
+cn_frigate_type054a_0;;"<color=#87a4f5>054A xíng qū zhú jiàn</color>
+Zhōushānān (529)";
+cn_frigate_type054a_1;Zhōushān;
 cn_frigate_type054a_2;Type 054A Class [FF];
-cn_destroyer_type052d_shop;Qiqihar;
+cn_destroyer_type052d_shop;Yínchuān;
 cn_destroyer_type052d_0;"<color=#87a4f5>052D xíng qū zhú jiàn</color>
-Qiqihar (121)";
-cn_destroyer_type052d_1;Qiqihar;
+Yínchuān (175)";
+cn_destroyer_type052d_1;Yínchuān;
 cn_destroyer_type052d_2;Type 052D Class [DDG];
 cn_aircraftcarrier_fujian_ai_0;"<color=#87a4f5>003 xíng qū zhú jiàn</color>
 Fujian (18)";

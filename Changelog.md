@@ -4,6 +4,36 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 
 
 
+## **2.3.0.0**
+
+ - ### Vehicle Changes:
+
+	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
+		- USS Juneau → Juneau
+		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
+		- Leopard A3A1 → KPz Leopard 1 A3A1
+		- J-35 → J35
+		- 
+	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
+	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
+	- 
+
+ 
+ - ### Weaponry:
+
+	- Added the various depth charge bombs from the Submarine test event.
+	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
+	- Reworked all of the us guided missile stat cards.
+	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
+
+
+ - ### Fixes:
+	
+	- Fixed string for FS Mk. 3 APFSDS.
+	- Fixed typo in one of the M117 bombs.
+
+
+
 ## **2.2.0.2**
 
  - ### Vehicle Changes:
