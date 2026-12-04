@@ -571,99 +571,99 @@ explosiveType/dpx_6;DPX-6
 <AAM>;
 ;
 weapons/us_aim4a_falcon/short;AIM-4A
-weapons/us_aim4a_falcon;Guided Missile, Air to Air, AIM-4A Falcon
+weapons/us_aim4a_falcon;Guided Missile, Intercept-Aerial, AIM-4A Falcon
 weapons/us_aim4d_falcon/short;AIM-4D
-weapons/us_aim4d_falcon;Guided Missile, Air to Air, AIM-4D Falcon
+weapons/us_aim4d_falcon;Guided Missile, Intercept-Aerial, AIM-4D Falcon
 weapons/us_aim4f_falcon/short;AIM-4F
-weapons/us_aim4f_falcon;Guided Missile, Air to Air, AIM-4F Super Falcon
+weapons/us_aim4f_falcon;Guided Missile, Intercept-Aerial, AIM-4F Falcon
 weapons/us_aim4g_falcon/short;AIM-4G
-weapons/us_aim4g_falcon;Guided Missile, Air to Air, AIM-4G Super Falcon
+weapons/us_aim4g_falcon;Guided Missile, Intercept-Aerial, AIM-4G Falcon
 weapons/us_aim7c_sparrow/short;AIM-7C
-weapons/us_aim7c_sparrow;Guided Missile, Air to Air, AIM-7C Sparrow
+weapons/us_aim7c_sparrow;Guided Missile, Intercept-Aerial, AIM-7C Sparrow
 weapons/us_aim7d_sparrow/short;AIM-7D
-weapons/us_aim7d_sparrow;Guided Missile, Air to Air, AIM-7D Sparrow
+weapons/us_aim7d_sparrow;Guided Missile, Intercept-Aerial, AIM-7D Sparrow
 weapons/us_aim7e_sparrow/short;AIM-7E
-weapons/us_aim7e_sparrow;Guided Missile, Air to Air, AIM-7E Sparrow
+weapons/us_aim7e_sparrow;Guided Missile, Intercept-Aerial, AIM-7E Sparrow
 weapons/us_aim7e2_dogfight_sparrow/short;AIM-7E-2
-weapons/us_aim7e2_dogfight_sparrow;Guided Missile, Air to Air, AIM-7E-2 Sparrow
+weapons/us_aim7e2_dogfight_sparrow;Guided Missile, Intercept-Aerial, AIM-7E-2 Sparrow
 weapons/us_aim7f_sparrow/short;AIM-7F
-weapons/us_aim7f_sparrow;Guided Missile, Air to Air, AIM-7F Sparrow
+weapons/us_aim7f_sparrow;Guided Missile, Intercept-Aerial, AIM-7F Sparrow
 weapons/us_aim7f_sparrow_f_14/short;AIM-7F
-weapons/us_aim7f_sparrow_f_14;Guided Missile, Air to Air, AIM-7F Sparrow
+weapons/us_aim7f_sparrow_f_14;Guided Missile, Intercept-Aerial, AIM-7F Sparrow
 weapons/us_aim7f_sparrow_fa_18/short;AIM-7F
-weapons/us_aim7f_sparrow_fa_18;Guided Missile, Air to Air, AIM-7F Sparrow
+weapons/us_aim7f_sparrow_fa_18;Guided Missile, Intercept-Aerial, AIM-7F Sparrow
 weapons/us_aim7m_sparrow/short;AIM-7M
-weapons/us_aim7m_sparrow;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_14/short;AIM-7M
-weapons/us_aim7m_sparrow_f_14;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_14;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_15/short;AIM-7M
-weapons/us_aim7m_sparrow_f_15;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_16/short;AIM-7M
-weapons/us_aim7m_sparrow_f_16;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_16;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_fa_18/short;AIM-7M
-weapons/us_aim7m_sparrow_fa_18;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_fa_18;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7p_sparrow_fa_18/short;AIM-7P-2
-weapons/us_aim7p_sparrow_fa_18;Guided Missile, Air to Air, AIM-7P-2 Sparrow
+weapons/us_aim7p_sparrow_fa_18;Guided Missile, Intercept-Aerial, AIM-7P-2 Sparrow
 weapons/us_aim9b_sidewinder/short;AIM-9B
-weapons/us_aim9b_sidewinder;Guided Missile, Air to Air, AIM-9B Sidewinder
+weapons/us_aim9b_sidewinder;Guided Missile, Intercept-Aerial, AIM-9B Sidewinder
 weapons/us_aim9c_sidewinder/short;AIM-9C
-weapons/us_aim9c_sidewinder;Guided Missile, Air to Air, AIM-9C Sidewinder
+weapons/us_aim9c_sidewinder;Guided Missile, Intercept-Aerial, AIM-9C Sidewinder
 weapons/us_aim9d_sidewinder/short;AIM-9D
-weapons/us_aim9d_sidewinder;Guided Missile, Air to Air, AIM-9D Sidewinder
+weapons/us_aim9d_sidewinder;Guided Missile, Intercept-Aerial, AIM-9D Sidewinder
 weapons/us_aim9e_sidewinder/short;AIM-9E
-weapons/us_aim9e_sidewinder;Guided Missile, Air to Air, AIM-9E Sidewinder
+weapons/us_aim9e_sidewinder;Guided Missile, Intercept-Aerial, AIM-9E Sidewinder
 weapons/us_aim9b_fgw_2_sidewinder/short;AIM-9F
-weapons/us_aim9b_fgw_2_sidewinder;Guided Missile, Air to Air, AIM-9F Sidewinder
+weapons/us_aim9b_fgw_2_sidewinder;Guided Missile, Intercept-Aerial, AIM-9F Sidewinder
 weapons/us_aim9g_sidewinder/short;AIM-9G
-weapons/us_aim9g_sidewinder;Guided Missile, Air to Air, AIM-9G Sidewinder
+weapons/us_aim9g_sidewinder;Guided Missile, Intercept-Aerial, AIM-9G Sidewinder
 weapons/us_aim9h_sidewinder/short;AIM-9H
-weapons/us_aim9h_sidewinder;Guided Missile, Air to Air, AIM-9H Sidewinder
+weapons/us_aim9h_sidewinder;Guided Missile, Intercept-Aerial, AIM-9H Sidewinder
 weapons/us_aim9j_sidewinder/short;AIM-9J
-weapons/us_aim9j_sidewinder;Guided Missile, Air to Air, AIM-9J Sidewinder
+weapons/us_aim9j_sidewinder;Guided Missile, Intercept-Aerial, AIM-9J Sidewinder
 weapons/us_aim9l_sidewinder/short;AIM-9L
-weapons/us_aim9l_sidewinder;Guided Missile, Air to Air, AIM-9L Sidewinder
+weapons/us_aim9l_sidewinder;Guided Missile, Intercept-Aerial, AIM-9L Sidewinder
 weapons/us_aim9l_sidewinder_bol_pod/short;AIM-9L
-weapons/us_aim9l_sidewinder_bol_pod;Guided Missile, Air to Air, AIM-9L Sidewinder
+weapons/us_aim9l_sidewinder_bol_pod;Guided Missile, Intercept-Aerial, AIM-9L Sidewinder
 weapons/us_aim9l_i_sidewinder/short;AIM-9L/I
-weapons/us_aim9l_i_sidewinder;Guided Missile, Air to Air, AIM-9L/I Sidewinder
+weapons/us_aim9l_i_sidewinder;Guided Missile, Intercept-Aerial, AIM-9L/I Sidewinder
 weapons/us_aim9l_i_1_sidewinder/short;AIM-9L/I-1
-weapons/us_aim9l_i_1_sidewinder;Guided Missile, Air to Air, AIM-9L/I-1 Sidewinder
+weapons/us_aim9l_i_1_sidewinder;Guided Missile, Intercept-Aerial, AIM-9L/I-1 Sidewinder
 weapons/us_aim9m_sidewinder/short;AIM-9M-4
-weapons/us_aim9m_sidewinder;Guided Missile, Air to Air, AIM-9M-4 Sidewinder
+weapons/us_aim9m_sidewinder;Guided Missile, Intercept-Aerial, AIM-9M-4 Sidewinder
 weapons/us_aim9m_sidewinder_bol_pod/short;AIM-9M-4
-weapons/us_aim9m_sidewinder_bol_pod;Guided Missile, Air to Air, AIM-9M-4 Sidewinder
+weapons/us_aim9m_sidewinder_bol_pod;Guided Missile, Intercept-Aerial, AIM-9M-4 Sidewinder
 weapons/us_aim9n_sidewinder/short;AIM-9N
-weapons/us_aim9n_sidewinder;Guided Missile, Air to Air, AIM-9N Sidewinder
+weapons/us_aim9n_sidewinder;Guided Missile, Intercept-Aerial, AIM-9N Sidewinder
 weapons/us_aim9p_sidewinder/short;AIM-9P-1
-weapons/us_aim9p_sidewinder;Guided Missile, Air to Air, AIM-9P-1 Sidewinder
+weapons/us_aim9p_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-1 Sidewinder
 weapons/us_aim9p4_sidewinder/short;AIM-9P-4
-weapons/us_aim9p4_sidewinder;Guided Missile, Air to Air, AIM-9P-4 Sidewinder
+weapons/us_aim9p4_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
 weapons/us_aim9p5_sidewinder/short;AIM-9P-5
-weapons/us_aim9p5_sidewinder;Guided Missile, Air to Air, AIM-9P-5 Sidewinder
+weapons/us_aim9p5_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-5 Sidewinder
 weapons/us_aim_9x/short;AIM-9X
-weapons/us_aim_9x;Guided Missile, Air to Air, AIM-9X Sidewinder
+weapons/us_aim_9x;Guided Missile, Intercept-Aerial, AIM-9X Sidewinder
 weapons/us_aim_9x_block_2/short;AIM-9X-2
-weapons/us_aim_9x_block_2;Guided Missile, Air to Air, AIM-9X-2 Sidewinder
+weapons/us_aim_9x_block_2;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
 weapons/us_aim_26b/short;AIM-26B
-weapons/us_aim_26b;Guided Missile, Air to Air, AIM-26B Falcon
+weapons/us_aim_26b;Guided Missile, Intercept-Aerial, AIM-26B Falcon
 weapons/us_aim_54a/short;AIM-54A
-weapons/us_aim_54a;Guided Missile, Air to Air, AIM-54A (MK 47) Phoenix
+weapons/us_aim_54a;Guided Missile, Intercept-Aerial, AIM-54A (MK 47) Phoenix
 weapons/us_aim_54c/short;AIM-54C
-weapons/us_aim_54c;Guided Missile, Air to Air, AIM-54C (MK 47) Phoenix
+weapons/us_aim_54c;Guided Missile, Intercept-Aerial, AIM-54C (MK 47) Phoenix
 weapons/us_aim_54c_plus/short;AIM-54C+
-weapons/us_aim_54c_plus;Guided Missile, Air to Air, AIM-54C+ (MK 47) High Power Phoenix
+weapons/us_aim_54c_plus;Guided Missile, Intercept-Aerial, AIM-54C+ (MK 47) High Power Phoenix
 weapons/us_aim_120a/short;AIM-120A
-weapons/us_aim_120a;Guided Missile, Air to Air, AIM-120A AMRAAM
+weapons/us_aim_120a;Guided Missile, Intercept-Aerial, AIM-120A AMRAAM
 weapons/us_aim_120b/short;AIM-120B
-weapons/us_aim_120b;Guided Missile, Air to Air, AIM-120B AMRAAM
+weapons/us_aim_120b;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120b_bol_pod/short;AIM-120B
-weapons/us_aim_120b_bol_pod;Guided Missile, Air to Air, AIM-120B AMRAAM
+weapons/us_aim_120b_bol_pod;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120c_5/short;AIM-120C-5
-weapons/us_aim_120c_5;Guided Missile, Air to Air, AIM-120C-5 AMRAAM
+weapons/us_aim_120c_5;Guided Missile, Intercept-Aerial, AIM-120C-5 AMRAAM
 weapons/us_aim_120c_7/short;AIM-120C-7
-weapons/us_aim_120c_7;Guided Missile, Air to Air, AIM-120C-7 AMRAAM
+weapons/us_aim_120c_7;Guided Missile, Intercept-Aerial, AIM-120C-7 AMRAAM
 weapons/us_aim_120d/short;AIM-120D-1
-weapons/us_aim_120d;Guided Missile, Air to Air, AIM-120D-1 AMRAAM
+weapons/us_aim_120d;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
 weapons/us_aim92_stinger/short;ATAS
 weapons/us_aim92_stinger;Air-to-air Stinger
 weapons/us_aim92_stinger_left/short;ATAS
@@ -675,7 +675,7 @@ weapons/us_aim92_stinger_atas_tiger;Air-to-air Stinger
 weapons/ir_sedjil/short;Sajīl
 weapons/ir_sedjil;AIM-23C Sajīl
 weapons/ir_fakour_90/short;Fakūr-90
-weapons/ir_fakour_90;AIM-23B Fakūr-90
+weapons/ir_fakour_90;AIM-F90 Fakūr-90
 ;
 weapons/sws_flz_lwf_63/short;Flz.Lwf. LL 63
 weapons/sws_flz_lwf_63;Flugzeug Lenkwaffe Luft-Luft 63 SIWA
@@ -879,61 +879,61 @@ weapons/il_derby;Derby
 <Default AAM>;
 ;
 weapons/us_aim4f_falcon_default/short;AIM-4F
-weapons/us_aim4f_falcon_default;Guided Missile, Air to Air, AIM-4F Super Falcon
+weapons/us_aim4f_falcon_default;Guided Missile, Intercept-Aerial, AIM-4F Super Falcon
 weapons/us_aim4g_falcon_default/short;AIM-4G
-weapons/us_aim4g_falcon_default;Guided Missile, Air to Air, AIM-4G Super Falcon
+weapons/us_aim4g_falcon_default;Guided Missile, Intercept-Aerial, AIM-4G Super Falcon
 weapons/us_aim7f_sparrow_default/short;AIM-7F
-weapons/us_aim7f_sparrow_default;Guided Missile, Air to Air, AIM-7F Sparrow
+weapons/us_aim7f_sparrow_default;Guided Missile, Intercept-Aerial, AIM-7F Sparrow
 weapons/us_aim7m_sparrow_default/short;AIM-7M
-weapons/us_aim7m_sparrow_default;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_default;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_15_default/short;AIM-7M
-weapons/us_aim7m_sparrow_f_15_default;Guided Missile, Air to Air, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15_default;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7p_sparrow_fa_18_default/short;AIM-7P-2
-weapons/us_aim7p_sparrow_fa_18_default;Guided Missile, Air to Air, AIM-7P-2 Sparrow
+weapons/us_aim7p_sparrow_fa_18_default;Guided Missile, Intercept-Aerial, AIM-7P-2 Sparrow
 weapons/us_aim9b_sidewinder_default/short;AIM-9B
-weapons/us_aim9b_sidewinder_default;Guided Missile, Air to Air, AIM-9B Sidewinder
+weapons/us_aim9b_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9B Sidewinder
 weapons/us_aim9c_sidewinder_default/short;AIM-9C
-weapons/us_aim9c_sidewinder_default;Guided Missile, Air to Air, AIM-9C Sidewinder
+weapons/us_aim9c_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9C Sidewinder
 weapons/us_aim9d_sidewinder_default/short;AIM-9D
-weapons/us_aim9d_sidewinder_default;Guided Missile, Air to Air, AIM-9D Sidewinder
+weapons/us_aim9d_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9D Sidewinder
 weapons/us_aim9e_sidewinder_default/short;AIM-9E
-weapons/us_aim9e_sidewinder_default;Guided Missile, Air to Air, AIM-9E Sidewinder
+weapons/us_aim9e_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9E Sidewinder
 weapons/us_aim9b_fgw_2_sidewinder_default/short;AIM-9F
-weapons/us_aim9b_fgw_2_sidewinder_default;Guided Missile, Air to Air, AIM-9F Sidewinder
+weapons/us_aim9b_fgw_2_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9F Sidewinder
 weapons/us_aim9g_sidewinder_default/short;AIM-9G
-weapons/us_aim9g_sidewinder_default;Guided Missile, Air to Air, AIM-9G Sidewinder
+weapons/us_aim9g_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9G Sidewinder
 weapons/us_aim9j_sidewinder_default/short;AIM-9J
-weapons/us_aim9j_sidewinder_default;Guided Missile, Air to Air, AIM-9J Sidewinder
+weapons/us_aim9j_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9J Sidewinder
 weapons/us_aim9l_sidewinder_default/short;AIM-9L
-weapons/us_aim9l_sidewinder_default;Guided Missile, Air to Air, AIM-9L Sidewinder
+weapons/us_aim9l_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9L Sidewinder
 weapons/us_aim9l_sidewinder_default_bol_pod/short;AIM-9L
-weapons/us_aim9l_sidewinder_default_bol_pod;Guided Missile, Air to Air, AIM-9L Sidewinder
+weapons/us_aim9l_sidewinder_default_bol_pod;Guided Missile, Intercept-Aerial, AIM-9L Sidewinder
 weapons/us_aim9l_i_sidewinder_default/short;AIM-9L/I
-weapons/us_aim9l_i_sidewinder_default;Guided Missile, Air to Air, AIM-9L/I Sidewinder
+weapons/us_aim9l_i_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9L/I Sidewinder
 weapons/us_aim9l_i_1_sidewinder_default/short;AIM-9L/I-1
-weapons/us_aim9l_i_1_sidewinder_default;Guided Missile, Air to Air, AIM-9L/I-1 Sidewinder
+weapons/us_aim9l_i_1_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9L/I-1 Sidewinder
 weapons/us_aim9m_sidewinder_default/short;AIM-9M-4
-weapons/us_aim9m_sidewinder_default;Guided Missile, Air to Air, AIM-9M-4 Sidewinder
+weapons/us_aim9m_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9M-4 Sidewinder
 weapons/us_aim9m_sidewinder_default_bol_pod/short;AIM-9M-4
-weapons/us_aim9m_sidewinder_default_bol_pod;Guided Missile, Air to Air, AIM-9M-4 Sidewinder
+weapons/us_aim9m_sidewinder_default_bol_pod;Guided Missile, Intercept-Aerial, AIM-9M-4 Sidewinder
 weapons/us_aim9p_sidewinder_default/short;AIM-9P-1
-weapons/us_aim9p_sidewinder_default;Guided Missile, Air to Air, AIM-9P-1 Sidewinder
+weapons/us_aim9p_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-1 Sidewinder
 weapons/us_aim9p4_sidewinder_default/short;AIM-9P-4
-weapons/us_aim9p4_sidewinder_default;Guided Missile, Air to Air, AIM-9P-4 Sidewinder
+weapons/us_aim9p4_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
 weapons/us_aim_54a_default/short;AIM-54A
-weapons/us_aim_54a_default;Guided Missile, Air to Air, AIM-54A (MK 47) Phoenix
+weapons/us_aim_54a_default;Guided Missile, Intercept-Aerial, AIM-54A (MK 47) Phoenix
 weapons/us_aim_54c_default/short;AIM-54C
-weapons/us_aim_54c_default;Guided Missile, Air to Air, AIM-54C (MK 47) Phoenix
+weapons/us_aim_54c_default;Guided Missile, Intercept-Aerial, AIM-54C (MK 47) Phoenix
 weapons/us_aim_54c_plus_default/short;AIM-54C+
-weapons/us_aim_54c_plus_default;Guided Missile, Air to Air, AIM-54C+ (MK 47) High Power Phoenix
+weapons/us_aim_54c_plus_default;Guided Missile, Intercept-Aerial, AIM-54C+ (MK 47) High Power Phoenix
 weapons/us_aim_120a_default/short;AIM-120A
-weapons/us_aim_120a_default;Guided Missile, Air to Air, AIM-120A AMRAAM
+weapons/us_aim_120a_default;Guided Missile, Intercept-Aerial, AIM-120A AMRAAM
 weapons/us_aim_120b_default/short;AIM-120B
-weapons/us_aim_120b_default;Guided Missile, Air to Air, AIM-120B AMRAAM
+weapons/us_aim_120b_default;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120c_5_default/short;AIM-120C-5
-weapons/us_aim_120c_5_default;Guided Missile, Air to Air, AIM-120C-5 AMRAAM
+weapons/us_aim_120c_5_default;Guided Missile, Intercept-Aerial, AIM-120C-5 AMRAAM
 weapons/us_aim_120d_default/short;AIM-120D-1
-weapons/us_aim_120d_default;Guided Missile, Air to Air, AIM-120D-1 AMRAAM
+weapons/us_aim_120d_default;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
 ;
 weapons/de_x4_ruhrstahl/short;X-4
 weapons/de_x4_ruhrstahl;Ruhrstahl X-4
@@ -1061,13 +1061,13 @@ weapons/il_derby_default;Derby
 <AGM>;
 ;
 weapons/us_agm_12b_bullpup/short;AGM-12B
-weapons/us_agm_12b_bullpup;Guided Missile, Air to Ground, AGM-12B Bullpup
+weapons/us_agm_12b_bullpup;Guided Missile, Surface-Attack, AGM-12B Bullpup
 weapons/us_agm_12b_bullpup_heli/short;AGM-12B
-weapons/us_agm_12b_bullpup_heli;Guided Missile, Air to Ground, AGM-12B Bullpup
+weapons/us_agm_12b_bullpup_heli;Guided Missile, Surface-Attack, AGM-12B Bullpup
 weapons/us_agm_12c_bullpup/short;AGM-12C
-weapons/us_agm_12c_bullpup;Guided Missile, Air to Ground, AGM-12C Bullpup
+weapons/us_agm_12c_bullpup;Guided Missile, Surface-Attack, AGM-12C Bullpup
 weapons/us_AGM_22/short;AGM-22
-weapons/us_AGM_22;Guided Missile, Air to Ground, AGM-22
+weapons/us_AGM_22;Guided Missile, Surface-Attack, AGM-22
 weapons/us_agm_62a/short;AGM-62A
 weapons/us_agm_62a;Bomb, Guided, AGM-62A Walleye I
 weapons/us_agm_62a_er/short;AGM-62A ER
@@ -1075,51 +1075,51 @@ weapons/us_agm_62a_er;Bomb, Guided, AGM-62A Walleye I ER
 weapons/us_agm_62a_2_erdl/short;AGM-62B ER/DL
 weapons/us_agm_62a_2_erdl;Bomb, Guided, AGM-62B Walleye II ER/DL
 weapons/us_agm_65a/short;AGM-65A
-weapons/us_agm_65a;Guided Missile, Air to Ground, AGM-65A Maverick
+weapons/us_agm_65a;Guided Missile, Surface-Attack, AGM-65A Maverick
 weapons/us_agm_65b/short;AGM-65B
-weapons/us_agm_65b;Guided Missile, Air to Ground, AGM-65B Maverick
+weapons/us_agm_65b;Guided Missile, Surface-Attack, AGM-65B Maverick
 weapons/us_agm_65d/short;AGM-65D
-weapons/us_agm_65d;Guided Missile, Air to Ground, AGM-65D Maverick
+weapons/us_agm_65d;Guided Missile, Surface-Attack, AGM-65D Maverick
 weapons/us_agm_65e/short;AGM-65E
-weapons/us_agm_65e;Guided Missile, Air to Ground, AGM-65E Maverick
+weapons/us_agm_65e;Guided Missile, Surface-Attack, AGM-65E Maverick
 weapons/us_agm_65e2/short;AGM-65E2
-weapons/us_agm_65e2;Guided Missile, Air to Ground, AGM-65E2 Maverick
+weapons/us_agm_65e2;Guided Missile, Surface-Attack, AGM-65E2 Maverick
 weapons/us_agm_65f/short;AGM-65F
-weapons/us_agm_65f;Guided Missile, Air to Ground, AGM-65F Maverick
+weapons/us_agm_65f;Guided Missile, Surface-Attack, AGM-65F Maverick
 weapons/us_agm_65g/short;AGM-65G
-weapons/us_agm_65g;Guided Missile, Air to Ground, AGM-65G Maverick
+weapons/us_agm_65g;Guided Missile, Surface-Attack, AGM-65G Maverick
 weapons/us_agm_65h/short;AGM-65H
-weapons/us_agm_65h;Guided Missile, Air to Ground, AGM-65H Maverick
+weapons/us_agm_65h;Guided Missile, Surface-Attack, AGM-65H Maverick
 weapons/us_agm_65k/short;AGM-65K
-weapons/us_agm_65k;Guided Missile, Air to Ground, AGM-65K Maverick
+weapons/us_agm_65k;Guided Missile, Surface-Attack, AGM-65K Maverick
 weapons/us_agm_65l/short;AGM-65L
-weapons/us_agm_65l;Guided Missile, Air to Ground, AGM-65L Maverick
+weapons/us_agm_65l;Guided Missile, Surface-Attack, AGM-65L Maverick
 weapons/us_agm_84h_slam_er/short;AGM-84H-1
-weapons/us_agm_84h_slam_er;Guided Missile, Air to Ground, AGM-84H-1 SLAM-ER
+weapons/us_agm_84h_slam_er;Guided Missile, Surface-Attack, AGM-84H-1 SLAM-ER
 weapons/us_hellfire_agm_114_b/short;AGM-114B
-weapons/us_hellfire_agm_114_b;Guided Missile, Air to Ground, AGM-114B Hellfire
+weapons/us_hellfire_agm_114_b;Guided Missile, Surface-Attack, AGM-114B Hellfire
 weapons/us_hellfire_agm_114_c/short;AGM-114C
-weapons/us_hellfire_agm_114_c;Guided Missile, Air to Ground, AGM-114C Hellfire
+weapons/us_hellfire_agm_114_c;Guided Missile, Surface-Attack, AGM-114C Hellfire
 weapons/us_hellfire_agm_114_k/short;AGM-114K
-weapons/us_hellfire_agm_114_k;Guided Missile, Air to Ground, AGM-114K Hellfire II
+weapons/us_hellfire_agm_114_k;Guided Missile, Surface-Attack, AGM-114K Hellfire II
 weapons/us_agm_123/short;AGM-123A
-weapons/us_agm_123;Guided Missile, Air to Ground, AGM-123A Skipper
+weapons/us_agm_123;Guided Missile, Surface-Attack, AGM-123A Skipper
 weapons/us_2000lb_agm_130a/short;AGM-130A
-weapons/us_2000lb_agm_130a;Guided Missile, Air to Ground, AGM-130A
+weapons/us_2000lb_agm_130a;Guided Missile, Surface-Attack, AGM-130A
 weapons/us_2000lb_agm_130a_12/short;AGM-130A-12
-weapons/us_2000lb_agm_130a_12;Guided Missile, Air to Ground, AGM-130A-12
+weapons/us_2000lb_agm_130a_12;Guided Missile, Surface-Attack, AGM-130A-12
 weapons/us_2000lb_agm_130c/short;AGM-130C
-weapons/us_2000lb_agm_130c;Guided Missile, Air to Ground, AGM-130C
+weapons/us_2000lb_agm_130c;Guided Missile, Surface-Attack, AGM-130C
 weapons/us_agm_154a1_jsow/short;AGM-154A-1
 weapons/us_agm_154a1_jsow;Bomb, Guided, AGM-154A-1 JSOW-A1
 weapons/us_agm_179_mr_ir/short;AGM-179D (IR)
-weapons/us_agm_179_mr_ir;Guided Missile, Air to Ground, AGM-179D JAGM-MR (Near Infrared Mode)
+weapons/us_agm_179_mr_ir;Guided Missile, Surface-Attack, AGM-179D JAGM-MR (Near Infrared Mode)
 weapons/us_agm_179_mr_sal/short;AGM-179D (SAL)
-weapons/us_agm_179_mr_sal;Guided Missile, Air to Ground, AGM-179D JAGM-MR (Semi-Active Laser Mode)
+weapons/us_agm_179_mr_sal;Guided Missile, Surface-Attack, AGM-179D JAGM-MR (Semi-Active Laser Mode)
 weapons/us_bgm_71_tow_heli/short;BGM-71C
-weapons/us_bgm_71_tow_heli;Guided Missile, Air to Ground, BGM-71C Improved TOW
+weapons/us_bgm_71_tow_heli;Guided Missile, Surface-Attack, BGM-71C Improved TOW
 weapons/us_bgm_71_tow2_heli/short;BGM-71D
-weapons/us_bgm_71_tow2_heli;Guided Missile, Air to Ground, BGM-71D TOW-2
+weapons/us_bgm_71_tow2_heli;Guided Missile, Surface-Attack, BGM-71D TOW-2
 weapons/us_apkws_m151;AGR-20A Advanced Precision Kill Weapon System
 weapons/us_apkws_m151/short;AGR-20A
 weapons/us_apkws_m282;AGR-20B Advanced Precision Kill Weapon System
@@ -1354,45 +1354,45 @@ weapons/spike_nlos_default;Spike Non Line-of-Sight Mk.4
 <ARM>;
 ;
 weapons/us_agm_45a_1/short;AGM-45A-1
-weapons/us_agm_45a_1;Guided Missile, Air to Ground, AGM-45A-1 Shrike
+weapons/us_agm_45a_1;Guided Missile, Surface-Attack, AGM-45A-1 Shrike
 weapons/us_agm_45a_2/short;AGM-45A-2
-weapons/us_agm_45a_2;Guided Missile, Air to Ground, AGM-45A-2 Shrike
+weapons/us_agm_45a_2;Guided Missile, Surface-Attack, AGM-45A-2 Shrike
 weapons/us_agm_45a_3b/short;AGM-45A-3B
-weapons/us_agm_45a_3b;Guided Missile, Air to Ground, AGM-45A-3B Shrike
+weapons/us_agm_45a_3b;Guided Missile, Surface-Attack, AGM-45A-3B Shrike
 weapons/us_agm_45a_4/short;AGM-45A-4
-weapons/us_agm_45a_4;Guided Missile, Air to Ground, AGM-45A-4 Shrike
+weapons/us_agm_45a_4;Guided Missile, Surface-Attack, AGM-45A-4 Shrike
 weapons/us_agm_45a_6/short;AGM-45A-6
-weapons/us_agm_45a_6;Guided Missile, Air to Ground, AGM-45A-6 Shrike
+weapons/us_agm_45a_6;Guided Missile, Surface-Attack, AGM-45A-6 Shrike
 weapons/us_agm_45a_7/short;AGM-45A-7
-weapons/us_agm_45a_7;Guided Missile, Air to Ground, AGM-45A-7 Shrike
+weapons/us_agm_45a_7;Guided Missile, Surface-Attack, AGM-45A-7 Shrike
 weapons/us_agm_45a_9/short;AGM-45A-9
-weapons/us_agm_45a_9;Guided Missile, Air to Ground, AGM-45A-9 Shrike
+weapons/us_agm_45a_9;Guided Missile, Surface-Attack, AGM-45A-9 Shrike
 weapons/us_agm_45a_10/short;AGM-45A-10
-weapons/us_agm_45a_10;Guided Missile, Air to Ground, AGM-45A-10 Shrike
+weapons/us_agm_45a_10;Guided Missile, Surface-Attack, AGM-45A-10 Shrike
 weapons/us_agm_45b_1/short;AGM-45B-1
-weapons/us_agm_45b_1;Guided Missile, Air to Ground, AGM-45B-1 Shrike
+weapons/us_agm_45b_1;Guided Missile, Surface-Attack, AGM-45B-1 Shrike
 weapons/us_agm_45b_2/short;AGM-45B-2
-weapons/us_agm_45b_2;Guided Missile, Air to Ground, AGM-45B-2 Shrike
+weapons/us_agm_45b_2;Guided Missile, Surface-Attack, AGM-45B-2 Shrike
 weapons/us_agm_45b_3b/short;AGM-45B-3B
-weapons/us_agm_45b_3b;Guided Missile, Air to Ground, AGM-45B-3B Shrike
+weapons/us_agm_45b_3b;Guided Missile, Surface-Attack, AGM-45B-3B Shrike
 weapons/us_agm_45b_4/short;AGM-45B-4
-weapons/us_agm_45b_4;Guided Missile, Air to Ground, AGM-45B-4 Shrike
+weapons/us_agm_45b_4;Guided Missile, Surface-Attack, AGM-45B-4 Shrike
 weapons/us_agm_45b_6/short;AGM-45B-6
-weapons/us_agm_45b_6;Guided Missile, Air to Ground, AGM-45B-6 Shrike
+weapons/us_agm_45b_6;Guided Missile, Surface-Attack, AGM-45B-6 Shrike
 weapons/us_agm_45b_7/short;AGM-45B-7
-weapons/us_agm_45b_7;Guided Missile, Air to Ground, AGM-45B-7 Shrike
+weapons/us_agm_45b_7;Guided Missile, Surface-Attack, AGM-45B-7 Shrike
 weapons/us_agm_45b_9/short;AGM-45B-9
-weapons/us_agm_45b_9;Guided Missile, Air to Ground, AGM-45B-9 Shrike
+weapons/us_agm_45b_9;Guided Missile, Surface-Attack, AGM-45B-9 Shrike
 weapons/us_agm_45b_10/short;AGM-45B-10
-weapons/us_agm_45b_10;Guided Missile, Air to Ground, AGM-45B-10 Shrike
+weapons/us_agm_45b_10;Guided Missile, Surface-Attack, AGM-45B-10 Shrike
 weapons/us_agm_88a/short;AGM-88A
-weapons/us_agm_88a;Guided Missile, Air to Ground, AGM-88A HARM
+weapons/us_agm_88a;Guided Missile, Surface-Attack, AGM-88A HARM
 weapons/us_agm_88c/short;AGM-88C
-weapons/us_agm_88c;Guided Missile, Air to Ground, AGM-88C HARM
+weapons/us_agm_88c;Guided Missile, Surface-Attack, AGM-88C HARM
 weapons/us_agm_88g/short;AGM-88G
-weapons/us_agm_88g;Guided Missile, Air to Ground, AGM-88G AARGM-ER
+weapons/us_agm_88g;Guided Missile, Surface-Attack, AGM-88G AARGM-ER
 weapons/us_agm_122/short;AGM-122A
-weapons/us_agm_122;Guided Missile, Air to Ground, AGM-122A Sidearm
+weapons/us_agm_122;Guided Missile, Surface-Attack, AGM-122A Sidearm
 ;
 weapons/su_kh_25mp/short;Kh-25MP (PRGS-1VP)
 weapons/su_kh_25mp;Izd.711 | Kh-25MP (PRGS-1VP)
@@ -1460,7 +1460,7 @@ weapons/is_delilah_arm;Delilah (ARM)
 <AShM>;
 ;
 weapons/us_agm_84d/short;AGM-84D-1
-weapons/us_agm_84d;Guided Missile, Air to Ship, AGM-84D-1 Harpoon
+weapons/us_agm_84d;Guided Missile, Surface-Attack, AGM-84D-1 Harpoon
 ;
 weapons/gr_as34_kormoran/short;AS.34
 weapons/gr_as34_kormoran;AS.34 Kormoran
@@ -2434,7 +2434,7 @@ weapons/us_750lb_m117_cone_45;Bomb, 750lb, GP, M117
 weapons/us_750lb_m117_cone_45_japan/short;JM117
 weapons/us_750lb_m117_cone_45_japan;Bomb, 750lb, GP, JM117
 weapons/us_750lb_m117_cone_90/short;M117
-weapons/us_750lb_m117_cone_90;omb, 750lb, GP, M117
+weapons/us_750lb_m117_cone_90;Bomb, 750lb, GP, M117
 weapons/us_1000lb_mk_83_ldgp/short;MK 83
 weapons/us_1000lb_mk_83_ldgp;Bomb, 1000lb, GP, MK 83 MOD 0
 weapons/us_1000lb_mk_83_ldgp_default/short;MK 83
@@ -2446,38 +2446,38 @@ weapons/us_2000lb_mk_84_ldgp_cone_90;Bomb, 2000lb, GP, MK 84 MOD 0
 weapons/us_3000lb_m118/short;M118
 weapons/us_3000lb_m118;Bomb, 3000lb GP, M118
 ;
-weapons/de_sd10a/short;SD 10 C
-weapons/de_sd10a;10 kg SD 10 C
-weapons/de_sc50/short;SC 50 JA
-weapons/de_sc50;50 kg SC 50 JA
-weapons/de_sc50_default/short;SC 50 JA
-weapons/de_sc50_default;50 kg SC 50 JA
-weapons/de_sd50/short;SD 50
-weapons/de_sd50;50 kg SD 50
-weapons/de_sd70/short;SD 70
-weapons/de_sd70;70 kg SD 70
-weapons/de_sc250/short;SC 250 JA
-weapons/de_sc250;250 kg SC 250 JA
-weapons/de_sc250_default/short;SC 250 JA
-weapons/de_sc250_default;250 kg SC 250 JA
-weapons/de_sc250_87/short;SC 250 JA
-weapons/de_sc250_87;250 kg SC 250 JA
+weapons/de_sd10a/short;S.D. 10 C
+weapons/de_sd10a;10 kg S.D. 10 C
+weapons/de_sc50/short;S.C. 50 JA
+weapons/de_sc50;50 kg S.C. 50 JA
+weapons/de_sc50_default/short;S.C. 50 JA
+weapons/de_sc50_default;50 kg S.C. 50 JA
+weapons/de_sd50/short;S.D. 50
+weapons/de_sd50;50 kg S.D. 50
+weapons/de_sd70/short;S.D. 70
+weapons/de_sd70;70 kg S.D. 70
+weapons/de_sc250/short;S.C. 250 B
+weapons/de_sc250;250 kg S.C. 250 B
+weapons/de_sc250_default/short;S.C. 250 B
+weapons/de_sc250_default;250 kg S.C. 250 B
+weapons/de_sc250_87/short;S.C. 250 B
+weapons/de_sc250_87;250 kg S.C. 250 B
 weapons/de_250_matra_25e/short;Type 25E
 weapons/de_250_matra_25e;250 kg Type 25E
-weapons/de_sc_ag300/short;SC AG 300
-weapons/de_sc_ag300;300 kg SC AG
-weapons/de_sc500/short;SC 500 K
-weapons/de_sc500;500 kg SC 500 K
-weapons/de_sc500_87/short;SC 500 K
-weapons/de_sc500_87;500 kg SC 500 K
-weapons/de_sc1000/short;SC 1000 L2
-weapons/de_sc1000;1000 kg SC 1000 L2
-weapons/de_sc1800b/short;SC 1800 B
-weapons/de_sc1800b;1800 kg SC 1800 B
-weapons/de_sb2500/short;SB 2500
-weapons/de_sb2500;2500 kg SB 2500
-weapons/de_sc2500/short;SC 2500
-weapons/de_sc2500;2500 kg SC 2500
+weapons/de_sc_ag300/short;S.C. AG 300
+weapons/de_sc_ag300;300 kg S.C. AG
+weapons/de_sc500/short;S.C. 500 K
+weapons/de_sc500;500 kg S.C. 500 K
+weapons/de_sc500_87/short;S.C. 500 K
+weapons/de_sc500_87;500 kg S.C. 500 K
+weapons/de_sc1000/short;S.C. 1000 L2
+weapons/de_sc1000;1000 kg S.C. 1000 L2
+weapons/de_sc1800b/short;S.C. 1800 B
+weapons/de_sc1800b;1800 kg S.C. 1800 B
+weapons/de_sb2500/short;S.B. 2500
+weapons/de_sb2500;2500 kg S.B. 2500
+weapons/de_sc2500/short;S.C. 2500
+weapons/de_sc2500;2500 kg S.C. 2500
 weapons/sws_50_kg_sprengbombe/short;50 kg Sprengbombe
 weapons/sws_50_kg_sprengbombe;50 kg Sprengbombe
 weapons/sws_200_kg_sprengbombe/short;200 kg Sprengbombe
@@ -2870,29 +2870,37 @@ weapons/us_blu27b/short;BLU-27/B
 weapons/us_blu27b;Bomb, 750lb, Fire, BLU-27/B
 weapons/us_mine_mk13_mod0/short;MK 13 MOD 0
 weapons/us_mine_mk13_mod0;Mine, 1000lb, Aircraft, MK 13 MOD 0
+weapons/us_350lb_db_an_mk44/short;DB AN-MK 44
+weapons/us_350lb_db_an_mk44;Bomb, 350lb, Depth, MK 44
 weapons/us_special_weapon/short;Special Weapon
 weapons/us_special_weapon;Special Weapon
 weapons/us_750lb_m117_air/short;M117 AIR
 weapons/us_750lb_m117_air;Bomb, 750lb, GP, M117 AIR (BSU-93/B)
 ;
-weapons/de_pc500_ap/short;PC 500
-weapons/de_pc500_ap;500 kg PC 500 armor-piercing bomb
-weapons/de_pd500_ap/short;PD 500
-weapons/de_pd500_ap;500 kg PD 500 armor-piercing bomb
-weapons/de_pc500_rs_ap/short;PC 500 RS
-weapons/de_pc500_rs_ap;500 kg PC 500 RS armor-piercing bomb
-weapons/de_pc1000_ap/short;PC 1000
-weapons/de_pc1000_ap;1000 kg PC 1000 RS armor-piercing bomb
-weapons/de_pc1000_rs_ap/short;PC 1000 RS
-weapons/de_pc1000_rs_ap;1000 kg PC 1000 RS armor-piercing bomb
-weapons/de_pc1600_ap/short;PC 1600
-weapons/de_pc1600_ap;1600 kg PC 1600 armor-piercing bomb
-weapons/de_pc1800_rs_ap/short;PC 1800
-weapons/de_pc1800_rs_ap;1800 kg PC 1800 RS armor-piercing bomb
-weapons/de_flam_250/short;C 250
-weapons/de_flam_250;Flam C 250 incendiary bomb
-weapons/de_flam_500/short;C 500
-weapons/de_flam_500;Flam C 500 incendiary bomb
+weapons/de_pc500_ap/short;P.C. 500
+weapons/de_pc500_ap;500 kg P.C. 500 armor-piercing bomb
+weapons/de_pd500_ap/short;P.D. 500
+weapons/de_pd500_ap;500 kg P.D. 500 armor-piercing bomb
+weapons/de_pc500_rs_ap/short;P.C. 500 RS
+weapons/de_pc500_rs_ap;500 kg P.C. 500 RS armor-piercing bomb
+weapons/de_pc1000_ap/short;P.C. 1000
+weapons/de_pc1000_ap;1000 kg P.C. 1000 RS armor-piercing bomb
+weapons/de_pc1000_rs_ap/short;P.C. 1000 RS
+weapons/de_pc1000_rs_ap;1000 kg P.C. 1000 RS armor-piercing bomb
+weapons/de_pc1600_ap/short;P.C. 1600
+weapons/de_pc1600_ap;1600 kg P.C. 1600 armor-piercing bomb
+weapons/de_pc1800_rs_ap/short;P.C. 1800
+weapons/de_pc1800_rs_ap;1800 kg P.C. 1800 RS armor-piercing bomb
+weapons/de_flam_250/short;C. 250
+weapons/de_flam_250;Flam C. 250 incendiary bomb
+weapons/de_flam_500/short;C. 500
+weapons/de_flam_500;Flam C. 500 incendiary bomb
+weapons/de_sc250_ja/short;S.C. 250 JA (Depth)
+weapons/de_sc250_ja;250 kg S.C. 250 JA Depth Charge
+weapons/de_sc250_trialen_wasserbombe/short;S.C. 250 JA
+weapons/de_sc250_trialen_wasserbombe;250 kg S.C. 250 JA Trialen Wasserbombe
+weapons/de_sc250_wasserbombe/short;S.C. 250 JA (WB)
+weapons/de_sc250_wasserbombe;250 kg S.C. 250 JA Wasserbombe
 weapons/sws_400kg_febb_napalmbombe/short;400 kg FeBb Napalmbombe
 weapons/sws_400kg_febb_napalmbombe;400 kg FeBb Napalmbombe incendiary bomb
 weapons/ar_inc_220/short;INC-220
@@ -5386,6 +5394,43 @@ weapons/120mm_arjun_mk1_user_cannon;120-mm ARDE Rifled Tank Gun
 weapons/180mm_FK_2000_rocket_launcher;FK-2000 SAM launcher
 weapons/170mm_tbk_1055_container/short;TBK-1055
 weapons/170mm_tbk_1055_container;TBK-1055 SAM launcher
+weapons/rocket_rim162_essm_block2_naval_rocket_launcher/short;MK 29 MOD 5
+weapons/rocket_rim162_essm_block2_naval_rocket_launcher;Guided Missile Launching System, MK 29 MOD 5
+weapons/us_rim_162_essm_block2/short;RIM-162H
+weapons/us_rim_162_essm_block2;Guided Missile, Intercept-Aerial, RIM-162H Enhanced SeaSparrow Missile Block 2
+us_rim_162_essm_block2;RIM-162H
+weapons/rocket_rim66m_sm2_block_3b_vls_naval_rocket_launcher/short;MK 41 MOD 2
+weapons/rocket_rim66m_sm2_block_3b_vls_naval_rocket_launcher;Vertical Launch System, MK 41 MOD 2
+weapons/us_rim_66m_sm_2/short;RIM-66M-5
+weapons/us_rim_66m_sm_2;Guided Missile, Intercept-Aerial, RIM-66M-5 Standard
+us_rim_66m_sm_2;RIM-66M-5
+weapons/rocket_rim174_sm6_vls_naval_rocket_launcher/short;MK 41 MOD 2
+weapons/rocket_rim174_sm6_vls_naval_rocket_launcher;Vertical Launch System, MK 41 MOD 2
+weapons/us_rim_174_sm_6/short;RIM-174A
+weapons/us_rim_174_sm_6;Guided Missile, Intercept-Aerial, RIM-174A Standard ERAM
+us_rim_174_sm_6;RIM-174A
+weapons/rocket_rim116c_ram_naval_rocket_launcher/short;MK 49 MOD 0
+weapons/rocket_rim116c_ram_naval_rocket_launcher;Guided Missile Launching System, MK 49 MOD 0
+weapons/us_rim_116b/short;RIM-116B
+weapons/us_rim_116b;Guided Missile, Intercept-Aerial, RIM-116B Rolling Airframe Missile
+weapons/us_rim_116c/short;RIM-116C
+weapons/us_rim_116c;Guided Missile, Intercept-Aerial, RIM-116C Rolling Airframe Missile
+us_rim_116c;RIM-116C
+weapons/rocket_hhq9_vls_naval_rocket_launcher/short;HT-1
+weapons/rocket_hhq9_vls_naval_rocket_launcher;HT-1 Shipborne Universal Vertical Launch System
+weapons/cn_hhq_9/short;H/AKD9
+weapons/cn_hhq_9;H/AKD9 Ship-to-Air Missile
+cn_hhq_9;H/AKD9
+weapons/rocket_hhq10_naval_rocket_launcher/short;HHQ-10
+weapons/rocket_hhq10_naval_rocket_launcher;HHQ-10 Ship-to-Air Missile Launcher
+weapons/cn_hhq_10/short;H/AJK10
+weapons/cn_hhq_10;H/AJK10 Ship-to-Air Missile
+cn_hhq_10;H/AJK10
+weapons/rocket_hhq16_vls_naval_rocket_launcher/short;HHQ-16
+weapons/rocket_hhq16_vls_naval_rocket_launcher;HHQ-16 Shipborne Vertical Launch System
+weapons/cn_hhq_16/short;H/AJK16
+weapons/cn_hhq_16;H/AJK16 Ship-to-Air Missile
+cn_hhq_16;H/AJK16
 ;
 ;
 ;
@@ -6706,7 +6751,7 @@ fk_2000_rocket;FK-2000
 920mm_9m723;9M723
 500mm_9m729;9M729
 105mm_fs_mk1;FS Mk. 1
-105mm_fs_mk2;FS MK. 3
+105mm_fs_mk3;FS MK. 3
 ;
 ;
 ;
