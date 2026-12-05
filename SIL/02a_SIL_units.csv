@@ -437,6 +437,11 @@ us_m3_bradley_0;"Cavalry Fighting Vehicle, M3
 <color=#849eb0>General Bradley</color>";
 us_m3_bradley_1;M3 CFV;
 us_m3_bradley_2;Infantry Fighting Vehicle;
+us_m1134_shop;M1134 ATGMV;
+us_m1134_0;"Anti-Tank Guided Missile Vehicle, M1134
+<color=#849eb0>Stryker</color>";
+us_m1134_1;M1134 ATGMV;
+us_m1134_2;Missile Carrier;
 us_m3a3_bradley_shop;M3A3 CFV;
 us_m3a3_bradley_0;"Cavalry Fighting Vehicle, M3A3
 <color=#849eb0>General Bradley</color>";
@@ -738,6 +743,10 @@ us_skink_aa_kit_3rank_0;"▃Skink, Tank, Anti-Aircraft, 20mm, Quad
 <color=#fcba03>«Hell on Wheels»</color>";
 us_skink_aa_kit_3rank_1;▃Skink (Hell);
 us_skink_aa_kit_3rank_2;SPAA;
+us_himag_shop;HIMAG-A;
+us_himag_0;High Mobility/Agility Test Vehicle;
+us_himag_1;HIMAG-A;
+us_himag_2;Light Tank;
 ;;
 ;;
 ;;
@@ -972,6 +981,17 @@ F-16C-52Q-CF Fighting Falcon
 <color=#c0c0c0>Post Block Integration Team</color>";
 f_16c_block_52_aesa_1;F-16C;
 f_16c_block_52_aesa_2;F-16;
+f_35a_shop;F-35A;
+f_35a_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+F-35A-LO Lightning II
+</color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_1;F-35A;
+f_35a_2;F-35;
+p_35a_shop;P-35A;
+p_35a_0;"<color=#87a4f5>Seversky Aircraft Company</color>
+P-35A";
+p_35a_1;P-35A;
+p_35a_2;P-35;
 p-36a_shop;P-36A;
 p-36a_0;"<color=#87a4f5>Curtiss-Wright Corporation</color>
 P-36A Hawk";
@@ -1924,6 +1944,12 @@ us_cruiser_atlanta_class_atlanta_0;"<color=#87a4f5>Atlanta Class Light Cruiser</
 USS Atlanta (CL-51)";
 us_cruiser_atlanta_class_atlanta_1;Atlanta;
 us_cruiser_atlanta_class_atlanta_2;Atlanta Class [CL];
+us_cruiser_juneau_class_shop;Juneau;
+us_cruiser_juneau_class_0;"<color=#87a4f5>Juneau Class Light Cruiser</color>
+USS Juneau (CLAA-119)
+<color=#c0c0c0>1952 Refit</color>";
+us_cruiser_juneau_class_1;Juneau;
+us_cruiser_juneau_class_2;Juneau Class [CL];
 us_cruiser_worcester_class_roanoke_shop;Roanoke;
 us_cruiser_worcester_class_roanoke_0;"<color=#87a4f5>Worcester Class Light Cruiser</color>
 USS Roanoke (CL-145)";
@@ -2092,6 +2118,11 @@ us_battlecruiser_alaska_class_0;"<color=#87a4f5>Alaska Class Large Cruiser</colo
 USS Alaska (CB-1)";
 us_battlecruiser_alaska_class_1;Alaska;
 us_battlecruiser_alaska_class_2;Alaska Class [CB];
+us_sub_cachalot_shop;Cachalot;
+us_sub_cachalot_0;"<color=#87a4f5>Cachalot Class Submarine</color>
+USS Cachalot (SS-170)";
+us_sub_cachalot_1;Cachalot;
+us_sub_cachalot_2;Cachalot Class [SS];
 us_sub_tang_shop;Tang;
 us_sub_tang_0;"<color=#87a4f5>Tang Class Submarine</color>
 USS Tang (SS-563)";
@@ -2332,6 +2363,10 @@ us_pt811_shop;PT-811;
 us_pt811_0;94’ Aluminum Motor Torpedo Boat, PT-811;
 us_pt811_1;PT-811;
 us_pt811_2;Torpedo Boat;
+us_mark6_shop;Mark VI;
+us_mark6_0;Mark VI !! WIP !!;
+us_mark6_1;Mark VI;
+us_mark6_2;Fast Attack Craft;
 us_ashville_class_douglas_shop;Douglas;
 us_ashville_class_douglas_0;Asheville Class Motor Gun Boat, USS Douglas (PGM-100);
 us_ashville_class_douglas_1;Douglas;
@@ -2602,6 +2637,10 @@ germ_leopard_I_shop;KPz Leopard 1;
 germ_leopard_I_0;Panzer, Kampf-, Vollkette mit Kanone 105mm, KPz Leopard 1;
 germ_leopard_I_1;KPz Leopard 1;
 germ_leopard_I_2;Main Battle Tank;
+germ_leopard_1a3_shop;KPz Leopard 1 A3A1;
+germ_leopard_1a3_0;Panzer, Kampf-, Vollkette mit Kanone 105mm, KPz Leopard 1 A3A1;
+germ_leopard_1a3_1;Leopard 1 A3A1;
+germ_leopard_1a3_2;Main Battle Tank;
 germ_leopard_I_a1_shop;KPz Leopard 1 A1A1;
 germ_leopard_I_a1_0;Panzer, Kampf-, Vollkette mit Kanone 105mm, KPz Leopard 1 A1A1;
 germ_leopard_I_a1_1;KPz Leopard 1 A1A1;
@@ -3620,6 +3659,12 @@ tornado_ids_de_assta3_sle_0;"<color=#87a4f5>Messerschmitt-Bölkow-Blohm</color>
 <color=#c0c0c0>Avionics System Software Tornado in Ada 3.1 | Service Life Extension</color>";
 tornado_ids_de_assta3_sle_1;◄IDS-Tornado;
 tornado_ids_de_assta3_sle_2;◄Tornado;
+f_35a_germany_shop;◄F-35A;
+f_35a_germany_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+◄F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>;
+f_35a_germany_1;◄F-35A;
+f_35a_germany_2;◄F-35;
 hs-123a-1_shop;Hs 123 A-1;
 hs-123a-1_0;"<color=#87a4f5>Henschel & Son</color>
 Hs 123 A-1";
@@ -4113,6 +4158,13 @@ tornado_ids_de_mfg_0;"<color=#87a4f5>Messerschmitt-Bölkow-Blohm</color>
 <color=#fcba03>Marinefliegergeschwader 1</color>";
 tornado_ids_de_mfg_1;◄IDS-Tornado;
 tornado_ids_de_mfg_2;◄Tornado;
+f_4f_kws_lv_wtd61_shop;◄F-4F (WTD 61);
+f_4f_kws_lv_wtd61_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
+◄F-4F-58 Phantom II
+<color=#c0c0c0>Kampfwertsteigerung-Luftverteigdigung</color>
+<color=#fcba03>Wehrtechnische Dienststelle 61</color>";
+f_4f_kws_lv_wtd61_1;◄F-4F;
+f_4f_kws_lv_wtd61_2;◄F-4;
 fiat_cr42_marcolin_shop;▀Marcolin’s C.R.42 CN;
 fiat_cr42_marcolin_0;"<color=#87a4f5>Fiat Aviazione</color>
 ▀C.R.42 CN
@@ -4484,10 +4536,14 @@ germ_minelayer_drache_shop;Drache;
 germ_minelayer_drache_0;Minenleger Drache (1942);
 germ_minelayer_drache_1;Drache;
 germ_minelayer_drache_2;Minelayer;
+germ_type148_marder_shop;Marder;
+germ_type148_marder_0;Tiger Class Fast Attack Craft, Marder (P 6144);
+germ_type148_marder_1;Marder;
+germ_type148_marder_2;Fast Attack Craft;
 germ_type143_albatros_shop;Albatros;
 germ_type143_albatros_0;Albatros Class Fast Attack Craft, Albatros (P 6111);
 germ_type143_albatros_1;Albatros;
-germ_type143_albatros_2;Gunboat;
+germ_type143_albatros_2;Fast Attack Craft;
 germ_pr_206_shop;Arthur Becker;
 germ_pr_206_0;Project 206 | Shershen Class Torpedo Boat, Arthur Becker;
 germ_pr_206_1;Arthur Becker;
@@ -6025,6 +6081,11 @@ su_30sm2_0;"<color=#87a4f5>Sukhoi Company</color>
 Su-30SM2";
 su_30sm2_1;Su-30S;
 su_30sm2_2;Su-30;
+su_35s_shop;Su-35S;
+su_35s_0;"<color=#87a4f5>Sukhoi Company</color>
+Su-35S";
+su_35s_1;Su-35S;
+su_35s_2;Su-35;
 po-2_shop;U-2LSh;
 po-2_0;"<color=#87a4f5>Polikarpov Design Bureau</color>
 U-2LSh";
@@ -15939,10 +16000,16 @@ su_22m3_2;⚇Su-22;
 <EGY Aviation>;;
 ;;
 su-7bmk_shop;¤Su-7BMK;
-su-7bmk_0;"<color=#87a4f5>Sukhoi OKB-51</color>
+su-7bmk_0;"<color=#87a4f5>Sukhoi Design Bureau | OKB-51</color>
 ¤Su-7BMK";
 su-7bmk_1;¤Su-7B;
 su-7bmk_2;¤Su-7;
+mig_29m2_egypt_shop;¤MiG-29M2;
+mig_29m2_egypt_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</color>
+¤MiG-29M2
+<color=#c0c0c0>ideliye 9-47SM</color>";
+mig_29m2_egypt_1;¤MiG-29M;
+mig_29m2_egypt_2;¤MiG-29;
 ;;
 ;;
 ;;
@@ -16006,6 +16073,11 @@ uk_shir_2_2;Main Battle Tank;
 ;;
 <IRN Aviation>;;
 ;;
+su_22m4_iriaf_shop;☫Su-22M4
+su_22m4_iriaf_0;"<color=#87a4f5>Sukhoi Design Bureau | OKB-51</color>
+☫Su-22M4";
+su_22m4_iriaf_1;☫Su-22M;
+su_22m4_iriaf_2;☫Su-22;
 f_14a_iriaf_shop;☫F14;
 f_14a_iriaf_0;"<color=#87a4f5>Grumman Aerospace Corporation</color>
 ☫F14 Tomcat";
