@@ -11,34 +11,23 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Vehicle Changes:
 
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
-		- **M1134 → M1134 ATGMV**. Stat Card → Anti-Tank Guided Missile Vehicle, M1134 | Stryker
-		- **HIMAG → HIMAG-A**
-			- High Mobility/Agilty Test Vehicle
-		- **F-35A** - Added icons ahead of versions which required it.
-			- Lockheed Martin Aeronautics | F-35A Lightning II | Block 3F - Tech Refresh 3
-		- **USS Juneau → Juneau**
-			- Juneau Class Light Cruiser | USS Juneau (CLAA-119) | 1952 Refit
+		- M1134 → M1134 ATGMV
+		- HIMAG → HIMAG-A
+		- USS Juneau → Juneau
 		- Leopard A3A1 → KPz Leopard 1 A3A1
-			- Stat Card: Panzer, Kampf-, Vollkette mit Kanone 105mm, KPz Leopard 1 A3A1
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
-			- Stat Card: McDonnell Douglas Corporation | F-4F-58-MC Phantom II | Kampfwertsteigerung-Luftvierteigdigung | Wehrtechnische Dienststelle 
-		- Marder
-			- Stat Card: Tiger Class Fast Attack Craft, Marder (P 6144)
-		- Su-35S
-			- Stat Card: Sukhoi Company | Su-35S
 		- MiG-29M2 - Added Egyptian icon
-			- Stat Card: Russian Aircraft Corporation Mikoyan | MiG-29M2 | izdeliye 9-47SM
 		- MiG-29K - Added Indian icon
-			- Stat Card: Russian Aircraft Corporation Mikoyan | MiG-29K | izdeliye 9-41
+		- F-35A (RAAF) - Added Australian icon
 		- HMS King George V → King George V
-			- Stat Card: King George V Class Battleship | HMS King George V (41)
+		- MMPM → BXD10 (MMPM)
 		- F-16BM → F-16BM-15
-			- Stat Card: General Dynamics Corporation | F-16BM-15AF-CF Fighting Falcon | Operation Capability Upgrade
 		- J-15 → J15
-			- Stat Card: AVIC Shenyang Aircraft Corporation | J15 Fei Sha
 		- J-35 → J35
-			- Stat Card: AVIC Shenyang Aircraft Corporation | J35 Lan Sha
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
+		- VBCI/T40 → VBCI MK2 (RCT-40)
+		- 
+
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
 	- Qiqihar → Yínchuān
