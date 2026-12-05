@@ -2,6 +2,8 @@
 
 This document contains all the changes within the mod from version 2.1.0.0 onwards. 
 
+"|" denotes a line break in the stat card.
+
 
 
 ## **2.3.0.0**
@@ -9,8 +11,9 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Vehicle Changes:
 
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
-		- M1134 → M1134 ATGMV
-		- HIMAG → HIMAG-A
+		- M1134 → M1134 ATGMV - Stat Card: Anti-Tank Guided Missile Vehicle, M1134 | Stryker
+		- HIMAG → HIMAG-A - Stat Card: High Mobility/Agilty Test Vehicle
+		- F-35A - Stat Card: Lockheed Martin Aeronautics | F-35A Lightning II | Block 3F - Tech Refresh 3
 		- USS Juneau → Juneau
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
 		- Leopard A3A1 → KPz Leopard 1 A3A1
@@ -28,12 +31,12 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  
  - ### Weaponry:
 	- #### Added all new AAMs from "Spectre 35" update.
-		- AIM-9X → AIM-9X-2
-		- AIM-2000 → IRIS-T
-		- AIM-132 → ASRAAM
-		- PL-10 → PL10
+		- AIM-9X → AIM-9X-2 - Stat Card: Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
+		- AIM-2000 → IRIS-T - Stat Card: Infra-Red Imaging System - Tail Vector Controlled
+		- AIM-132 → ASRAAM - Stat Card: Advanced Short Range Air to Air Missile
+		- PL-10 → PL10 - Stat Card: K/AKD10 | Pī Lì 10 Air-to-Air Missile
 		- MICA-IR → MICA IR
-		- RB 98 → rb 98
+		- RB 98 → rb 98 - Stat Card: jaktrobot 98
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
