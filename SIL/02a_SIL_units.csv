@@ -5240,6 +5240,14 @@ ussr_buk_m3_launcher_0;"<color=#c8a5b2>9A317M</color>
 <color=#849eb0>Buk-M3</color>";
 ussr_buk_m3_launcher_1;9A317M;
 ussr_buk_m3_launcher_2;SAM;
+ussr_aero_nkl_26_shop;NKL-26;
+ussr_aero_nkl_26_0;NKL-26;
+ussr_aero_nkl_26_1;NKL-26;
+ussr_aero_nkl_26_2;Aerosan;
+ussr_aero_nkl_26_42_shop;NKL-26 (1942);
+ussr_aero_nkl_26_42_0;NKL-26 obr.1942 g.;
+ussr_aero_nkl_26_42_1;NKL-26 (1942);
+ussr_aero_nkl_26_42_2;Aerosan;
 ussr_garford_putilov_shop;Garford-Putilov;
 ussr_garford_putilov_0;Garford-Putilov;
 ussr_garford_putilov_1;Garford-Putilov;
@@ -7111,6 +7119,10 @@ ussr_pr_1204_shop;AK-222;
 ussr_pr_1204_0;Project 1204 | Shmel Class Armored Gun Boat, AK-222;
 ussr_pr_1204_1;AK-222;
 ussr_pr_1204_2;Armored Gunboat;
+ussr_tk_1003_shop;TK-1003;
+ussr_tk_1003_0;TK-1003;
+ussr_tk_1003_1;TK-1003;
+ussr_tk_1003_2;Motor Torpedo Boat;
 ussr_mbk_161_1943_shop;BK-501;
 ussr_mbk_161_1943_0;Project 161 Armored Gun Boat, BK-501;
 ussr_mbk_161_1943_1;BK-501;
@@ -8762,6 +8774,11 @@ HMS Nelson (28)
 <color=#c0c0c0>1945 Refit</color>";
 uk_battleship_nelson_1;Nelson;
 uk_battelship_nelson_2;Nelson Class [BB];
+uk_battleship_king_georg_v_shop;King George V;
+uk_battleship_king_georg_v_0;"<color=#87a4f5>King George V Class Battleship</color>
+HMS King George V (41)";
+uk_battleship_king_georg_v_1;
+uk_battleship_king_georg_v_2;
 uk_cruiser_danae_class_shop;Danae;
 uk_cruiser_danae_class_0;"<color=#87a4f5>Danae Class Light Cruiser</color>
 HMS Danae (D 44)
@@ -9145,6 +9162,12 @@ jp_type_16_shop;Type 16 MCV;
 jp_type_16_0;Type 16 Maneuver Combat Vehicle;
 jp_type_16_1;Type 16 MCV;
 jp_type_16_2;Light Tank;
+jp_mmpm_shop;BXD10 (MMPM);
+jp_mmpm_0;"BXD10 | High Mobility Vehicle
+<color=#849eb0>“Kōkidōsha”</color>
+<color=#c0c0c0>Middle-range Multipurpose Missile</color>";
+jp_mmpm_1;BXD10 (MPMM);
+jp_mmpm_2;Missile Carrier;
 jp_type_94_shop;Type 94;
 jp_type_94_0;Isuzu Type 94;
 jp_type_94_1;Type 94;
@@ -9471,6 +9494,12 @@ f_15j_kai_0;"<color=#87a4f5>Mitsubishi Jūkōgyō K.K.</color>
 <color=#c0c0c0>Mid-Term Defense Program | C14 Batch</color>";
 f_15j_kai_1;▅F-15J;
 f_15j_kai_2;▅F-15;
+f_35a_japan_shop;▅F-35A;
+f_35a_japan_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+▅F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_japan_1;▅F-35A;
+f_35a_japan_2;▅F-35;
 ki_10_1_shop;Ki 10-I;
 ki_10_1_0;"<color=#87a4f5>Kawasaki Kokuki Kogyo K.K.</color>
 Ki 10-I";
@@ -9985,7 +10014,7 @@ jp_destroyer_harukaze_0;"<color=#87a4f5>Harukaze Class Destroyer</color>
 JDS Harukaze (DD 101)";
 jp_destroyer_harukaze_1;Harukaze;
 jp_destroyer_harukaze_2;Harukaze Class [DD];
-jp_destroyer_akizuki_shop;Akizuki;
+jp_destroyer_akizuki_shop;Akizuki (1944);
 jp_destroyer_akizuki_0;"<color=#87a4f5>Akizuki Class Destroyer</color>
 Akizuki
 <color=#c0c0c0>1944 Refit</color>";
@@ -10139,6 +10168,12 @@ Kagerō
 <color=#c0c0c0>1945 Refit</color>";
 jp_destroyer_kagero_1;Kagerō;
 jp_destroyer_kagero_2;Kagerō Class [DD];
+jp_destroyer_akizuki1959_shop;Akizuki (1960);
+jp_destroyer_akizuki1959_0;"<color=#87a4f5>Akizuki Class Destroyer</color>
+JDS Akizuki (DD 161)
+<color=#c0c0c0>1960 Refit</color>";
+jp_destroyer_akizuki1959_1;Akizuki (1960);
+jp_destroyer_akizuki1959_2;Akizuki Class [DD];
 jp_armoredcruiser_ikoma_shop;Ikoma;
 jp_armoredcruiser_ikoma_0;"<color=#87a4f5>Tsukuba Class Battlecruiser</color>
 Ikoma
@@ -10656,15 +10691,20 @@ cn_zbd_04_0;"<color=#c8a5b2>WZ502</color>
 ZBD2004 Infantry Fighting Vehicle";
 cn_zbd_04_1;ZBD04;
 cn_zbd_04_2;Infantry Fighting Vehicle;
+cn_ztl_11_shop;ZLT11;
+cn_ztl_11_0;ZLT2011 Wheeled Armored Assault Vehicle;
+cn_ztl_11_1;ZLT11;
+cn_ztl_11_2;Light Tank;
 cn_zbd_04a_shop;ZBD04A;
 cn_zbd_04a_0;"<color=#c8a5b2>WZ502G</color>
 ZBD2004A Infantry Fighting Vehicle";
 cn_zbd_04a_1;ZBD04A;
 cn_zbd_04a_2;Infantry Fighting Vehicle;
-cn_ztl_11_shop;ZLT11;
-cn_ztl_11_0;ZLT2011 Wheeled Armored Assault Vehicle;
-cn_ztl_11_1;ZLT11;
-cn_ztl_11_2;Light Tank;
+cn_vn_20_shop;VN20 (AUS1);
+cn_vn_20_0;"VN20 Heavy Infantry Fighting Vehicle
+<color=#c0c0c0>Pèibèi AUS1 pàotǎ</color>";
+cn_vn_20_1;VN20 (AUS1);
+cn_vn_20_2;Infantry Fighting Vehicle;
 cn_plz_45_shop;PLZ45;
 cn_plz_45_0;"PLZ45
 PLZ1988 Self-Propelled Howitzer";
@@ -10940,6 +10980,11 @@ j_15t_0;"<color=#87a4f5>AVIC Shenyang Aircraft Corporation</color>
 J15T Fēi Shā";
 j_15t_1;J15T;
 j_15t_2;J15;
+j_35_shop;J35;
+j_35_0;"<color=#87a4f5>AVIC Shenyang Aircraft Corporation</color>
+J35 Lán shā";
+j_35_1;J35;
+j_35_2;J35;
 quing_6_shop;Qīng 6;
 quing_6_0;"<color=#87a4f5>Beriev Design Bureau | OKB-49</color>
 Qīng 6";
@@ -10965,6 +11010,11 @@ su_30mkk_0;"<color=#87a4f5>Sukhoi Aviation Military Industrial Combine</color>
 ␗Su-30MKK";
 su_30mkk_1;␗Su-30MK;
 su_30mkk_2;␗Su-30;
+j_15_shop;J15;
+j_15_0;"<color=#87a4f5>AVIC Shenyang Aircraft Corporation</color>
+J15 Fēi Shā";
+j_15_1;J15;
+j_15_2;J15;
 ;;
 ;;
 ;;
@@ -11049,6 +11099,11 @@ it_centauro_mgs_120_0;"Cacciacarri Blindato B1 Centauro I 120
 <color=#c0c0c0>Serie 3</color>";
 it_centauro_mgs_120_1;Centauro I 120;
 it_centauro_mgs_120_2;Light Tank;
+it_c1_ariete_hitfact_mk2_shop;Ariete (HITFACT);
+it_c1_ariete_hitfact_mk2_0;"Carro Armato C1 Ariete
+<color=#c0c0c0>con torretta HITFACT Mk2</color>";
+it_c1_ariete_hitfact_mk2_1;Ariete (HITFACT);
+it_c1_ariete_hitfact_mk2_2;Light Tank;
 it_centauro_2_shop;Centauro II 120;
 it_centauro_2_0;"Cacciacarri Blindato B2 Centauro II
 <color=#c0c0c0>Guardian H3</color>";
@@ -11602,6 +11657,17 @@ tornado_adv_0;"<color=#87a4f5>British Aerospace plc.</color>
 <color=#c0c0c0>Foxhunter Stage 2G</color>";
 tornado_adv_1;⛨Tornado F.3;
 tornado_adv_2;⛨Tornado;
+m_346fa_shop;M-346FA;
+m_346fa_0;"<color=#87a4f5>Alenia Aeronautica & Aermacchi</color>
+M-346FA Master";
+m_346fa_1;M-346F;
+m_346fa_2;M-346;
+f_35a_italy_shop;⛨F-35A;
+f_35a_italy_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+⛨F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_italy_1;⛨F-35A;
+f_35a_italy_2;⛨F-35;
 ba_65_k14_l_shop;Ba.65 (K.14) L;
 ba_65_k14_l_0;"<color=#87a4f5>Società Italiana Ernesto Breda</color>
 Ba.65 (K.14 f.c.) L";
@@ -11743,11 +11809,6 @@ p_108b_serie2_0;"<color=#87a4f5>Piaggio Aero Industries</color>
 P.108B serie II";
 p_108b_serie2_1;P.108B;
 p_108b_serie2_2;P.108;
-m_346fa_shop;M-346FA;
-m_346fa_0;"<color=#87a4f5>Alenia Aeronautica & Aermacchi</color>
-M-346FA Master";
-m_346fa_1;M-346F;
-m_346fa_2;M-346;
 fiat_cr42_marcolin_italy_shop;Marcolin’s C.R.42 CN;
 fiat_cr42_marcolin_italy_0;"<color=#87a4f5>Fiat Aviazione</color>
 C.R.42 CN
@@ -12595,7 +12656,12 @@ fr_vbci2_mct30_shop;VBCI 2 (MCT-30);
 fr_vbci2_mct30_0;"Véhicule Blindé de Combat d’Infanterie 2
 <color=#c0c0c0>avec tourelle MCT-30</color>";
 fr_vbci2_mct30_1;VBCI 2 (MCT-30);
-fr_vbci_mct30_22;Infantry Fighting Vehicle;
+fr_vbci_mct30_2;Infantry Fighting Vehicle;
+fr_vbci_philoctetes_shop;VBCI MK2 (RCT-40);
+fr_vbci_philoctetes_0;"Véhicule Blindé de Combat d’Infanterie MK2
+<color=#c0c0c0>avec tourelle RCT-40</color>";
+fr_vbci_philoctetes_1;VBCI MK2 (RCT-40);
+fr_vbci_philoctetes_2;Infantry Fighting Vehicle;
 fr_lorraine_155_shop;Lorraine 155 Mle.50;
 fr_lorraine_155_0;Lorraine automoteur de 155 mm modèle 1950;
 fr_lorraine_155_1;Lorraine 155 Mle.50;
@@ -13258,6 +13324,12 @@ fr_destroyer_desaix_class_kleber_0;"<color=#87a4f5>Contre-Torpilleur de Classe D
 Kléber (D 602)";
 fr_destroyer_desaix_class_kleber_1;Kléber;
 fr_destroyer_desaix_class_kleber_2;Desaix Class [DD];
+fr_destroyer_jurian_de_la_graviere_class_duchaffault_shop;Duchaffault;
+fr_destroyer_jurian_de_la_graviere_class_duchaffault_0;"<color=#87a4f5>Contre-Torpilleur de Classe Jurien de la Gravière</color>
+Duchaffault (T 14)
+<color=#c0c0c0>1948 Refit</color>";
+fr_destroyer_jurian_de_la_graviere_class_duchaffault_1;Duchaffault;
+fr_destroyer_jurian_de_la_graviere_class_duchaffault_2;Jurien de la Gravière Class [DD];
 fr_destroyer_aigle_class_milan_shop;Milan;
 fr_destroyer_aigle_class_milan_0;"<color=#87a4f5>Contre-Torpilleur de Classe Aigle</color>
 Milan (X 111)
@@ -14427,6 +14499,12 @@ f_16c_block_40_barak_2_0;"<color=#87a4f5>General Dynamics Corporation</color>
 F-16C-40D-CF Barak II";
 f_16c_block_40_barak_2_1;F-16C;
 f_16c_block_40_barak_2_2;F-16;
+f_35i_adir_shop;F-35I;
+f_35i_adir_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+F-35I-LO Adir
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35i_adir_1;F-35I;
+f_35i_adir_2;F-35;
 s_199_shop;S-199;
 s_199_0;"<color=#87a4f5>Avia Motors s.r.o.</color>
 S-199 Sakeen";
@@ -14668,6 +14746,10 @@ sw_leopard_2a6nl_0;"<color=#c8a5b2>Ps.274</color>
 60-tonnin taistelupanssarivaunu, mallia Leopard 2 A6";
 sw_leopard_2a6nl_1;tst.psv. Leopard 2 A6;
 sw_leopard_2a6nl_2;Main Battle Tank;
+sw_aero_mr_vp_shop;MR-VP;
+sw_aero_mr_vp_0;Moottorireki, Venäläinen, Panssaroitu;
+sw_aero_mr_vp_1;MR-VP;
+sw_aero_mr_vp_2;Aerosan;
 sw_vickers_mk_e_45_shop;psv. T 26 E;
 sw_vickers_mk_e_45_0;"<color=#c8a5b2>Ps.161</color>
 9-tonnin panssarivaunu, mallia T 26 Englantilainen";
@@ -14752,6 +14834,12 @@ fa_18c_mlu_2_finland_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
 <color=#c0c0c0>Mid-Life Upgrade 2</color>";
 fa_18c_mlu_2_finland_1;♜F/A-18C;
 fa_18c_mlu_2_finland_2;♜F/A-18;
+f_35a_finland_shop;♜F-35A;
+f_35a_finland_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+♜F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_finland_1;♜F-35A;
+f_35a_finland_2;♜F-35;
 arado-196a-5_shop;♜Ar 196 A-5;
 arado-196a-5_0;"<color=#87a4f5>Arado Flugzeugwerke</color>
 ♜Ar 196 A-5";
@@ -15161,6 +15249,12 @@ fa_18f_block_2_raaf_0;"<color=#87a4f5>Boeing Defense, Space & Security</color>
 ╨F/A-18F-2-MC Super Hornet";
 fa_18f_block_2_raaf_1;╨F/A-18F;
 fa_18f_block_2_raaf_2;╨F/A-18;
+f_35a_raaf_shop;╨F-35A;
+f_35a_raaf_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+╨F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_raaf_1;╨F-35A;
+f_35a_raaf_2;╨F-35
 beaufort_mkviii_shop;╨Beaufort Mk. VIII;
 beaufort_mkviii_0;"<color=#87a4f5>Bristol Aeroplane Company Ltd.</color>
 ╨Beaufort Mk. VIII";
@@ -15423,6 +15517,11 @@ f_16a_block_15_ocu_belgium_0;"<color=#87a4f5>General Dynamics Corporation</color
 ♚F-16A-15OCU-CF Fighting Falcon";
 f_16a_block_15_ocu_belgium_1;♚F-16A;
 f_16a_block_15_ocu_belgium_2;♚F-16;
+r_38_belgium_shop;R.38;
+r_38_belgium_0;"<color=#87a4f5>Renard</color>
+R.38";
+r_38_belgium_1;R.38;
+r_38_belgium_2;R.38;
 ;;
 ;;
 ;;
@@ -15516,6 +15615,12 @@ hunter_f6_holland_0;"<color=#87a4f5>Hawker Aircraft Ltd.</color>
 ◘Hunter F. Mk. 6";
 hunter_f6_holland_1;◘Hunter F. 6;
 hunter_f6_holland_2;◘Hunter;
+f_35a_netherlands_shop;◘F-35A;
+f_35a_netherlands_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+◘F-35A-LO Lightning II
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+f_35a_netherlands_1;◘F-35A;
+f_35a_netherlands_2;◘F-35;
 sb_25j_netherlands_shop;◘B-25K-5;
 sb_25j_netherlands_0;"<color=#87a4f5>North American Aviation</color>
 ◘B-25K-5-NC Mitchell";
@@ -16364,6 +16469,12 @@ mig-21_bison_0;"<color=#87a4f5>Mikoyan-Gurevich Design Bureau | OKB-155</color>
 ☸MiG-21UPG Bison";
 mig-21_bison_1;☸MiG-21U;
 mig-21_bison_2;☸MiG-21;
+mig_29k_india_shop;☸MiG-29K;
+mig_29k_india_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</color>
+☸MiG-29K
+<color=#c0c0c0>izdeliye 9-41</color>";
+mig_29k_india_1;☸MiG-29K
+mig_29k_india_2;☸MiG-29
 ;;
 ;;
 ;;
@@ -16985,6 +17096,12 @@ hawk_209_indonesia_0;"<color=#87a4f5>British Aerospace plc.</color>
 ◥Hawk 209";
 hawk_209_indonesia_1;◥Hawk 209;
 hawk_209_indonesia_2;◥Hawk;
+f_16bm_indonesia_shop;◥F-16BM-15
+f_16bm_indonesia_0;"<color=#87a4f5>General Dynamics Corporation</color>
+◥F-16BM-15AF-CF Fighting Falcon
+<color=#c0c0c0>Operation Capability Upgrade</color>";
+f_16bm_indonesia_1;◥F-16B
+f_16bm_indonesia_2;◥F-16
 ;;
 ;;
 ;;
@@ -17081,6 +17198,16 @@ Armoured Modular Vehicle
 <color=#c0c0c0>mae burj 2K23";
 sw_patria_bmp_3_1;AMV (2K23);
 sw_patria_bmp_3_2;Infantry Fighting Vehicle;
+;;
+;;
+;;
+<ARE Aviation>;;
+;;
+mirage_2000_9ead_shop;Mirage 2000-9EAD;
+mirage_2000_9ead_0;"<color=#87a4f5>Dassault Aviation SA</color>
+Mirage 2000-9EAD";
+mirage_2000_9ead_1;Mirage 2000-9;
+mirage_2000_9ead_2;Mirage 2000;
 ;;
 ;;
 ;;
@@ -17610,7 +17737,7 @@ shop/group/f4u_group;F4U-1;
 shop/group/f4u_late_group;F4U-1/4;
 shop/group/f8f1_group;F8F/F7F;
 shop/group/f9f_group;F9F;
-shop/group/f_18_group;F/A-18;
+shop/group/f_18_group;FA-18;
 shop/group/f_14_group;F-14;
 shop/group/os2u_group;OS2U;
 shop/group/sb2u_group;SB2C;
