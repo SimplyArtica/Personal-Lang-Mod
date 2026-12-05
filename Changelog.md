@@ -11,8 +11,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Vehicle Changes:
 
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
-		- **M1134 → M1134 ATGMV**
-			- Anti-Tank Guided Missile Vehicle, M1134 | Stryker
+		- **M1134 → M1134 ATGMV**. Stat Card → Anti-Tank Guided Missile Vehicle, M1134 | Stryker
 		- **HIMAG → HIMAG-A**
 			- High Mobility/Agilty Test Vehicle
 		- **F-35A** - Added icons ahead of versions which required it.
