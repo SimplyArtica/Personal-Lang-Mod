@@ -640,10 +640,10 @@ weapons/us_aim9p4_sidewinder/short;AIM-9P-4
 weapons/us_aim9p4_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
 weapons/us_aim9p5_sidewinder/short;AIM-9P-5
 weapons/us_aim9p5_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-5 Sidewinder
-weapons/us_aim_9x/short;AIM-9X-1
-weapons/us_aim_9x;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
-weapons/us_aim_9x_block_2/short;AIM-9X-2
-weapons/us_aim_9x_block_2;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
+weapons/us_aim9x_sidewinder/short;AIM-9X-1
+weapons/us_aim9x_sidewinder;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
+weapons/us_aim9x_block_2_sidewinder/short;AIM-9X-2
+weapons/us_aim9x_block_2_sidewinder;Guided MIssile, Intercept-Aerial, AIM-9X-2 Sidewinder
 weapons/us_aim_26b/short;AIM-26B
 weapons/us_aim_26b;Guided Missile, Intercept-Aerial, AIM-26B Falcon
 weapons/us_aim_54a/short;AIM-54A
@@ -1027,6 +1027,8 @@ weapons/su_pl8_default/short;PL8A
 weapons/su_pl8_default;K/AKK8 | Pī Lì 8A Air-to-Air Missile
 weapons/cn_pl8b_default/short;PL8B
 weapons/cn_pl8b_default;K/AKK8B | Pī Lì 8B Air-to-Air Missile
+weapons/cn_pl10_default/short;PL10
+weapons/cn_pl10_default;K/AKK10 | Pī Lì 10 Air-to-Air Missile
 weapons/cn_pl12_default/short;PL12
 weapons/cn_pl12_default;K/AKK12 | Pī Lì 12 Air-to-Air Missile
 weapons/cn_pl12a_default/short;PL12AE
@@ -3666,6 +3668,11 @@ weapons/gunLKk_42;12,70 mm lkk/42 machine gun
 ;
 ;
 <Weapons (unsorted)>;
+;
+weapons/us_aim_9x/short;AIM-9X-1
+weapons/us_aim_9x;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
+weapons/us_aim_9x_block_2/short;AIM-9X-2
+weapons/us_aim_9x_block_2;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
 ;
 weapons/cannonMGC30L;20 mm MG C/30L cannon
 weapons/cannonType5;30 mm Type 5 cannon
