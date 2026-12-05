@@ -640,8 +640,8 @@ weapons/us_aim9p4_sidewinder/short;AIM-9P-4
 weapons/us_aim9p4_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
 weapons/us_aim9p5_sidewinder/short;AIM-9P-5
 weapons/us_aim9p5_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-5 Sidewinder
-weapons/us_aim_9x/short;AIM-9X
-weapons/us_aim_9x;Guided Missile, Intercept-Aerial, AIM-9X Sidewinder
+weapons/us_aim_9x/short;AIM-9X-1
+weapons/us_aim_9x;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
 weapons/us_aim_9x_block_2/short;AIM-9X-2
 weapons/us_aim_9x_block_2;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
 weapons/us_aim_26b/short;AIM-26B
@@ -677,6 +677,8 @@ weapons/ir_sedjil;AIM-23C Sajīl
 weapons/ir_fakour_90/short;Fakūr-90
 weapons/ir_fakour_90;AIM-F90 Fakūr-90
 ;
+weapons/de_aim2000_iris_t/short;IRIS-T;
+weapons/de_aim2000_iris_t;Infra-Red Imaging System – Thrust Vector Controlled;
 weapons/sws_flz_lwf_63/short;Flz.Lwf. LL 63
 weapons/sws_flz_lwf_63;Flugzeug Lenkwaffe Luft-Luft 63 SIWA
 weapons/sws_flz_lwf_63_75/short;Flz.Lwf. LL 63/75
@@ -740,10 +742,18 @@ weapons/su_r_73/short;R-73
 weapons/su_r_73;Izd.72 | R-73
 weapons/su_r_73e/short;R-73E
 weapons/su_r_73e;Izd.72 | R-73
+weapons/su_r_74m/short;R-74M
+weapons/su_r_74m;Izd.750 | R-74M
+weapons/su_r_74m2/short;R-74M2
+weapons/su_r_74m2;Izd.760 | R-74M2
 weapons/su_r_77/short;R-77
 weapons/su_r_77;Izd.170 | R-77
 weapons/su_r_77_1/short;R-77-1
 weapons/su_r_77_1;Izd.170-1 | R-77-1
+weapons/su_rvv_md/short;RVV-MD
+weapons/su_rvv_md;Izd.750 | RVV-MD
+weapons/su_rvv_md2/short;RVV-MD2
+weapons/su_rvv_md2;Izd.760 | RVV-MD2
 weapons/su_rvv_ae/short;RVV-AE
 weapons/su_rvv_ae;Izd.190 | RVV-AE
 weapons/su_rvv_sd/short;RVV-SD
@@ -767,6 +777,8 @@ weapons/uk_redtop/short;Red Top
 weapons/uk_redtop;Red Top
 weapons/uk_sraam/short;SRAAM
 weapons/uk_sraam;SRAAM “Taildog”
+weapons/uk_aim132_asraam/short;ASRAAM
+weapons/uk_aim132_asraam;Advanced Short Range Air to Air Missile
 weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
@@ -797,6 +809,8 @@ weapons/su_pl8/short;PL8A
 weapons/su_pl8;K/AKK8 | Pī Lì 8A Air-to-Air Missile
 weapons/cn_pl8b/short;PL8B
 weapons/cn_pl8b;K/AKK8B | Pī Lì 8B Air-to-Air Missile
+weapons/cn_pl10/short;PL10
+weapons/cn_pl10;K/AKK10 | Pī Lì 10 Air-to-Air Missile
 weapons/cn_pl11/short;PL11
 weapons/cn_pl11;K/AKK11 | Pī Lì 11 Air-to-Air Missile
 weapons/cn_pl12/short;PL12
@@ -835,6 +849,8 @@ weapons/fr_r_550_magic_2/short;Magic 2
 weapons/fr_r_550_magic_2;R.550 Magic 2
 weapons/fr_mica_em/short;MICA EM
 weapons/fr_mica_em;MICA EM
+weapons/fr_mica_ir/short;MICA IR
+weapons/fr_mica_ir;MICA IR
 weapons/atam_mistral/short;Mistral
 weapons/atam_mistral;Mistral
 weapons/atam_mistral_a129/short;Mistral
@@ -858,6 +874,8 @@ weapons/swd_rb74m/short;rb 74 (REMO)
 weapons/swd_rb74m;jaktrobot 74 (Renovation Modifikation)
 weapons/swd_rb74m_bol_pod/short;rb 74 (REMO)
 weapons/swd_rb74m_bol_pod;jaktrobot 74 (Renovation Modifikation)
+weapons/swd_rb98/short;rb 98
+weapons/swd_rb98;jaktrobot 98
 weapons/swd_rb99/short;rb 99
 weapons/swd_rb99;jaktrobot 99
 ;
@@ -1110,6 +1128,8 @@ weapons/us_2000lb_agm_130a_12/short;AGM-130A-12
 weapons/us_2000lb_agm_130a_12;Guided Missile, Surface-Attack, AGM-130A-12
 weapons/us_2000lb_agm_130c/short;AGM-130C
 weapons/us_2000lb_agm_130c;Guided Missile, Surface-Attack, AGM-130C
+weapons/us_agm_154a_jsow/short;AGM-154A
+weapons/us_agm_154a_jsow;Bomb, Guided, AGM-154A JSOW
 weapons/us_agm_154a1_jsow/short;AGM-154A-1
 weapons/us_agm_154a1_jsow;Bomb, Guided, AGM-154A-1 JSOW-A1
 weapons/us_agm_179_mr_ir/short;AGM-179D (IR)
@@ -1124,6 +1144,8 @@ weapons/us_apkws_m151;AGR-20A Advanced Precision Kill Weapon System
 weapons/us_apkws_m151/short;AGR-20A
 weapons/us_apkws_m282;AGR-20B Advanced Precision Kill Weapon System
 weapons/us_apkws_m282/short;AGR-20B
+weapons/ir_bina/short;Bina
+weapons/ir_bina;Bina
 ;
 weapons/fr_as30_switzerland/short;Flz.Lwf. LB 66
 weapons/fr_as30_switzerland;Flugzeug Lenkwaffe Luft-Boden 66 NORAS
@@ -1672,6 +1694,10 @@ weapons/us_500lb_gbu_62_ljdam_er/short;500lb GBU-62(V)1/B
 weapons/us_500lb_gbu_62_ljdam_er;Bomb, Guided, GBU-62(V)1/B LJDAM-ER
 weapons/us_2000lb_gbu_64_jdam_er/short;2000lb GBU-64(V)1/B
 weapons/us_2000lb_gbu_64_jdam_er;Bomb, Guided, GBU-64(V)1/B JDAM-ER
+weapons/ir_yasin/short;Yasin;
+weapons/ir_yasin;Yasin;
+weapons/ir_qadr/short;Qadr
+weapons/ir_qadr;Qadr
 ;
 weapons/de_hs293a1/short;Hs 293 A-1
 weapons/de_hs293a1;1000 kg Hs 293 A-1 guided bomb
@@ -1700,6 +1726,8 @@ weapons/su_kab_500s/short;KAB-500S
 weapons/su_kab_500s;500kg KAB-500S
 weapons/su_kab_500l/short;KAB-500L
 weapons/su_kab_500l;500kg KAB-500L
+weapons/su_kab_500l_k/short;KAB-500L-K
+weapons/su_kab_500l_k;500kg KAB-500L-K
 weapons/su_upab_500b/short;UPAB-500B
 weapons/su_upab_500b;500kg UPAB-500B
 weapons/su_upab_500b_e/short;UPAB-500B-E
@@ -1718,6 +1746,8 @@ weapons/su_kab_1500kr/short;KAB-1500Kr
 weapons/su_kab_1500kr;1500kg KAB-1500Kr
 weapons/su_kab_1500l/short;KAB-1500L
 weapons/su_kab_1500l;1500kg KAB-1500L
+weapons/su_umpk_rbk_500_shoab/short;RBK-500 (UMPK)
+weapons/su_umpk_rbk_500_shoab;500kg RBK-500 (ShoAB-0.5) (UMPK Kit)
 weapons/su_umpk_3000/short;FAB-3000 (UMPK)
 weapons/su_umpk_3000;3000kg FAB-3000 (UMPK Kit)
 weapons/rs_fab_250_pgb/short;FAB-250 PGB
