@@ -9,11 +9,17 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Vehicle Changes:
 
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
+		- M1134 → M1134 ATGMV
+		- HIMAG → HIMAG-A
 		- USS Juneau → Juneau
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
 		- Leopard A3A1 → KPz Leopard 1 A3A1
+		- Added Egyptian icon to MiG-29M2
+		- Added Australian icon to RAAF F-35A
+		- F-16BM → F-16BM-15
+		- J-15 → J15
 		- J-35 → J35
-		- 
+		- C1 HITFACT Mk.2 → Ariete (HITFACT)
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
 	- Qiqihar → Yínchuān
@@ -21,7 +27,13 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 
  
  - ### Weaponry:
-
+	- #### Added all new AAMs from "Spectre 35" update.
+		- AIM-9X → AIM-9X-2
+		- AIM-2000 → IRIS-T
+		- AIM-132 → ASRAAM
+		- PL-10 → PL10
+		- MICA-IR → MICA IR
+		- RB 98 → rb 98
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
