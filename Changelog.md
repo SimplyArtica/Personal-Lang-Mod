@@ -11,11 +11,11 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Vehicle Changes:
 
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
-		- **M1134** → M1134 ATGMV
+		- M1134 → M1134 ATGMV
 			- Stat Card: Anti-Tank Guided Missile Vehicle, M1134 | Stryker
-		- **HIMAG** → HIMAG-A
+		- HIMAG → HIMAG-A
 			- Stat Card: High Mobility/Agilty Test Vehicle
-		- **F-35A**
+		- F-35A
 			- Stat Card: Lockheed Martin Aeronautics | F-35A Lightning II | Block 3F - Tech Refresh 3
 		- USS Juneau → Juneau
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
