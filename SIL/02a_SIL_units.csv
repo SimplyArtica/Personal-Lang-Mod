@@ -984,7 +984,7 @@ f_16c_block_52_aesa_2;F-16;
 f_35a_shop;F-35A;
 f_35a_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 F-35A-LO Lightning II
-</color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_1;F-35A;
 f_35a_2;F-35;
 p_35a_shop;P-35A;
@@ -3662,7 +3662,7 @@ tornado_ids_de_assta3_sle_2;◄Tornado;
 f_35a_germany_shop;◄F-35A;
 f_35a_germany_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ◄F-35A-LO Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>;
+<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_germany_1;◄F-35A;
 f_35a_germany_2;◄F-35;
 hs-123a-1_shop;Hs 123 A-1;
@@ -16473,8 +16473,8 @@ mig_29k_india_shop;☸MiG-29K;
 mig_29k_india_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</color>
 ☸MiG-29K
 <color=#c0c0c0>izdeliye 9-41</color>";
-mig_29k_india_1;☸MiG-29K
-mig_29k_india_2;☸MiG-29
+mig_29k_india_1;☸MiG-29K;
+mig_29k_india_2;☸MiG-29;
 ;;
 ;;
 ;;
