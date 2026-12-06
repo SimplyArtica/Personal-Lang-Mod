@@ -983,7 +983,7 @@ f_16c_block_52_aesa_1;F-16C;
 f_16c_block_52_aesa_2;F-16;
 f_35a_shop;F-35A;
 f_35a_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-F-35A-LO Lightning II
+F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_1;F-35A;
 f_35a_2;F-35;
@@ -2364,7 +2364,7 @@ us_pt811_0;94’ Aluminum Motor Torpedo Boat, PT-811;
 us_pt811_1;PT-811;
 us_pt811_2;Torpedo Boat;
 us_mark6_shop;Mark VI;
-us_mark6_0;Mark VI !! WIP !!;
+us_mark6_0;Mark VI Patrol Boat;
 us_mark6_1;Mark VI;
 us_mark6_2;Fast Attack Craft;
 us_ashville_class_douglas_shop;Douglas;
@@ -3661,7 +3661,7 @@ tornado_ids_de_assta3_sle_1;◄IDS-Tornado;
 tornado_ids_de_assta3_sle_2;◄Tornado;
 f_35a_germany_shop;◄F-35A;
 f_35a_germany_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-◄F-35A-LO Lightning II
+◄F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_germany_1;◄F-35A;
 f_35a_germany_2;◄F-35;
@@ -9496,7 +9496,7 @@ f_15j_kai_1;▅F-15J;
 f_15j_kai_2;▅F-15;
 f_35a_japan_shop;▅F-35A;
 f_35a_japan_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-▅F-35A-LO Lightning II
+▅F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_japan_1;▅F-35A;
 f_35a_japan_2;▅F-35;
@@ -11664,7 +11664,7 @@ m_346fa_1;M-346F;
 m_346fa_2;M-346;
 f_35a_italy_shop;⛨F-35A;
 f_35a_italy_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-⛨F-35A-LO Lightning II
+⛨F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_italy_1;⛨F-35A;
 f_35a_italy_2;⛨F-35;
@@ -14501,7 +14501,7 @@ f_16c_block_40_barak_2_1;F-16C;
 f_16c_block_40_barak_2_2;F-16;
 f_35i_adir_shop;F-35I;
 f_35i_adir_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-F-35I-LO Adir
+F-35I Adir
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35i_adir_1;F-35I;
 f_35i_adir_2;F-35;
@@ -14836,7 +14836,7 @@ fa_18c_mlu_2_finland_1;♜F/A-18C;
 fa_18c_mlu_2_finland_2;♜F/A-18;
 f_35a_finland_shop;♜F-35A;
 f_35a_finland_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-♜F-35A-LO Lightning II
+♜F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_finland_1;♜F-35A;
 f_35a_finland_2;♜F-35;
@@ -15233,14 +15233,14 @@ ca_27_mk32_raaf_0;"<color=#87a4f5>Commonwealth Aircraft Corporation</color>
 ╨CA-27 Sabre Mk.32";
 ca_27_mk32_raaf_1;╨Sabre Mk.32;
 ca_27_mk32_raaf_2;╨Sabre;
-fa_18a_raaf_shop;╨AF/A-18A-15;
+fa_18a_raaf_shop;╨AF/A-18A;
 fa_18a_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
-╨AF/A-18A-15-MC Hornet";
+╨AF/A-18A-MC Hornet";
 fa_18a_raaf_1;╨AF/A-18A;
 fa_18a_raaf_2;╨AF/A-18;
-fa_18a_hug_2_raaf_shop;╨AF/A-18A-28 (HUG);
+fa_18a_hug_2_raaf_shop;╨AF/A-18A (HUG);
 fa_18a_hug_2_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
-╨AF/A-18A-28-MC Hornet
+╨AF/A-18A-MC Hornet
 <color=#c0c0c0>Hornet Upgrade Program 2.4</color>";
 fa_18a_hug_2_raaf_1;╨AF/A-18A;
 fa_18a_hug_2_raaf_2;╨AF/A-18;
@@ -15251,7 +15251,7 @@ fa_18f_block_2_raaf_1;╨F/A-18F;
 fa_18f_block_2_raaf_2;╨F/A-18;
 f_35a_raaf_shop;╨F-35A;
 f_35a_raaf_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-╨F-35A-LO Lightning II
+╨F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_raaf_1;╨F-35A;
 f_35a_raaf_2;╨F-35
@@ -15617,7 +15617,7 @@ hunter_f6_holland_1;◘Hunter F. 6;
 hunter_f6_holland_2;◘Hunter;
 f_35a_netherlands_shop;◘F-35A;
 f_35a_netherlands_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-◘F-35A-LO Lightning II
+◘F-35A Lightning II
 <color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
 f_35a_netherlands_1;◘F-35A;
 f_35a_netherlands_2;◘F-35;
@@ -17753,6 +17753,7 @@ shop/group/pby_group;PBY;
 shop/group/b-17_group;B-17E;
 shop/group/b-17_late_group;B-17/B-24;
 shop/group/b_57_group;B-57;
+shop/group/us_cruiser_atlanta_juneau_group;Atlanta/Juneau
 shop/group/us_cruiser_fargo_brooklyn_group;Fargo/Brooklyn;
 shop/group/us_cruiser_northampton_pensacola_group;CA-24/26/33;
 shop/group/germ_pzkpfw_38t_group;Pz.38(t);
@@ -18072,6 +18073,7 @@ shop/group/maryland_group;Martin/M.B.;
 shop/group/leo_451_group;LeO 451;
 shop/group/so_4050_vautour_group;Vautour II;
 shop/group/fr_vtb_group;VTB (8/11/14);
+shop/group/fr_destroyer_kleber_duchaffault_group;Kléber/Duchaffault
 shop/group/sw_cv_90_ifv_group;CV90;
 shop/group/sw_strv_101_103a_group;strv 101/103A;
 shop/group/sw_strv_104_103c_group;strv 104/103C;

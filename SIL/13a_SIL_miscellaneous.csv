@@ -1,5 +1,8 @@
 <_Common_Lang>;<English>
 ;
+j_16_shop;J16
+j_35_shop;J35
+;
 activityFeed/purchase_unit;{player} has purchased a {unitName} of rank {rank} ({country}).
 activityFeed/purchase_unit/condensed;{player} has purchased {count} vehicles.
 activityFeed/win_session;{player} has won a battle.

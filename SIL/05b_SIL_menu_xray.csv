@@ -23,6 +23,7 @@ armor_class/cn_era_type_59d_turret;ERA
 armor_class/cn_era_type_59d_hull;ERA 
 armor_class/ERA_FY_1D1;FY1D1 ERA 
 armor_class/ERA_FY_2;FY2 ERA 
+armor_class/ERA_FY_2SH;FY2SH ERA
 armor_class/ERA_FY_4;FY4 ERA 
 armor_class/ERA_FY_5;FY5 ERA 
 ;
@@ -1376,6 +1377,16 @@ engine_model/l60_mk_7;L60 Mk 7
 engine_model/l60_mk_13;L60 Mk 13
 engine_model/CT7-8E;CT7-8E
 engine_model/sa_12200_vd;SA 12200 VD
+engine_model/f135_pw_100;F135-PW-100
+engine_model/ws21;WS21
+engine_model/10zf_22wt;10ZF 22WT
+engine_model/meteor_mk_1;Meteor 1
+engine_model/meteor_mk_3;Meteor 3
+engine_model/meteor_mk_4;Meteor 4
+engine_model/meteor_mk_4a;Meteor 4A
+engine_model/meteor_mk_4b;Meteor 4B
+engine_model/meteor_mk_5;Meteor V
+engine_model/spa_18_vt;18 VT
 ;
 ;
 ;
@@ -1409,6 +1420,10 @@ transmission_model/tn_12;TN12
 transmission_model/tn_12_mk3;TN12 Mk3
 transmission_model/tn_37;TN37
 transmission_model/mt_75t;MT-75T
+transmission_model/type_41;Type H41
+transmission_model/type_z_51r;Type Z.51R
+transmission_model/type_h_51d;Type H51D
+transmission_model/type_z_5;Type Z5
 ;
 ;
 ;
@@ -1525,6 +1540,7 @@ sensors/us_an_apg_76_an_asx_1;AN/APG-76
 sensors/us_an_apg_78;AN/APG-78
 sensors/us_an_apg_78_v6;AN/APG-78(V)6
 sensors/us_an_apg_79;AN/APG-79
+sensors/us_an_apg_81;AN/APG-81
 sensors/us_an_apg_82_v_1;AN/APG-82(V)1
 sensors/us_an_apg_83;AN/APG-83 SABR
 sensors/us_an_apq_159_v;AN/APQ-159(V)
@@ -1613,6 +1629,8 @@ sensors/cn_type_1492;KLJ-1
 sensors/cn_type_1493_pd;"1493
 IRST: EORD-31"
 sensors/cn_klj_10a;"KLJ-10A
+IRST: EORD-31"
+sensors/cn_klj_35;"KLJ-35
 IRST: EORD-31"
 ;
 sensors/us_r21g_m1;R21G
@@ -1791,6 +1809,7 @@ sensors/su_spo-150-30;L-150-30
 sensors/su_spo-150-30m;L-150-30M
 sensors/su_spo-150-30m1;L-150-30M1
 sensors/su_spo-150-30sm;L-150-30SM
+sensors/su_spo-150-35;L-150-35
 ;
 sensors/uk_ari_18223;ARI 18223
 sensors/uk_ari_18228;ARI 18228

@@ -90,6 +90,7 @@ F14;14
 F15;15
 F16;16
 F18;18
+F35;35
 A64;64
 ;
 M19;19
@@ -202,6 +203,7 @@ hud/f_15;F15
 hud/f_16;F16
 hud/f_18;F18
 hud/f_20;F20
+hud/f_35;F35
 hud/mq_1;MQ1
 ;
 hud/alpha_jet;ALPH
@@ -245,6 +247,7 @@ hud/jh_7;JH7
 hud/j_8;J8
 hud/j_10;J10
 hud/jf_17;JF17
+hud/j_35;J35
 hud/wing_loong;GJ1
 ;
 hud/g_91;G91
