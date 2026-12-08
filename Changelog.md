@@ -24,12 +24,11 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- J-35 → J35
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
 		- VBCI/T40 → VBCI MK2 (RCT-40)
-		- 
-
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
 	- Qiqihar → Yínchuān
 	- Type 054A → Zhōushān
+	- Reworked stat cards of all the Gripens. Replaced "Moderifering 2008" with the closest available "MS" upgrade variant. (JAS 39A: MS18.7, JAS 39C/D, MS20 Blk.I, JAS 39E, MS21)
 
  
  - ### Weaponry:
