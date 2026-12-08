@@ -167,7 +167,11 @@ SPR;SP
 <fix?>
 ;
 j_16_shop;J16
+j_16_1;J16
+j_16_2;J16
 j_35_shop;J35
+j_35_1;J35
+j_35_2;J35
 <NCTR>;
 ;
 hud/single prop;PROP

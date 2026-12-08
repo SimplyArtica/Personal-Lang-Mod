@@ -643,7 +643,7 @@ weapons/us_aim9p5_sidewinder;Guided Missile, Intercept-Aerial, AIM-9P-5 Sidewind
 weapons/us_aim9x_sidewinder/short;AIM-9X-1
 weapons/us_aim9x_sidewinder;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
 weapons/us_aim9x_block_2_sidewinder/short;AIM-9X-2
-weapons/us_aim9x_block_2_sidewinder;Guided MIssile, Intercept-Aerial, AIM-9X-2 Sidewinder
+weapons/us_aim9x_block_2_sidewinder;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
 weapons/us_aim_26b/short;AIM-26B
 weapons/us_aim_26b;Guided Missile, Intercept-Aerial, AIM-26B Falcon
 weapons/us_aim_54a/short;AIM-54A
@@ -678,7 +678,7 @@ weapons/ir_fakour_90/short;Fakūr-90
 weapons/ir_fakour_90;AIM-F90 Fakūr-90
 ;
 weapons/de_aim2000_iris_t/short;IRIS-T;
-weapons/de_aim2000_iris_t;Infra-Red Imaging System – Thrust Vector Controlled;
+weapons/de_aim2000_iris_t;Infra-Red Imaging System – Thrust Vector Controlled
 weapons/sws_flz_lwf_63/short;Flz.Lwf. LL 63
 weapons/sws_flz_lwf_63;Flugzeug Lenkwaffe Luft-Luft 63 SIWA
 weapons/sws_flz_lwf_63_75/short;Flz.Lwf. LL 63/75
@@ -938,6 +938,10 @@ weapons/us_aim9p_sidewinder_default/short;AIM-9P-1
 weapons/us_aim9p_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-1 Sidewinder
 weapons/us_aim9p4_sidewinder_default/short;AIM-9P-4
 weapons/us_aim9p4_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
+weapons/us_aim9x_sidewinder_default/short;AIM-9X-1
+weapons/us_aim9x_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
+weapons/us_aim9x_block_2_sidewinder_default/short;AIM-9X-2
+weapons/us_aim9x_block_2_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9X-2 Sidewinder
 weapons/us_aim_54a_default/short;AIM-54A
 weapons/us_aim_54a_default;Guided Missile, Intercept-Aerial, AIM-54A (MK 47) Phoenix
 weapons/us_aim_54c_default/short;AIM-54C
@@ -955,6 +959,8 @@ weapons/us_aim_120d_default;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
 ;
 weapons/de_x4_ruhrstahl/short;X-4
 weapons/de_x4_ruhrstahl;Ruhrstahl X-4
+weapons/de_aim2000_iris_t_default/short;IRIS-T
+weapons/de_aim2000_iris_t_default;Infra-Red Imaging Seeker – Thrust Vector Controlled
 weapons/sws_flz_lwf_63_80/short;Flz.Lwf. LL 63/80
 weapons/sws_flz_lwf_63_80;Flugzeug Lenkwaffe Luft-Luft 63/80 SIWA
 weapons/us_aim_120b_default_switzerland/short;Flz.Lwf. LL 97
@@ -986,12 +992,20 @@ weapons/su_r_73_default/short;R-73
 weapons/su_r_73_default;Izd.72 | R-73
 weapons/su_r_73e_default/short;R-73E
 weapons/su_r_73e_default;Izd.72 | R-73E
+weapons/su_r_74m_default/short;R-74M
+weapons/su_r_74m_default;Izd.750 | R-74M
+weapons/su_r_74m2_default/short;R-74M2
+weapons/su_r_74m2_default;Izd.760 | R-74M2
 weapons/su_r_77_default/short;R-77
 weapons/su_r_77_default;Izd.170 | R-77
 weapons/su_r_77_1_default/short;R-77-1
 weapons/su_r_77_1_default;Izd.170-1 | R-77-1
 weapons/su_rvv_ae_default/short;RVV-AE
 weapons/su_rvv_ae_default;Izd.190 | RVV-AE
+weapons/su_rvv_md_default/short;RVV-MD
+weapons/su_rvv_md_default;Izd.750 | RVV-MD
+weapons/su_rvv_md2_default/short;RVV-MD2
+weapons/su_rvv_md2_default;Izd.760 | RVV-MD2
 weapons/su_rvv_sd_default/short;RVV-SD
 weapons/su_rvv_sd_default;Izd.190-1 | RVV-SD
 weapons/su_r_98mr_default/short;R-98MR;
@@ -1003,6 +1017,8 @@ weapons/uk_firestreak_default/short;Firestreak
 weapons/uk_firestreak_default;Firestreak
 weapons/uk_sraam_default/short;SRAAM
 weapons/uk_sraam_default;SRAAM “Taildog”
+weapons/uk_aim132_asraam_default/short;ASRAAM
+weapons/uk_aim132_asraam_default;Advanced Short Range Air to Air Missile
 weapons/uk_skyflash_aim_7_dogfight_default/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_default;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
@@ -1055,6 +1071,8 @@ weapons/fr_r_550_magic_2_default/short;Magic 2
 weapons/fr_r_550_magic_2_default;R.550 Magic 2
 weapons/fr_mica_em_default/short;MICA EM
 weapons/fr_mica_em_default;MICA EM
+weapons/fr_mica_ir_default/short;MICA IR
+weapons/fr_mica_ir_default;MICA IR
 ;
 weapons/swd_rb24_default/short;rb 24B
 weapons/swd_rb24_default;jaktrobot 24B
@@ -1066,6 +1084,8 @@ weapons/swd_rb74_default/short;rb 74
 weapons/swd_rb74_default;jaktrobot 74
 weapons/swd_rb74m_default/short;rb 74 (REMO)
 weapons/swd_rb74m_default;jaktrobot 74 (Renovation Modifikation)
+weapons/swd_rb98_default/short;rb 98
+weapons/swd_rb98_default;jaktrobot 98
 weapons/swd_rb99_default/short;rb 99
 weapons/swd_rb99_default;jaktrobot 99
 ;
@@ -1073,6 +1093,10 @@ weapons/il_shafrir_2_default/short;Shafrir 2
 weapons/il_shafrir_2_default;Shafrir 2
 weapons/il_pyton_3_default/short;Python 3
 weapons/il_pyton_3_default;Python 3
+weapons/il_python_4_default/short;Python 4
+weapons/il_python_4_default;Python 4
+weapons/il_python_5_default/short;Python 5
+weapons/il_python_5_default;Python 5
 weapons/il_derby_default/short;Derby
 weapons/il_derby_default;Derby
 ;
@@ -1908,6 +1932,8 @@ weapons/su_l_081_b/short;L-081 (B)
 weapons/su_l_081_b;L-081 (B)
 weapons/su_l_081_c/short;L-081 (C)
 weapons/su_l_081_c;L-081 (C)
+weapons/rs_asvl_500_datalink_pod/short;ASVL-500
+weapons/rs_asvl_500_datalink_pod;ASVL-500 Data Link pod
 ;
 weapons/uk_data_lin_pod/short;Data Link Pod
 weapons/uk_data_lin_pod;Data Link Pod
@@ -3139,6 +3165,12 @@ weapons/us_hydra_70_m247_default/short;Hydra-70 (M247)
 weapons/us_hydra_70_m247_default;70 mm Hydra-70 (M247 Warhead)
 weapons/ir_yasser/short;Yāsir
 weapons/ir_yasser;Yāsir rockets
+weapons/ir_fadak_1/short;Fadak-1
+weapons/ir_fadak_1;Fadak-1 rockets
+weapons/ir_kosar/short;Kosar
+weapons/ir_kosar;Kosar rockets
+weapons/ir_shafagh/short;Shafagh
+weapons/ir_shafagh;Shafagh rockets
 ;
 weapons/de_rz65_rocket/short;RZ 65
 weapons/de_rz65_rocket;RZ 65 rockets
@@ -5468,6 +5500,12 @@ weapons/rocket_hhq16_vls_naval_rocket_launcher;HHQ-16 Shipborne Vertical Launch 
 weapons/cn_hhq_16/short;H/AJK16
 weapons/cn_hhq_16;H/AJK16 Ship-to-Air Missile
 cn_hhq_16;H/AJK16
+weapons/140mm_red_arrow_12_rocket_launchr_user_cannon;HJ12 ATGM launcher
+weapons/140mm_hj_12/short;HJ12
+140mm_hj_12;HJ12
+weapons/140mm_mpm_mr_rocket_launchr_user_cannon;MPM ATGM launcher
+weapons/140mm_mpm_mr/short;MPM-MR
+140mm_mpm_mr;MPM-MR
 ;
 ;
 ;
