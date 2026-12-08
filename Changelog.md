@@ -32,7 +32,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- JAS 39A → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 18.7". Added separate line about it having Cobra HMD.
 	- JAS 39C → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
 	- JAS 39D → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
-	- JAS 39E → Added "Materielsystem 21" to the stat card.
+	- JAS 39E → JAS 39E (MS 21). Added "Materielsystem 21" to the stat card.
 	- Gripen C → Added "Materielsystem 20 Block I" to the stat card.
 	- JAS 39EBS HU → JAS 39EBS HU C. Added "Materielsystem 20 Block I" to the stat card.
 	- Removed block and factory code information from both Australian AF/A-18s.
