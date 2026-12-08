@@ -13989,18 +13989,20 @@ saab_ja37di_2;JA 37;
 saab_jas39a_shop;JAS 39A;
 saab_jas39a_0;"<color=#87a4f5>Saab AB</color>
 JAS 39A Gripen
-<color=#c0c0c0>Modifiering 2008</color>";
+<color=#c0c0c0>Materialsystem 18.7</color>
+<color=#c0c0c0>med Cobra Hjälmmonterat kösystem</color>";
 saab_jas39a_1;JAS 39A;
 saab_jas39a_2;JAS 39;
 saab_jas39c_shop;JAS 39C;
 saab_jas39c_0;"<color=#87a4f5>Saab AB</color>
 JAS 39C Gripen
-<color=#c0c0c0>Modifiering 2008</color>";
+<color=#c0c0c0>Materielsystem 20 Block I</color>";
 saab_jas39c_1;JAS 39C;
 saab_jas39c_2;JAS 39;
 saab_jas39e_shop;JAS 39E;
 saab_jas39e_0;"<color=#87a4f5>Saab AB</color>
-JAS 39E Gripen";
+JAS 39E Gripen
+<color=#c0c0c0>Materielsystem 21</color>";
 saab_jas39e_1;JAS 39E;
 saab_jas39e_2;JAS 39;
 saab_b17bs_shop;S 17BS;
@@ -15084,9 +15086,10 @@ mig_29_9_12b_hungary_0;"<color=#87a4f5>Russian Aircraft Corporation Mikoyan</col
 <color=#c0c0c0>izdeliye 9-12B</color>";
 mig_29_9_12b_hungary_1;◔MiG-29;
 mig_29_9_12b_hungary_2;◔MiG-29;
-saab_jas39c_hungary_shop;◔JAS 39EBS HU;
+saab_jas39c_hungary_shop;◔JAS 39EBS HU C;
 saab_jas39c_hungary_0;"<color=#87a4f5>Saab AB</color>
-◔JAS 39EBS HU Gripen";
+◔JAS 39EBS HU C Gripen
+<color=#c0c0c0>Materialsystem 20 Block I</color>";
 saab_jas39c_hungary_1;◔JAS 39EBS;
 saab_jas39c_hungary_2;◔JAS 39;
 bf_110g_4_hungary_shop;◔Bf 110 G-4;
@@ -15220,7 +15223,8 @@ ah_2_rooivalk_2;Rooikat;
 ;;
 saab_jas39c_south_africa_shop;⋟Gripen C;
 saab_jas39c_south_africa_0;"<color=#87a4f5>Saab AB</color>
-⋟Saab 39 Gripen C";
+⋟Saab 39 Gripen C
+<color=#c0c0c0>Materielsystem 20 Block I</color>";
 saab_jas39c_south_africa_1;⋟Gripen C;
 saab_jas39c_south_africa_2;⋟Gripen;
 ;;
@@ -15235,12 +15239,12 @@ ca_27_mk32_raaf_1;╨Sabre Mk.32;
 ca_27_mk32_raaf_2;╨Sabre;
 fa_18a_raaf_shop;╨AF/A-18A;
 fa_18a_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
-╨AF/A-18A-MC Hornet";
+╨AF/A-18A Hornet";
 fa_18a_raaf_1;╨AF/A-18A;
 fa_18a_raaf_2;╨AF/A-18;
 fa_18a_hug_2_raaf_shop;╨AF/A-18A (HUG);
 fa_18a_hug_2_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
-╨AF/A-18A-MC Hornet
+╨AF/A-18A Hornet
 <color=#c0c0c0>Hornet Upgrade Program 2.4</color>";
 fa_18a_hug_2_raaf_1;╨AF/A-18A;
 fa_18a_hug_2_raaf_2;╨AF/A-18;
@@ -16278,7 +16282,8 @@ f_16a_block_15_ocu_thailand_1;⚌F-16A;
 f_16a_block_15_ocu_thailand_2;⚌F-16;
 saab_jas39c_thailand_shop;⚌JAS 39C;
 saab_jas39c_thailand_0;"<color=#87a4f5>Saab AB</color>
-⚌JAS 39C Gripen";
+⚌JAS 39C Gripen
+<color=#c0c0c0>Materielsystem 20 Block I</color>";
 saab_jas39c_thailand_1;⚌JAS 39C;
 saab_jas39c_thailand_2;⚌JAS 39;
 av_8s_thailand_shop;⚌AV-8S (3107);
