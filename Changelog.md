@@ -14,6 +14,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- USS Juneau → Juneau
 		- Leopard A3A1 → KPz Leopard 1 A3A1
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
+		- T-80BV-RM → Obj. 219M
 		- MiG-29M2 - Added Egyptian icon
 		- MiG-29K - Added Indian icon
 		- F-35A (RAAF) - Added Australian icon
@@ -28,12 +29,18 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
 	- Qiqihar → Yínchuān
 	- Type 054A → Zhōushān
-	- Reworked stat cards of all the Gripens. Replaced "Moderifering 2008" with the closest available "MS" upgrade variant. (JAS 39A: MS18.7, JAS 39C/D, MS20 Blk.I, JAS 39E, MS21)
+	- JAS 39A → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 18.7". Added separate line about it having Cobra HMD.
+	- JAS 39C → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
+	- JAS 39D → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
+	- JAS 39E → Added "Materielsystem 21" to the stat card.
+	- Gripen C → Added "Materielsystem 20 Block I" to the stat card.
+	- JAS 39EBS HU → JAS 39EBS HU C. Added "Materielsystem 20 Block I" to the stat card.
+	- Removed block and factory code information from both Australian AF/A-18s.
 
  
  - ### Weaponry:
 	- #### Added all new AAMs from "Spectre 35" update.
-		- AIM-9X → AIM-9X-2
+		- AIM-9X Block II → AIM-9X-2
 		- AIM-2000 → IRIS-T
 		- AIM-132 → ASRAAM
 		- PL-10 → PL10
@@ -50,6 +57,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed string for FS Mk. 3 APFSDS.
 	- Fixed typo in one of the M117 bombs.
 	- Fixed incorrect color of manufacturer in several addon files.
+	- Fixed string for VBCI 2 (MCT-30).
 
 
 

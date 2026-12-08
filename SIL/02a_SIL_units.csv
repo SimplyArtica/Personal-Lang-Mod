@@ -4906,6 +4906,10 @@ ussr_t_80bvm_0;"<color=#c8a5b2>Object 219RVM</color>
 T-80BVM obr.2017 g.";
 ussr_t_80bvm_1;T-80BVM;
 ussr_t_80bvm_2;Main Battle Tank;
+ussr_t_80bv_rm_shop;Obj. 219M;
+ussr_t_80bv_rm_0;Object 219M;
+ussr_t_80bv_rm_1;Obj. 219M;
+ussr_t_80bv_rm_2;Main Battle Tank;
 ussr_t_26_4_shop;T-26-4;
 ussr_t_26_4_0;T-26-4;
 ussr_t_26_4_1;T-26-4;
@@ -13999,7 +14003,7 @@ JAS 39C Gripen
 <color=#c0c0c0>Materielsystem 20 Block I</color>";
 saab_jas39c_1;JAS 39C;
 saab_jas39c_2;JAS 39;
-saab_jas39e_shop;JAS 39E;
+saab_jas39e_shop;JAS 39E (MS 21);
 saab_jas39e_0;"<color=#87a4f5>Saab AB</color>
 JAS 39E Gripen
 <color=#c0c0c0>Materielsystem 21</color>";
