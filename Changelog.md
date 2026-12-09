@@ -36,6 +36,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Gripen C → Added "Materielsystem 20 Block I" to the stat card.
 	- JAS 39EBS HU → JAS 39EBS HU C. Added "Materielsystem 20 Block I" to the stat card.
 	- Removed block and factory code information from both Australian AF/A-18s.
+	- Manufactrer names of Soviet aircraft formatted to look a bit nicer. (XXXX Design Bureau | OKB-## → OKB-## — XXXX Design Bureau)
 
  
  - ### Weaponry:
@@ -50,6 +51,17 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
 	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
+
+
+ - ### Sensors:
+
+	- 226 → Model 226
+	- 1493 → Model 1493
+
+
+ - #### Other:
+
+	- Removed hyphen from Chinese engine names. (ex. WP-6a → WP6A)
 
 
  - ### Fixes:

@@ -5506,6 +5506,18 @@ weapons/140mm_hj_12/short;HJ12
 weapons/140mm_mpm_mr_rocket_launchr_user_cannon;MPM ATGM launcher
 weapons/140mm_mpm_mr/short;MPM-MR
 140mm_mpm_mr;MPM-MR
+weapons/343mm_rgm_84d_rocket_launcher/short;MK 141
+weapons/343mm_rgm_84d_rocket_launcher;Guided Missile Launching System, MK 141
+weapons/343mm_rgm_84d/short;RGM-84D
+weapons/343mm_rgm_84d;Guided Missile, Suface-Attack, RGM-84D
+weapons/420mm_3k60_bal_rocket_launcher/short;3K60
+weapons/420mm_3k60_bal_rocket_launcher;3K60
+weapons/420mm_3m24/short;3M24
+weapons/420mm_3m24;3M24
+420mm_3m24;3M24
+weapons/760mm_4k40_rubezh_rocket_launcher/short;4K51
+weapons/760mm_4k40_rubezh_rocket_launcher;4K51
+760mm_4k40;4K40
 ;
 ;
 ;

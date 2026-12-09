@@ -2048,6 +2048,10 @@ modification/f8u_zuni;LAU-33/A
 modification/f8u_zuni/desc;Allows the mounting of LAU-33/A launchers, firing Zuni unguided rockets.
 modification/ir_yasser;Yāsir
 modification/ir_yasser/desc;Allows the mounting of Yāsir unguided rockets.
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;Allows the mounting of the following unguided rockets: {unlockWeapons}
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;Allows the mounting of Safagh unguided rockets.
 ;
 modification/bf_110f-2_rz65;RZ 65
 modification/bf_110f-2_rz65/desc;Allows the mounting of RZ 65 unguided rockets.
