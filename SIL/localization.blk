@@ -77,8 +77,9 @@ locTable{
   
   //Mod Loading
   file:t="%lang/01_SIL_icon_country.csv"
-  file:t="%lang/02a_SIL_units.csv"
-  file:t="%lang/02b_SIL_units_inf.csv"
+  file:t="%lang/02_SIL_units.csv"
+  file:t="%lang/02a_SIL_units_inf.csv"
+  file:t="%lang/02b_SIL_units_ai.csv"
   file:t="%lang/03_SIL_weaponry.csv"
   file:t="%lang/04a_SIL_modifications.csv"
   file:t="%lang/04b_SIL_modifications_inf.csv"
@@ -100,6 +101,7 @@ locTable{
   file:t="%lang/SIL_isr_desig.csv"
   file:t="%lang/SIL_nato_name.csv"
   file:t="%lang/SIL_nato_sensor.csv"
+  file:t="%lang/SIL_old_fa18_names.csv"
   file:t="%lang/SIL_thai_desig.csv"
   file:t="%lang/SIL_us_1962_desig.csv"
   file:t="%lang/00_SIL_killmsg.csv"
