@@ -70,6 +70,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed typo in one of the M117 bombs.
 	- Fixed incorrect color of manufacturer in several addon files.
 	- Fixed string for VBCI 2 (MCT-30).
+	- Fixed the name of J16 being broken in the team list (for real this time (THANK GOD)).
 
 
 
