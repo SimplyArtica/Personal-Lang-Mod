@@ -12,8 +12,14 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- M1134 → M1134 ATGMV
 		- HIMAG → HIMAG-A
 		- USS Juneau → Juneau
+		- USS Dolphin → Dolphin
+		- USS Cachalot → Cachalot
+		- USS Porpoise → Porpoise
 		- Leopard A3A1 → KPz Leopard 1 A3A1
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
+		- U27 → U 27
+		- U292 → U 292
+		- U45 → U 45
 		- T-80BV-RM → Obj. 219M
 		- MiG-29M2 - Added Egyptian icon
 		- MiG-29K - Added Indian icon
