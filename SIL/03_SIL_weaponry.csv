@@ -1934,6 +1934,8 @@ weapons/su_l_081_c/short;L-081 (C)
 weapons/su_l_081_c;L-081 (C)
 weapons/rs_asvl_500_datalink_pod/short;ASVL-500
 weapons/rs_asvl_500_datalink_pod;ASVL-500 Data Link pod
+weapons/ir_oghab_11_targeting_pod/short;Oghab-11
+weapons/ir_oghab_11_targeting_pod;Oghab-11 targeting pod
 ;
 weapons/uk_data_lin_pod/short;Data Link Pod
 weapons/uk_data_lin_pod;Data Link Pod

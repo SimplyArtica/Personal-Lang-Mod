@@ -2118,21 +2118,31 @@ us_battlecruiser_alaska_class_0;"<color=#87a4f5>Alaska Class Large Cruiser</colo
 USS Alaska (CB-1)";
 us_battlecruiser_alaska_class_1;Alaska;
 us_battlecruiser_alaska_class_2;Alaska Class [CB];
+us_sub_dolphin_shop;Dolphin;
+us_sub_dolphin_0;"<color=#87a4f5>V-Boat</color>
+USS Dolphin (SS-169)";
+us_sub_dolphin_1;Dolphin;
+us_sub_dolphin_2;V-Boat [DD];
 us_sub_cachalot_shop;Cachalot;
 us_sub_cachalot_0;"<color=#87a4f5>Cachalot Class Submarine</color>
 USS Cachalot (SS-170)";
 us_sub_cachalot_1;Cachalot;
 us_sub_cachalot_2;Cachalot Class [SS];
+us_sub_porpoise_shop;Porpoise;
+us_sub_porpoise_0;"<color=#87a4f5>Porpoise Class Submarine</color>
+USS Porpoise (SS-172)";
+us_sub_porpoise_1;Porpoise;
+us_sub_porpoise_2;Porpoise Class [SS];
 us_sub_tang_shop;Tang;
 us_sub_tang_0;"<color=#87a4f5>Tang Class Submarine</color>
 USS Tang (SS-563)";
 us_sub_tang_1;Tang;
 us_sub_tang_2;Tang Class [SS];
-PLACEHOLDER_shop;Plunger
-PLACEHOLDER_0;"<color=#87a4f5>Porpoise Class Submarine</color>
+us_sub_plunger_shop;Plunger
+us_sub_plunger_0;"<color=#87a4f5>Porpoise Class Submarine</color>
 USS Plunger (SS-179)";
-PLACEHOLDER_1;Plunger;
-PLACEHOLDER_2;Porpoise Class [SS];
+us_sub_plunger_1;Plunger;
+us_sub_plunger_2;Porpoise Class [SS];
 us_destroyer_clemson_welborn_c_wood_shop;Welborn C. Wood;
 us_destroyer_clemson_welborn_c_wood_0;"<color=#87a4f5>Clemson Class Destroyer</color>
 USS Welborn C. Wood (DD-195)";
@@ -4393,21 +4403,31 @@ Scharnhorst
 <color=#c0c0c0>1943 Refit</color>";
 germ_battleship_scharnhorst_1;Scharnhorst;
 germ_battleship_scharnhorst_2;Scharnhorst Class [CB];
-germ_sub_type_7_shop;U 995;
-germ_sub_type_7_0;"<color=#87a4f5>U-Boot Typ VIIC/41-Klasse</color>
-U 995";
-germ_sub_type_7_1;U 995;
-germ_sub_type_7_2;Type VII Class [SS];
+germ_sub_type_7_shop;U 27;
+germ_sub_type_7_0;"<color=#87a4f5>U-Boot Typ VIIA-Klasse</color>
+U 27";
+germ_sub_type_7_1;U 27;
+germ_sub_type_7_2;Typ VIIA Class [SS];
+germ_sub_type_7c_41_shop;U 292
+germ_sub_type_7c_41_0;"<color=#87a4f5>U-Boot Typ VIIC/41-Klasse</color>
+U 292";
+germ_sub_type_7c_41_1;U 292;
+germ_sub_type_7c_41_2;Type VIIC Class [SS];
+germ_sub_type_9c_40_shop;PLACEHOLDER;
+germ_sub_type_9c_40_0;"<color=#87a4f5>U-Boot Typ IXC/40-Klasse</color>
+PLACEHOLDER";
+germ_sub_type_9c_40_1;PLACEHOLDER;
+germ_sub_type_9c_40_2;Type IXC Class [SS];
 germ_sub_type_21_shop;U 2540;
 germ_sub_type_21_0;"<color=#87a4f5>U-Boot Typ XXI-Klasse</color>
 U 2540";
 germ_sub_type_21_1;U 2540;
 germ_sub_type_21_2;Type XXI Class [SS];
-PLACEHOLDER_shop;U ???
-PLACEHOLDER_0;"<color=#87a4f5>U-Boot Typ VIIB-Klasse</color>
-U ???";
-PLACEHOLDER_1;U ???
-PLACEHOLDER_2;Type VII Class [SS];
+germ_type_7b_shop;U 45
+germ_type_7b_0;"<color=#87a4f5>U-Boot Typ VIIB-Klasse</color>
+U 45";
+germ_type_7b_1;U ???
+germ_type_7b_2;Type VII Class [SS];
 germ_destroyer_class1924_iltis_shop;Luchs;
 germ_destroyer_class1924_iltis_0;"<color=#87a4f5>Torpedoboot Typ 1924</color>
 Luchs

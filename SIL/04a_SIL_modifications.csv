@@ -1267,6 +1267,8 @@ modification/su_hod_pod;Khod
 modification/su_hod_pod/desc;Allows the mounting of the Khod targeting pod.
 modification/t_220;T/220
 modification/t_220/desc;Allows the mounting of the T/220 targeting pod.
+modification/ir_oghab_11;Oghab-11
+modification/ir_oghab_11/desc;Allows the mounting of the Oghab-11 targeting pod.
 ;
 modification/uk_tiald;TIALD
 modification/uk_tiald/desc;Allows the mounting of the TIALD targeting pod.
