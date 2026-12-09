@@ -4423,11 +4423,11 @@ germ_sub_type_21_0;"<color=#87a4f5>U-Boot Typ XXI-Klasse</color>
 U 2540";
 germ_sub_type_21_1;U 2540;
 germ_sub_type_21_2;Type XXI Class [SS];
-germ_type_7b_shop;U 45
-germ_type_7b_0;"<color=#87a4f5>U-Boot Typ VIIB-Klasse</color>
+germ_sub_type_7b_shop;U 45
+germ_sub_type_7b_0;"<color=#87a4f5>U-Boot Typ VIIB-Klasse</color>
 U 45";
-germ_type_7b_1;U ???
-germ_type_7b_2;Type VII Class [SS];
+germ_sub_type_7b_1;U ???
+germ_sub_type_7b_2;Type VII Class [SS];
 germ_destroyer_class1924_iltis_shop;Luchs;
 germ_destroyer_class1924_iltis_0;"<color=#87a4f5>Torpedoboot Typ 1924</color>
 Luchs
