@@ -1541,7 +1541,8 @@ sensors/us_an_apg_76_an_asx_1;AN/APG-76
 sensors/us_an_apg_78;AN/APG-78
 sensors/us_an_apg_78_v6;AN/APG-78(V)6
 sensors/us_an_apg_79;AN/APG-79
-sensors/us_an_apg_81;AN/APG-81
+sensors/us_an_apg_81;"AN/APG-81
+IRST: AN/AAQ-40 EOTS"
 sensors/us_an_apg_82_v_1;AN/APG-82(V)1
 sensors/us_an_apg_83;AN/APG-83 SABR
 sensors/us_an_apq_159_v;AN/APQ-159(V)
