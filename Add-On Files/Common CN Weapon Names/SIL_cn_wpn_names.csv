@@ -1,0 +1,101 @@
+weapons/su_pl2/short;PL2
+weapons/su_pl2;Pī Lì 2 Air-to-Air Missile
+weapons/su_pl5b/short;PL5B
+weapons/su_pl5b;Pī Lì 5B Air-to Air-Missile
+weapons/su_pl5c/short;PL5C
+weapons/su_pl5c;Pī Lì 5C Air-to-Air Missile
+weapons/su_pl5e2/short;PL5E2
+weapons/su_pl5e2;Pī Lì 5E2 Air-to-Air Missile
+weapons/su_pl7/short;PL7
+weapons/su_pl7;Pī Lì 7 Air-to-Air Missile
+weapons/su_pl8/short;PL8
+weapons/su_pl8;Pī Lì 8 Air-to-Air Missile
+weapons/cn_pl8b/short;PL8B
+weapons/cn_pl8b;Pī Lì 8B Air-to-Air Missile
+weapons/cn_pl10/short;PL10
+weapons/cn_pl10;Pī Lì 10 Air-to-Air Missile
+weapons/cn_pl11/short;PL11
+weapons/cn_pl11;Pī Lì 11 Air-to-Air Missile
+weapons/cn_pl12/short;PL12
+weapons/cn_pl12;Pī Lì 12 Air-to-Air Missile
+weapons/cn_pl12_ejection/short;PL12
+weapons/cn_pl12_ejection;Pī Lì 12 Air-to-Air Missile
+weapons/cn_pl12a/short;PL12AE
+weapons/cn_pl12a;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_ejection/short;PL12AE
+weapons/cn_pl12a_ejection;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_sd10a/short;SD10A
+weapons/cn_sd10a;Shan Dian 10A Air-to-Air Missile
+weapons/cn_pl15/short;PL15
+weapons/cn_pl15;Pī Lì 15 Air-to-Air Missile
+weapons/cn_ty_90/short;PL90A
+weapons/cn_ty_90;PL90A Air-to-Air Missile
+
+weapons/su_pl2_default/short;PL2
+weapons/su_pl2_default;Pī Lì 2 Air-to-Air Missile
+weapons/su_pl5b_default/short;PL5B
+weapons/su_pl5b_default;Pī Lì 5B Air-to Air-Missile
+weapons/su_pl5c_default/short;PL5C
+weapons/su_pl5c_default;Pī Lì 5C Air-to-Air Missile
+weapons/su_pl5e2_default/short;PL5EII
+weapons/su_pl5e2_default;Pī Lì 5EII Air-to-Air Missile
+weapons/su_pl8_default/short;PL8A
+weapons/su_pl8_default;Pī Lì 8A Air-to-Air Missile
+weapons/cn_pl8b_default/short;PL8B
+weapons/cn_pl8b_default;Pī Lì 8B Air-to-Air Missile
+weapons/cn_pl10_default/short;PL10
+weapons/cn_pl10_default;Pī Lì 10 Air-to-Air Missile
+weapons/cn_pl12_default/short;PL12
+weapons/cn_pl12_default;Pī Lì 12 Air-to-Air Missile
+weapons/cn_pl15_default/short;PL15
+weapons/cn_pl15_default;Pī Lì 15 Air-to-Air Missile
+
+weapons/cn_yj_81k/short;YJ81
+weapons/cn_yj_81k;Yingji 91 Air-to-Ship Missile
+weapons/ch_yj_83k_missile/short;YJ83K
+weapons/ch_yj_83k_missile;Yingji 83K Air-to-Ship Missile
+weapons/cn_yj91as/short;YJ91AS
+weapons/cn_yj91as;Yingji 91AS Air-to-Ship Missile
+weapons/cn_yj91_l_111/short;YJ91 (PRGS-4VP)
+weapons/cn_yj91_l_111;Yingji 91 Air-to-Surface Missile (PRGS-4VP)
+weapons/cn_yj91_l_112/short;YJ91 (PRGS-5VP)
+weapons/cn_yj91_l_112;Yingji 91 Air-to-Surface Missile (PRGS-5VP)
+weapons/cn_yj91_l_113/short;YJ91 (PRGS-6VP)
+weapons/cn_yj91_l_113;Yingji 91 Air-to-Surface Missile (PRGS-6VP)
+weapons/cn_yj91a/short;YJ91A
+weapons/cn_yj91a;Yingji 91A Air-to-Surface Missile
+weapons/ch_kd_88_missile_tv/short;KD88
+weapons/ch_kd_88_missile_tv;Kongdi 88 Air-to-Surface Missile
+weapons/ch_kd_88_missile_ir/short;KD88A
+weapons/ch_kd_88_missile_ir;Kongdi 88A Air-to-Surface Missile
+
+modification/mig_19_pl2;PL2
+modification/mig_19_pl2/desc;Allows the mounting of PL2 IR guided air-to-air missiles.
+modification/j_7_pl5b;PL5B
+modification/j_7_pl5b/desc;Allows the mounting of PL5B IR guided air-to-air missiles.
+modification/cn_pl5c;PL5C
+modification/cn_pl5c/desc;Allows the mounting of PL5C IR guided air-to-air missiles.
+modification/cn_pl5e2;PL5E2
+modification/cn_pl5e2/desc;Allows the mounting of PL5E2 IR guided air-to-air missiles.
+modification/j_7_pl7;PL7
+modification/j_7_pl7/desc;Allows the mounting of PL7 IR guided air-to-air missiles.
+modification/cn_pl8;PL8
+modification/cn_pl8/desc;Allows the mounting of PL8 IR guided air-to-air missiles.
+modification/cn_pl8b;PL8B
+modification/cn_pl8b/desc;Allows the mounting of PL8B IR guided air-to-air missiles.
+modification/cn_pl10;PL10
+modification/cn_pl10/desc;Allows the mounting of PL10 IIR guided air-to-air missiles.
+modification/cn_pl12;PL12
+modification/cn_pl12/desc;Allows the mounting of PL12 ARH guided air-to-air missiles.
+modification/cn_pl15;PL15
+modification/cn_pl15/desc;Allows the mounting of PL15 ARH guided air-to-air missiles.
+modification/cn_ty_90;PL90A
+modification/cn_ty_90/desc;Allows the mounting of PL90A IR guided air-to-air missiles.
+modification/cn_yj_81k;YJ81
+modification/cn_yj_81k/desc;Allows the mounting of YJ81 ARH guided anti-ship missiles.
+modification/ch_yj_83k_missile;YJ83K
+modification/ch_yj_83k_missile/desc;Allows the mounting of YJ83K ARH guided anti-ship missiles.
+modification/ch_kd_88;KD88
+modification/ch_kd_88/desc;Allows the mounting of KD88 TV guided air-to-ground missiles.
+modification/ch_kd_88a;KD88A
+modification/ch_kd_88a/desc;Allows the mounting of KD88A IR guided air-to-ground missiles.

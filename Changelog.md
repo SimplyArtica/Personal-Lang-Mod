@@ -17,9 +17,10 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- USS Porpoise → Porpoise
 		- Leopard A3A1 → KPz Leopard 1 A3A1
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
-		- U27 → U 27
-		- U292 → U 292
-		- U45 → U 45
+		- U-27 → U 27
+		- U-292 → U 292
+		- U-167 → U 167
+		- U-45 → U 45
 		- T-80BV-RM → Obj. 219M
 		- MiG-29M2 - Added Egyptian icon
 		- MiG-29K - Added Indian icon
@@ -32,7 +33,11 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
 		- VBCI/T40 → VBCI MK2 (RCT-40)
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
-	- F/A-18 → FA-18. (There is a new optional file to revert this, cause yuck)
+	- F/A-18A-18 → FA-18A-18
+	- F/A-18C-30 → FA-18C-30
+	- F/A-18C-48 → FA-18C-48
+	- F/A-18D-52 → FA-18D-52
+	- F/A-18E-2 → FA-18E-2
 	- Qiqihar → Yínchuān
 	- Type 054A → Zhōushān
 	- JAS 39A → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 18.7". Added separate line about it having Cobra HMD.
@@ -46,17 +51,19 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 
  
  - ### Weaponry:
-	- #### Added all new AAMs from "Spectre 35" update.
+	- #### Added all new weapons from "Spectre 35" update.
 		- AIM-9X Block II → AIM-9X-2
 		- AIM-2000 → IRIS-T
 		- AIM-132 → ASRAAM
-		- PL-10 → PL10
+		- PL-10 → K/AKK10
 		- MICA-IR → MICA IR
 		- RB 98 → rb 98
+		- Mk 20 Rockeye → MK 20
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
 	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
+	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
 
 
  - ### Sensors:
@@ -77,6 +84,14 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed incorrect color of manufacturer in several addon files.
 	- Fixed string for VBCI 2 (MCT-30).
 	- Fixed the name of J16 being broken in the team list (for real this time (THANK GOD)).
+
+
+ - ### Add-On Files:
+	
+	- Added file to revert US FA-18 names back to F/A-18.
+	- Added file to revert Chinese missiles back to the more commonly known designations.
+	- Added new vehicles to NATO file (Su-35S → Flanker-M)
+	- Added new vehicles to Israeli Nickname file. (F-35I → Adir)
 
 
 

@@ -984,7 +984,7 @@ f_16c_block_52_aesa_2;F-16;
 f_35a_shop;F-35A;
 f_35a_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_1;F-35A;
 f_35a_2;F-35;
 p_35a_shop;P-35A;
@@ -3677,7 +3677,7 @@ tornado_ids_de_assta3_sle_2;◄Tornado;
 f_35a_germany_shop;◄F-35A;
 f_35a_germany_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ◄F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_germany_1;◄F-35A;
 f_35a_germany_2;◄F-35;
 hs-123a-1_shop;Hs 123 A-1;
@@ -4413,10 +4413,10 @@ germ_sub_type_7c_41_0;"<color=#87a4f5>U-Boot Typ VIIC/41-Klasse</color>
 U 292";
 germ_sub_type_7c_41_1;U 292;
 germ_sub_type_7c_41_2;Type VIIC Class [SS];
-germ_sub_type_9c_40_shop;PLACEHOLDER;
+germ_sub_type_9c_40_shop;U 167;
 germ_sub_type_9c_40_0;"<color=#87a4f5>U-Boot Typ IXC/40-Klasse</color>
-PLACEHOLDER";
-germ_sub_type_9c_40_1;PLACEHOLDER;
+U 167";
+germ_sub_type_9c_40_1;U 167;
 germ_sub_type_9c_40_2;Type IXC Class [SS];
 germ_sub_type_21_shop;U 2540;
 germ_sub_type_21_0;"<color=#87a4f5>U-Boot Typ XXI-Klasse</color>
@@ -4426,7 +4426,7 @@ germ_sub_type_21_2;Type XXI Class [SS];
 germ_sub_type_7b_shop;U 45
 germ_sub_type_7b_0;"<color=#87a4f5>U-Boot Typ VIIB-Klasse</color>
 U 45";
-germ_sub_type_7b_1;U ???
+germ_sub_type_7b_1;U 45
 germ_sub_type_7b_2;Type VII Class [SS];
 germ_destroyer_class1924_iltis_shop;Luchs;
 germ_destroyer_class1924_iltis_0;"<color=#87a4f5>Torpedoboot Typ 1924</color>
@@ -4936,9 +4936,10 @@ ussr_t_80bvm_0;"<color=#c8a5b2>Object 219RVM</color>
 T-80BVM obr.2017 g.";
 ussr_t_80bvm_1;T-80BVM;
 ussr_t_80bvm_2;Main Battle Tank;
-ussr_t_80bv_rm_shop;Obj. 219M;
-ussr_t_80bv_rm_0;Object 219M;
-ussr_t_80bv_rm_1;Obj. 219M;
+ussr_t_80bv_rm_shop;T-80BV-RM;
+ussr_t_80bv_rm_0;"<color+c8a5b2>Object 219M</color>
+T-80BV-RM";
+ussr_t_80bv_rm_1;T-80BV-RM;
 ussr_t_80bv_rm_2;Main Battle Tank;
 ussr_t_26_4_shop;T-26-4;
 ussr_t_26_4_0;T-26-4;
@@ -9531,7 +9532,7 @@ f_15j_kai_2;▅F-15;
 f_35a_japan_shop;▅F-35A;
 f_35a_japan_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ▅F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_japan_1;▅F-35A;
 f_35a_japan_2;▅F-35;
 ki_10_1_shop;Ki 10-I;
@@ -11699,7 +11700,7 @@ m_346fa_2;M-346;
 f_35a_italy_shop;⛨F-35A;
 f_35a_italy_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ⛨F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_italy_1;⛨F-35A;
 f_35a_italy_2;⛨F-35;
 ba_65_k14_l_shop;Ba.65 (K.14) L;
@@ -14538,7 +14539,7 @@ f_16c_block_40_barak_2_2;F-16;
 f_35i_adir_shop;F-35I;
 f_35i_adir_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 F-35I Adir
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35i_adir_1;F-35I;
 f_35i_adir_2;F-35;
 s_199_shop;S-199;
@@ -14873,7 +14874,7 @@ fa_18c_mlu_2_finland_2;♜F/A-18;
 f_35a_finland_shop;♜F-35A;
 f_35a_finland_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ♜F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_finland_1;♜F-35A;
 f_35a_finland_2;♜F-35;
 arado-196a-5_shop;♜Ar 196 A-5;
@@ -15290,7 +15291,7 @@ fa_18f_block_2_raaf_2;╨F/A-18;
 f_35a_raaf_shop;╨F-35A;
 f_35a_raaf_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ╨F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_raaf_1;╨F-35A;
 f_35a_raaf_2;╨F-35
 beaufort_mkviii_shop;╨Beaufort Mk. VIII;
@@ -15656,7 +15657,7 @@ hunter_f6_holland_2;◘Hunter;
 f_35a_netherlands_shop;◘F-35A;
 f_35a_netherlands_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 ◘F-35A Lightning II
-<color=#c0c0c0>Block 3F — Tech Refresh 3</color>";
+<color=#c0c0c0>Block 4 (40P01)</color>";
 f_35a_netherlands_1;◘F-35A;
 f_35a_netherlands_2;◘F-35;
 sb_25j_netherlands_shop;◘B-25K-5;
@@ -18020,6 +18021,7 @@ shop/group/j2m_group;J2M;
 shop/group/f_5_f_16_thailand_group;⚌F-5/F-16;
 shop/group/b6n_group;B6N;
 shop/group/d4y_group;D4Y;
+shop/group/firefly_p1y1_group;⚌Firefly/P1Y1
 shop/group/r2y2_group;R2Y2;
 shop/group/ki_49_1_group;Ki 49 (E);
 shop/group/ki_49_2_group;Ki 49 (L);
