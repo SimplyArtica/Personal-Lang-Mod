@@ -1063,6 +1063,8 @@ weapons/cn_pl12_default/short;K/AKK12
 weapons/cn_pl12_default;K/AKK12 Air-to-Air Missile
 weapons/cn_pl12a_default/short;PL12AE
 weapons/cn_pl12a_default;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_default_ejection/short;PL12AE
+weapons/cn_pl12a_default_ejection;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_sd10a_default/short;SD10A
 weapons/cn_sd10a_default;Shan Dian 10A Air-to-Air Missile
 weapons/cn_pl15_default/short;K/AKK15
