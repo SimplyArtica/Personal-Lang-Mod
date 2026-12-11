@@ -61,6 +61,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 
  
  - ### Weaponry:
+
 	- #### Added all new weapons from "Spectre 35" update.
 		- AIM-2000 → IRIS-T
 		- AIM-132 → ASRAAM Blk.2
@@ -83,6 +84,21 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
 	- TY90 → K/AKK90A
 	- Python 3 → Piton 3
+
+
+ - ### Modifications:
+
+	- #### Added new modifications from "Spectre 35" update.
+		- AIM-2000 → IRIS-T
+		- AIM-132 → ASRAAM
+		- PL-10 → K/AKK10
+		- MICA-IR → MICA IR
+		- RB 98 → rb 98
+		- Python 4 → Piton 4
+		- Python 5 → Piton 5
+	- All Chinese missile modifications updated to new names, as with the weapons themselves.
+	- Python 3 → Piton 3
+	- Kh-36 → Kh-36 / 69
 
 
  - ### Sensors:
