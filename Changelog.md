@@ -112,6 +112,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - #### Other:
 
 	- Removed hyphen from Chinese engine names. (ex. WP-6a → WP6A)
+	- GTD-1250 Uprated → GTD-1250G
 
 
  - ### Fixes:
