@@ -54,25 +54,33 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  
  - ### Weaponry:
 	- #### Added all new weapons from "Spectre 35" update.
-		- AIM-9X Block II → AIM-9X-2
 		- AIM-2000 → IRIS-T
 		- AIM-132 → ASRAAM Blk.2
 		- PL-10 → K/AKK10
 		- MICA-IR → MICA IR
 		- RB 98 → rb 98
+		- Python 4 → Piton 4
+		- Python 5 → Piton 5
 		- Mk 20 Rockeye → MK 20
+		- Kosaw → Kowsar
+		- Bina →Bīnā
+		- Yasin → Yāsīn
+		- Qadr → GBU-69/A
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
 	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
 	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
 	- TY90 → K/AKK90A
+	- Python 3 → Piton 3
 
 
  - ### Sensors:
 
 	- 226 → Model 226
 	- 1493 → Model 1493
+	- AN/APG-81 → Added IRST information
+	- KLJ-35 → Added IRST information
 
 
  - #### Other:
@@ -95,6 +103,10 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Added file to revert Chinese missiles back to the more commonly known designations.
 	- Added new vehicles to NATO file (Su-35S → Flanker-M)
 	- Added new vehicles to Israeli Nickname file. (F-35I → Adir)
+
+
+
+
 
 
 
