@@ -438,7 +438,7 @@ us_m3_bradley_0;"Cavalry Fighting Vehicle, M3
 us_m3_bradley_1;M3 CFV;
 us_m3_bradley_2;Infantry Fighting Vehicle;
 us_m1134_shop;M1134 ATGMV;
-us_m1134_0;"Anti-Tank Guided Missile Vehicle, M1134
+us_m1134_0;"Vehicle, Antitank Guided Missile, M1134
 <color=#849eb0>Stryker</color>";
 us_m1134_1;M1134 ATGMV;
 us_m1134_2;Missile Carrier;
@@ -744,7 +744,7 @@ us_skink_aa_kit_3rank_0;"▃Skink, Tank, Anti-Aircraft, 20mm, Quad
 us_skink_aa_kit_3rank_1;▃Skink (Hell);
 us_skink_aa_kit_3rank_2;SPAA;
 us_himag_shop;HIMAG-A;
-us_himag_0;High Mobility/Agility Test Vehicle;
+us_himag_0;High Mobility/Agility Test Vehicle - A;
 us_himag_1;HIMAG-A;
 us_himag_2;Light Tank;
 ;;
@@ -2378,9 +2378,9 @@ us_pt811_shop;PT-811;
 us_pt811_0;94’ Aluminum Motor Torpedo Boat, PT-811;
 us_pt811_1;PT-811;
 us_pt811_2;Torpedo Boat;
-us_mark6_shop;Mark VI;
-us_mark6_0;Mark VI Patrol Boat;
-us_mark6_1;Mark VI;
+us_mark6_shop;MK VI;
+us_mark6_0;78-Foot MK VI Patrol Boat, USS 78PB1201;
+us_mark6_1;MK VI;
 us_mark6_2;Fast Attack Craft;
 us_ashville_class_douglas_shop;Douglas;
 us_ashville_class_douglas_0;Asheville Class Motor Gun Boat, USS Douglas (PGM-100);
@@ -7155,7 +7155,7 @@ ussr_pr_1204_0;Project 1204 | Shmel Class Armored Gun Boat, AK-222;
 ussr_pr_1204_1;AK-222;
 ussr_pr_1204_2;Armored Gunboat;
 ussr_tk_1003_shop;TK-1003;
-ussr_tk_1003_0;TK-1003;
+ussr_tk_1003_0;S 14 Class, TK-1003;
 ussr_tk_1003_1;TK-1003;
 ussr_tk_1003_2;Motor Torpedo Boat;
 ussr_mbk_161_1943_shop;BK-501;
@@ -10740,6 +10740,12 @@ cn_vn_20_0;"VN20 Heavy Infantry Fighting Vehicle
 <color=#c0c0c0>Pèibèi AUS1 pàotǎ</color>";
 cn_vn_20_1;VN20 (AUS1);
 cn_vn_20_2;Infantry Fighting Vehicle;
+cn_t_34_85_tpo_50_shop;␗T-34 (TPO-50);
+cn_t_34_85_tpo_50_0;"␗T-34 Medium Tank
+<color=#c0c0c0>1944 Nián xiūdìng</color>
+<color=#c0c0c0></color>Cǎiyòng TPO-50</color>";
+cn_t_34_85_tpo_50_1;␗T-34 (TPO-50);
+cn_t_34_85_tpo_50_2;Medium Tank;
 cn_plz_45_shop;PLZ45;
 cn_plz_45_0;"PLZ45
 PLZ1988 Self-Propelled Howitzer";
@@ -12687,15 +12693,15 @@ fr_amx_30_super_shop;Super AMX 30;
 fr_amx_30_super_0;Engin principal de combat Super AMX 30;
 fr_amx_30_super_1;Super AMX 30;
 fr_amx_30_super_2;Main Battle Tank;
-fr_vbci2_mct30_shop;VBCI 2 (MCT-30);
-fr_vbci2_mct30_0;"Véhicule Blindé de Combat d’Infanterie 2
+fr_vbci2_mct30_shop;VBCI MK2 (MCT-30);
+fr_vbci2_mct30_0;"Véhicule Blindé de Combat d’Infanterie MK2
 <color=#c0c0c0>avec tourelle MCT-30</color>";
-fr_vbci2_mct30_1;VBCI 2 (MCT-30);
+fr_vbci2_mct30_1;VBCI MK2 (MCT-30);
 fr_vbci_mct30_2;Infantry Fighting Vehicle;
-fr_vbci_philoctetes_shop;VBCI MK2 (RCT-40);
+fr_vbci_philoctetes_shop;VBCI MK2 (RCT40);
 fr_vbci_philoctetes_0;"Véhicule Blindé de Combat d’Infanterie MK2
-<color=#c0c0c0>avec tourelle RCT-40</color>";
-fr_vbci_philoctetes_1;VBCI MK2 (RCT-40);
+<color=#c0c0c0>avec tourelle RCT40</color>";
+fr_vbci_philoctetes_1;VBCI MK2 (RCT40);
 fr_vbci_philoctetes_2;Infantry Fighting Vehicle;
 fr_lorraine_155_shop;Lorraine 155 Mle.50;
 fr_lorraine_155_0;Lorraine automoteur de 155 mm modèle 1950;

@@ -783,8 +783,8 @@ weapons/uk_redtop/short;Red Top
 weapons/uk_redtop;Red Top
 weapons/uk_sraam/short;SRAAM
 weapons/uk_sraam;SRAAM “Taildog”
-weapons/uk_aim132_asraam/short;ASRAAM
-weapons/uk_aim132_asraam;Advanced Short Range Air to Air Missile
+weapons/uk_aim132_asraam/short;ASRAAM Block 2
+weapons/uk_aim132_asraam;Advanced Short Range Air to Air Missile Block 2
 weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
@@ -893,12 +893,12 @@ weapons/il_shafrir_1/short;Shafrir 1
 weapons/il_shafrir_1;Shafrir 1
 weapons/il_shafrir_2/short;Shafrir 2
 weapons/il_shafrir_2;Shafrir 2
-weapons/il_pyton_3/short;Python 3
-weapons/il_pyton_3;Python 3
-weapons/il_pyton_4/short;Python 4
-weapons/il_pyton_4;Python 4
-weapons/il_python_5/short;Python 5
-weapons/il_python_5;Python 5
+weapons/il_python_3/short;Piton 3
+weapons/il_python_3;Piton 3
+weapons/il_python_4/short;Piton 4
+weapons/il_python_4;Piton 4
+weapons/il_python_5/short;Piton 5
+weapons/il_python_5;Piton 5
 weapons/il_derby/short;Derby
 weapons/il_derby;Derby
 ;
@@ -1031,8 +1031,8 @@ weapons/uk_firestreak_default/short;Firestreak
 weapons/uk_firestreak_default;Firestreak
 weapons/uk_sraam_default/short;SRAAM
 weapons/uk_sraam_default;SRAAM “Taildog”
-weapons/uk_aim132_asraam_default/short;ASRAAM
-weapons/uk_aim132_asraam_default;Advanced Short Range Air to Air Missile
+weapons/uk_aim132_asraam_default/short;ASRAAM Block 2
+weapons/uk_aim132_asraam_default;Advanced Short Range Air to Air Missile Block 2
 weapons/uk_skyflash_aim_7_dogfight_default/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_default;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
@@ -1107,12 +1107,12 @@ weapons/swd_rb99_default;jaktrobot 99
 ;
 weapons/il_shafrir_2_default/short;Shafrir 2
 weapons/il_shafrir_2_default;Shafrir 2
-weapons/il_pyton_3_default/short;Python 3
-weapons/il_pyton_3_default;Python 3
-weapons/il_python_4_default/short;Python 4
-weapons/il_python_4_default;Python 4
-weapons/il_python_5_default/short;Python 5
-weapons/il_python_5_default;Python 5
+weapons/il_python_3_default/short;Piton 3
+weapons/il_python_3_default;Piton 3
+weapons/il_python_4_default/short;Piton 4
+weapons/il_python_4_default;Piton 4
+weapons/il_python_5_default/short;Piton 5
+weapons/il_python_5_default;Piton 5
 weapons/il_derby_default/short;Derby
 weapons/il_derby_default;Derby
 ;
@@ -1186,8 +1186,8 @@ weapons/us_apkws_m151;AGR-20A Advanced Precision Kill Weapon System
 weapons/us_apkws_m151/short;AGR-20A
 weapons/us_apkws_m282;AGR-20B Advanced Precision Kill Weapon System
 weapons/us_apkws_m282/short;AGR-20B
-weapons/ir_bina/short;Bina
-weapons/ir_bina;Bina
+weapons/ir_bina/short;Bīnā
+weapons/ir_bina;Bīnā
 ;
 weapons/fr_as30_switzerland/short;Flz.Lwf. LB 66
 weapons/fr_as30_switzerland;Flugzeug Lenkwaffe Luft-Boden 66 NORAS
@@ -1738,10 +1738,10 @@ weapons/us_500lb_gbu_62_ljdam_er/short;500lb GBU-62(V)1/B
 weapons/us_500lb_gbu_62_ljdam_er;Bomb, Guided, GBU-62(V)1/B LJDAM-ER
 weapons/us_2000lb_gbu_64_jdam_er/short;2000lb GBU-64(V)1/B
 weapons/us_2000lb_gbu_64_jdam_er;Bomb, Guided, GBU-64(V)1/B JDAM-ER
-weapons/ir_yasin/short;Yasin;
-weapons/ir_yasin;Yasin;
-weapons/ir_qadr/short;Qadr
-weapons/ir_qadr;Qadr
+weapons/ir_yasin/short;Yāsīn;
+weapons/ir_yasin;Yāsīn;
+weapons/ir_qadr/short;GBU-67/9A
+weapons/ir_qadr;GBU-67/9A Qadr
 ;
 weapons/de_hs293a1/short;Hs 293 A-1
 weapons/de_hs293a1;1000 kg Hs 293 A-1 guided bomb
@@ -3191,8 +3191,8 @@ weapons/ir_yasser/short;Yāsir
 weapons/ir_yasser;Yāsir rockets
 weapons/ir_fadak_1/short;Fadak-1
 weapons/ir_fadak_1;Fadak-1 rockets
-weapons/ir_kosar/short;Kosar
-weapons/ir_kosar;Kosar rockets
+weapons/ir_kosar/short;Kowsar
+weapons/ir_kosar;Kowsar rockets
 weapons/ir_shafagh/short;Shafagh
 weapons/ir_shafagh;Shafagh rockets
 ;

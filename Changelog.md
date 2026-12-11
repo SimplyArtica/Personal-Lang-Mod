@@ -11,6 +11,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
 		- M1134 → M1134 ATGMV
 		- HIMAG → HIMAG-A
+		- Mark VI → MK VI
 		- USS Juneau → Juneau
 		- USS Dolphin → Dolphin
 		- USS Cachalot → Cachalot
@@ -21,7 +22,6 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- U-292 → U 292
 		- U-167 → U 167
 		- U-45 → U 45
-		- T-80BV-RM → Obj. 219M
 		- MiG-29M2 - Added Egyptian icon
 		- MiG-29K - Added Indian icon
 		- F-35A (RAAF) - Added Australian icon
@@ -33,7 +33,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- J-15 → J15
 		- J-35 → J35
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
-		- VBCI/T40 → VBCI MK2 (RCT-40)
+		- VBCI/T40 → VBCI MK2 (RCT40)
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18A-18 → FA-18A-18
 	- F/A-18C-30 → FA-18C-30
@@ -50,6 +50,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- JAS 39EBS HU → JAS 39EBS HU C. Added "Materielsystem 20 Block I" to the stat card.
 	- Removed block and factory code information from both Australian AF/A-18s.
 	- Manufactrer names of Soviet aircraft formatted to look a bit nicer. (XXXX Design Bureau | OKB-## → OKB-## — XXXX Design Bureau)
+	- VBCI 2 (MCT-30) → VBCI MK2 (MCT-30)
 
  
  - ### Weaponry:
@@ -65,7 +66,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- Kosaw → Kowsar
 		- Bina →Bīnā
 		- Yasin → Yāsīn
-		- Qadr → GBU-69/A
+		- Qadr → GBU-67/9A
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.

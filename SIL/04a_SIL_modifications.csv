@@ -790,12 +790,12 @@ modification/fr_aam_shafrir;Shafrir 1
 modification/fr_aam_shafrir/desc;Allows the mounting of Shafrir 1 IR guided air-to-air missiles.
 modification/fr_aam_shafrir_2;Shafrir 2
 modification/fr_aam_shafrir_2/desc;Allows the mounting of Shafrir 2 IR guided air-to-air missiles.
-modification/il_python_3;Python 3
-modification/il_python_3/desc;Allows the mounting of Python 3 IR guided air-to-air missiles.
-modification/il_python_4;Python 4
-modification/il_python_4/desc;Allows the mounting of Pyhton 4 IR guided air-to-air missiles.
-modification/il_python_5;Python 5
-modification/il_python_5/desc;Allows the mounting of Python 5 IIR guided air-to-air missiles.
+modification/il_python_3;Piton 3
+modification/il_python_3/desc;Allows the mounting of Piton 3 IR guided air-to-air missiles.
+modification/il_python_4;Piton 4
+modification/il_python_4/desc;Allows the mounting of Piton 4 IR guided air-to-air missiles.
+modification/il_python_5;Piton 5
+modification/il_python_5/desc;Allows the mounting of Piton 5 IIR guided air-to-air missiles.
 modification/il_derby;Derby
 modification/il_derby/desc;Allows the mounting of Derby ARH guided air-to-air missiles.
 ;
@@ -869,8 +869,8 @@ modification/us_agm_65;AGM-65
 modification/us_agm_65/desc;Allows the mounting of the following variants of the AGM-65 Maverick: {unlockWeapons}
 modification/anti_radiation_missile_agm_122;AGM-122
 modification/anti_radiation_missile_agm_122/desc;Allows the mounting of AGM-122 Sidearm anti-radiation missiles.
-modification/ir_bina;Bina
-modification/ir_bina/desc;Allows the mounting of Bina laser guided air-to-ground missiles.
+modification/ir_bina;Bīnā
+modification/ir_bina/desc;Allows the mounting of Bīnā laser guided air-to-ground missiles.
 ;
 modification/flz_lwf_lb_66;Flz.Lwf. LB 66
 modification/flz_lwf_lb_66/desc;Allows the mounting of Flz.Lwf.LB 66 radio guided air-to-ground missiles.
@@ -1135,10 +1135,10 @@ modification/us_ljdam;LJDAM
 modification/us_ljdam/desc;Allows the mounting of the following LJDAM guided bombs: {unlockWeapons}
 modification/us_gbu_53;GBU-53/B
 modification/us_gbu_53/desc;Allows the mounting of GBU-53/B IR guided bombs.
-modification/ir_yasin;Yasin
-modification/ir_yasin/desc;Allows the mounting of Yasin satellite guided bombs.
-modification/ir_qadr;Qadr
-modification/ir_qadr/desc;Allows the mounting of Qadr TV guided bombs.
+modification/ir_yasin;Yāsīn
+modification/ir_yasin/desc;Allows the mounting of Yāsīn satellite guided bombs.
+modification/ir_qadr;GBU-67/9A
+modification/ir_qadr/desc;Allows the mounting of GBU-67/9A Qadr TV guided bombs.
 ;
 modification/de_hosbo_glide_bomb;HOSBO
 modification/de_hosbo_glide_bomb/desc;Allows the mounting of HOSBO IR guided bombs.
