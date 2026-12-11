@@ -827,6 +827,8 @@ weapons/cn_pl12a/short;PL12AE
 weapons/cn_pl12a;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_pl12a_ejection/short;PL12AE
 weapons/cn_pl12a_ejection;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_foldable_ejection/short;PL12AE
+weapons/cn_pl12a_foldable_ejection;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_sd10a/short;SD10A
 weapons/cn_sd10a;Shan Dian 10A Air-to-Air Missile
 weapons/cn_pl15/short;K/AKK15
@@ -1065,8 +1067,10 @@ weapons/cn_pl12_default/short;K/AKK12
 weapons/cn_pl12_default;K/AKK12 Air-to-Air Missile
 weapons/cn_pl12a_default/short;PL12AE
 weapons/cn_pl12a_default;Pī Lì 12AE Air-to-Air Missile
-weapons/cn_pl12a_default_ejection/short;PL12AE
-weapons/cn_pl12a_default_ejection;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_ejection_default/short;
+weapons/cn_pl12a_ejection_default;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_foldable_ejection_default/short;PL12AE
+weapons/cn_pl12a_foldable_ejection_default;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_sd10a_default/short;SD10A
 weapons/cn_sd10a_default;Shan Dian 10A Air-to-Air Missile
 weapons/cn_pl15_default/short;K/AKK15
@@ -1250,8 +1254,16 @@ weapons/su_kh_59mk/short;Kh-59MK
 weapons/su_kh_59mk;Izd.D-9M | Kh-59MK Ovod-MK
 weapons/su_kh_59mke/short;Kh-59MKE
 weapons/su_kh_59mke;Izd.D-9M | Kh-59MKE Ovod-MKE
+weapons/su_kh_59mk2/short;Kh-59MK2
+weapons/su_kh_59mk2;Kh-59MK2
+weapons/su_kh_59mk2_cluster/short;Kh-59MK2 (Cluster)
+weapons/su_kh_59mk2_cluster;Kh-59MK2 (Cluster Warhead)
 weapons/su_kh_66/short;Kh-66
 weapons/su_kh_66;Izd.66 | Kh-66
+weapons/su_kh_69/short;Kh-69
+weapons/su_kh_69;Kh-69
+weapons/su_kh_69_cluster/short;Kh-69 (Cluster)
+weapons/su_kh_69_cluster;Kh-69 (Cluster Warhead)
 weapons/su_9M14M/short;9M14M
 weapons/su_9M14M;9K14M | 9M14M Malyutka-M
 weapons/su_9M14-2/short;9M14-2

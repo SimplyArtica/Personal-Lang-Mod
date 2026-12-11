@@ -903,10 +903,10 @@ modification/su_25_x29te;Kh-29TE
 modification/su_25_x29te/desc;Allows the mounting of Kh-29TE TV guided air-to-ground missiles.
 modification/su_x29te_x59m;Kh-29 / 59
 modification/su_x29te_x59m/desc;Allows the mounting of Kh-29TE and Kh-59M TV guided air-to-ground missiles.
-modification/su_grom;Kh-36
-modification/su_grom/desc;Allows the mounting of Kh-36 Grom satellite guided bombs.
-modification/su_grom_e;Kh-36
-modification/su_grom_e/desc;Allows the mounting of Kh-36 Grom-E satellite guided bombs.
+modification/su_grom;Kh-36 / 69
+modification/su_grom/desc;Allows the mounting of the following types of long range munitions: {unlockWeapons}
+modification/su_grom_e;Kh-36 / 69
+modification/su_grom_e/desc;Allows the mounting of the following types of long range munitions: {unlockWeapons}
 modification/su_25_x38ml;Kh-38ML
 modification/su_25_x38ml/desc;Allows the mounting of Kh-38ML laser guided air-to-ground missiles.
 modification/su_25_x38mt;Kh-38MT
