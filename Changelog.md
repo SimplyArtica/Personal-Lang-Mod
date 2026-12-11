@@ -74,6 +74,8 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- Bina →Bīnā
 		- Yasin → Yāsīn
 		- Qadr → GBU-67/9A
+		- Kh-59MK2 cluster → Kh-59MK2 (Cluster)
+		- Kh-69 cluster → Kh-69 (Cluster)
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
