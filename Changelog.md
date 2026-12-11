@@ -28,6 +28,8 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- HMS King George V → King George V
 		- MMPM → BXD10 (MMPM)
 		- F-16BM → F-16BM-15
+		- T-34-85 (TPO-50) → T-34 (TPO-50)
+		- VN20 → VN20 (AUS1)
 		- J-15 → J15
 		- J-35 → J35
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
@@ -54,7 +56,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- #### Added all new weapons from "Spectre 35" update.
 		- AIM-9X Block II → AIM-9X-2
 		- AIM-2000 → IRIS-T
-		- AIM-132 → ASRAAM
+		- AIM-132 → ASRAAM Blk.2
 		- PL-10 → K/AKK10
 		- MICA-IR → MICA IR
 		- RB 98 → rb 98
@@ -64,6 +66,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Reworked all of the us guided missile stat cards.
 	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
 	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
+	- TY90 → K/AKK90A
 
 
  - ### Sensors:
