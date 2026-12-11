@@ -11,6 +11,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
 		- M1134 → M1134 ATGMV
 		- HIMAG → HIMAG-A
+		- F-35A → F-35A-3F
 		- Mark VI → MK VI
 		- USS Juneau → Juneau
 		- USS Dolphin → Dolphin
@@ -18,22 +19,27 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- USS Porpoise → Porpoise
 		- Leopard A3A1 → KPz Leopard 1 A3A1
 		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
+		- F-35A → F-35A-4
 		- U-27 → U 27
 		- U-292 → U 292
 		- U-167 → U 167
 		- U-45 → U 45
 		- MiG-29M2 - Added Egyptian icon
 		- MiG-29K - Added Indian icon
-		- F-35A (RAAF) - Added Australian icon
+		- F-35A → F-35A-3F - Added RAAF icon
 		- HMS King George V → King George V
 		- MMPM → BXD10 (MMPM)
 		- F-16BM → F-16BM-15
+		- F-35A → F-35A-3F
 		- T-34-85 (TPO-50) → T-34 (TPO-50)
 		- VN20 → VN20 (AUS1)
 		- J-15 → J15
 		- J-35 → J35
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
+		- F-35A → F-35A-3F - Added Italian icon
 		- VBCI/T40 → VBCI MK2 (RCT40)
+		- F-35A → F-35A-3F - Added Dutch icon
+		- F-35A → F-35A-3F - Added Finnish icon, added Finnish nickname "Sisu"
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
 	- F/A-18A-18 → FA-18A-18
 	- F/A-18C-30 → FA-18C-30
@@ -51,6 +57,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Removed block and factory code information from both Australian AF/A-18s.
 	- Manufactrer names of Soviet aircraft formatted to look a bit nicer. (XXXX Design Bureau | OKB-## → OKB-## — XXXX Design Bureau)
 	- VBCI 2 (MCT-30) → VBCI MK2 (MCT-30)
+	- Changed Finnish F-18C and F/A-18C MLU-2 nickname from "Hornet" to "Taivaan Helmi"
 
  
  - ### Weaponry:
@@ -104,6 +111,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Added file to revert Chinese missiles back to the more commonly known designations.
 	- Added new vehicles to NATO file (Su-35S → Flanker-M)
 	- Added new vehicles to Israeli Nickname file. (F-35I → Adir)
+	- Added new vehicles to Finnish Designation file (F-35A-3F → JF)
 
 
 

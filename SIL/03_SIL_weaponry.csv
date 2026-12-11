@@ -948,6 +948,8 @@ weapons/us_aim9p_sidewinder_default/short;AIM-9P-1
 weapons/us_aim9p_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-1 Sidewinder
 weapons/us_aim9p4_sidewinder_default/short;AIM-9P-4
 weapons/us_aim9p4_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-4 Sidewinder
+weapons/us_aim9p5_sidewinder_default/short;AIM-9P-5
+weapons/us_aim9p5_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9P-5 Sidewinder
 weapons/us_aim9x_sidewinder_default/short;AIM-9X-1
 weapons/us_aim9x_sidewinder_default;Guided Missile, Intercept-Aerial, AIM-9X-1 Sidewinder
 weapons/us_aim9x_block_2_sidewinder_default/short;AIM-9X-2

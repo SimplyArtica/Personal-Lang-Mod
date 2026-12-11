@@ -981,10 +981,10 @@ F-16C-52Q-CF Fighting Falcon
 <color=#c0c0c0>Post Block Integration Team</color>";
 f_16c_block_52_aesa_1;F-16C;
 f_16c_block_52_aesa_2;F-16;
-f_35a_shop;F-35A;
+f_35a_shop;F-35A-3F;
 f_35a_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+F-35A-3F Lightning II
+<color=#c0c0c0>Block 3F (TR-3)</color>";
 f_35a_1;F-35A;
 f_35a_2;F-35;
 p_35a_shop;P-35A;
@@ -3674,10 +3674,10 @@ tornado_ids_de_assta3_sle_0;"<color=#87a4f5>Messerschmitt-Bölkow-Blohm</color>
 <color=#c0c0c0>Avionics System Software Tornado in Ada 3.1 | Service Life Extension</color>";
 tornado_ids_de_assta3_sle_1;◄IDS-Tornado;
 tornado_ids_de_assta3_sle_2;◄Tornado;
-f_35a_germany_shop;◄F-35A;
+f_35a_germany_shop;◄F-35A-4;
 f_35a_germany_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-◄F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+◄F-35A-4 Lightning II
+<color=#c0c0c0>Block 4 Increment I</color>";
 f_35a_germany_1;◄F-35A;
 f_35a_germany_2;◄F-35;
 hs-123a-1_shop;Hs 123 A-1;
@@ -9529,10 +9529,10 @@ f_15j_kai_0;"<color=#87a4f5>Mitsubishi Jūkōgyō K.K.</color>
 <color=#c0c0c0>Mid-Term Defense Program | C14 Batch</color>";
 f_15j_kai_1;▅F-15J;
 f_15j_kai_2;▅F-15;
-f_35a_japan_shop;▅F-35A;
+f_35a_japan_shop;▅F-35A-3F;
 f_35a_japan_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-▅F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+▅F-35A-3F Lightning II
+<color=#c0c0c0>Block 3F (TR-3)</color>";
 f_35a_japan_1;▅F-35A;
 f_35a_japan_2;▅F-35;
 ki_10_1_shop;Ki 10-I;
@@ -11703,10 +11703,10 @@ m_346fa_0;"<color=#87a4f5>Alenia Aeronautica & Aermacchi</color>
 M-346FA Master";
 m_346fa_1;M-346F;
 m_346fa_2;M-346;
-f_35a_italy_shop;⛨F-35A;
+f_35a_italy_shop;⛨F-35A-3F;
 f_35a_italy_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-⛨F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+⛨F-35A-3F Lightning II
+<color=#c0c0c0>Block 3F (TR-3)</color>";
 f_35a_italy_1;⛨F-35A;
 f_35a_italy_2;⛨F-35;
 ba_65_k14_l_shop;Ba.65 (K.14) L;
@@ -14545,7 +14545,7 @@ f_16c_block_40_barak_2_2;F-16;
 f_35i_adir_shop;F-35I;
 f_35i_adir_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
 F-35I Adir
-<color=#c0c0c0>Block 4 (40P01)</color>";
+<color=#c0c0c0>Block 3 (TR-3)</color>";
 f_35i_adir_1;F-35I;
 f_35i_adir_2;F-35;
 s_199_shop;S-199;
@@ -14868,19 +14868,19 @@ mig_21_bis_finland_1;♜MiG-21bis;
 mig_21_bis_finland_2;♜MiG-21;
 fa_18c_finland_shop;♜F-18C;
 fa_18c_finland_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-♜F-18C Hornet";
+♜F-18C Taivaan Helmi";
 fa_18c_finland_1;♜F-18C;
 fa_18c_finland_2;♜F-18;
 fa_18c_mlu_2_finland_shop;♜F/A-18C MLU-2;
 fa_18c_mlu_2_finland_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-♜F/A-18C Hornet
+♜F/A-18C Taivaan Helmi
 <color=#c0c0c0>Mid-Life Upgrade 2</color>";
 fa_18c_mlu_2_finland_1;♜F/A-18C;
 fa_18c_mlu_2_finland_2;♜F/A-18;
-f_35a_finland_shop;♜F-35A;
+f_35a_finland_shop;♜F-35A-3F;
 f_35a_finland_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-♜F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+♜F-35A-3F Sisu
+<color=#c0c0c0>Block 3F (TR-3)</color>";
 f_35a_finland_1;♜F-35A;
 f_35a_finland_2;♜F-35;
 arado-196a-5_shop;♜Ar 196 A-5;
@@ -15294,10 +15294,10 @@ fa_18f_block_2_raaf_0;"<color=#87a4f5>Boeing Defense, Space & Security</color>
 ╨F/A-18F-2-MC Super Hornet";
 fa_18f_block_2_raaf_1;╨F/A-18F;
 fa_18f_block_2_raaf_2;╨F/A-18;
-f_35a_raaf_shop;╨F-35A;
+f_35a_raaf_shop;╨F-35A-3F;
 f_35a_raaf_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-╨F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+╨F-35A-3F Lightning II
+<color=#c0c0c0>Block 3 (TR-3)</color>";
 f_35a_raaf_1;╨F-35A;
 f_35a_raaf_2;╨F-35
 beaufort_mkviii_shop;╨Beaufort Mk. VIII;
@@ -15660,10 +15660,10 @@ hunter_f6_holland_0;"<color=#87a4f5>Hawker Aircraft Ltd.</color>
 ◘Hunter F. Mk. 6";
 hunter_f6_holland_1;◘Hunter F. 6;
 hunter_f6_holland_2;◘Hunter;
-f_35a_netherlands_shop;◘F-35A;
+f_35a_netherlands_shop;◘F-35A-3F;
 f_35a_netherlands_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
-◘F-35A Lightning II
-<color=#c0c0c0>Block 4 (40P01)</color>";
+◘F-35A-3F Lightning II
+<color=#c0c0c0>Block 3F (TR-3)</color>";
 f_35a_netherlands_1;◘F-35A;
 f_35a_netherlands_2;◘F-35;
 sb_25j_netherlands_shop;◘B-25K-5;

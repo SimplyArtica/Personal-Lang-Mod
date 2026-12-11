@@ -38,15 +38,21 @@ mig_21_bis_finland_1;MGB
 mig_21_bis_finland_2;MGB
 fa_18c_finland_shop;HN
 fa_18c_finland_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-HN “Hornet”"
+HN “Taivaan Helmi”"
 fa_18c_finland_1;HN
 fa_18c_finland_2;HN
 fa_18c_mlu_2_finland_shop;HN (MLU2)
 fa_18c_mlu_2_finland_0;"<color=#87a4f5>McDonnell Douglas Corporation</color>
-HN “Hornet”
+HN “Taivaan Helmi”
 <color=#c0c0c0>Mid-Life Upgrade 2</color>"
 fa_18c_mlu_2_finland_1;HN (MLU2)
 fa_18c_mlu_2_finland_2;HN
+f_35a_finland_shop;JF;
+f_35a_finland_0;"<color=#87a4f5>Lockheed Martin Aeronautics</color>
+JF "Sisu"
+<color=#c0c0c0>Block 3F (TR-3)</color>";
+f_35a_finland_1;JF;
+f_35a_finland_2;JF;
 ;
 ju-88a-4_finland_shop;JK (1943)
 ju-88a-4_finland_0;"<color=#87a4f5>Junkers Flugzeug- Und Motorenwerke AG</color>
