@@ -72,8 +72,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
  - ### Weaponry:
 
 	- #### Added all new weapons from "Spectre 35" update.
-		- AIM-2000 → IRIS-T
-		- AIM-132 → ASRAAM Blk.2
+		- ASRAAM → ASRAAM Blk.2
 		- PL-10 → K/AKK10
 		- MICA-IR → MICA IR
 		- RB 98 → rb 98
@@ -81,7 +80,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- Python 5 → Piton 5
 		- Mk 20 Rockeye → MK 20
 		- Kosaw → Kowsar
-		- Bina →Bīnā
+		- Bina → Bīnā
 		- Yasin → Yāsīn
 		- Qadr → GBU-67/9A
 		- Kh-59MK2 cluster → Kh-59MK2 (Cluster)
