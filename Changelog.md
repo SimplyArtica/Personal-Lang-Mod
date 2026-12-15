@@ -38,6 +38,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- C1 HITFACT Mk.2 → Ariete (HITFACT)
 		- F-35A → F-35A-3F - Added Italian icon
 		- VBCI/T40 → VBCI MK2 (RCT40)
+		- Mirage 2000-9EAD - Added a new UAE icon
 		- F-35A → F-35A-3F - Added Dutch icon
 		- F-35A → F-35A-3F - Added Finnish icon, added Finnish nickname "Sisu"
 	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
@@ -64,7 +65,8 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Updated year specification of Hunter Mk.58A to new format. (was forgotten)
 	- Updated year specification of Il-8 to new format. (was forgotten)
 	- Moved "(Prototype No.1)" to it's own line in JH7A (No.1) stat card.
-	- Added "Operation Capability Upgrade" to the stat card of Belgian F-16A-15OCU. 
+	- Added "Operation Capability Upgrade" to the stat card of Belgian F-16A-15OCU.
+	- Added unique UAE icon ahead of AMV (2K23) name.
 
  
  - ### Weaponry:
@@ -127,7 +129,9 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Updated new loading screen titles:
 		- F-35A → F-35A-3F
 		- J-35 → J35
-	- Added missing text for recent event names (Coastal Defender, and Dragon Tank)
+	- Added missing text for recent event names. (Coastal Defender, and Dragon Tank)
+	- Added 2 dozen missing titles from pre-orders, battle passes, and other events. (I just completely forgot about titles the last 6 months oops)
+	- Updated the names of vehicles in the description of MANY pre-order titles.
 
 
  - ### Fixes:
@@ -140,6 +144,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed incorrect name of J10CE in Nato Name addon file.
 	- Fixed all year specifications in the Nato Name addon file, because it was forgotten when that entire update happened.
 	- Fixed an extremely bad typo in F-15I stat card. (shockingly, "F-15I Ra'amKW 1 A" was not correct lmao)
+	- Fixed title description for Predator pre-order title (I literally left it WIP on accident whoops)
 
 
  - ### Add-On Files:
