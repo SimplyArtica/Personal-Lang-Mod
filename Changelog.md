@@ -117,9 +117,10 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 
 	- 226 → Model 226
 	- 1493 → Model 1493
-	- AN/APG-81 → Added IRST information
-	- KLJ-35 → Added IRST information
+	- AN/APG-81 → Added IRST information (AN/AAQ-40)
+	- KLJ-35 → Added IRST information (EORD-31)
 	- Countermeasure text changed. "26 mm" and "50 mm" are no more. Instead, they are listed as "Countermeasures [S]" and "Countermeasures [L]" respectively.
+	- ES-05A Raven → ES-05/A Raven - Added missing IRST information (Skyward-G)
 
 
  - ### Other:

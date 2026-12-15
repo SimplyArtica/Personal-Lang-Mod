@@ -598,6 +598,8 @@ weapons/us_aim7m_sparrow_f_14/short;AIM-7M
 weapons/us_aim7m_sparrow_f_14;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_15/short;AIM-7M
 weapons/us_aim7m_sparrow_f_15;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15_ejection/short;AIM-7M
+weapons/us_aim7m_sparrow_f_15_ejection;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_16/short;AIM-7M
 weapons/us_aim7m_sparrow_f_16;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_fa_18/short;AIM-7M
@@ -658,6 +660,8 @@ weapons/us_aim_120a_ejection/short;AIM-120A
 weapons/us_aim_120a_ejection;Guided Missile, Intercept-Aerial, AIM-120A AMRAAM
 weapons/us_aim_120b/short;AIM-120B
 weapons/us_aim_120b;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
+weapons/us_aim_120b_ejection/short;AIM-120B
+weapons/us_aim_120b_ejection;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120b_bol_pod/short;AIM-120B
 weapons/us_aim_120b_bol_pod;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120c_5/short;AIM-120C-5
@@ -699,8 +703,12 @@ weapons/sws_flz_lwf_ll_64/short;Flz.Lwf. LL 64/79
 weapons/sws_flz_lwf_ll_64;Flugzeug Lenkwaffe Luft-Luft 64/79 FALCO
 weapons/us_aim_120b_switzerland/short;Flz.Lwf. LL 97
 weapons/us_aim_120b_switzerland;Flugzeug Lenkwaffe Luft-Luft 97 AMRAAM
+weapons/us_aim_120b_switzerland_ejection/short;Flz.Lwf. LL 97
+weapons/us_aim_120b_switzerland_ejection;Flugzeug Lenkwaffe Luft-Luft 97 AMRAAM
 weapons/us_aim_120c_5_switzerland/short;Flz.Lwf. LL 97/17
 weapons/us_aim_120c_5_switzerland;Flugzeug Lenkwaffe Luft-Luft 97/17 AMRAAM
+weapons/us_aim_120c_5_switzerland_ejection/short;Flz.Lwf. LL 97/17
+weapons/us_aim_120c_5_switzerland_ejection;Flugzeug Lenkwaffe Luft-Luft 97/17 AMRAAM
 ;
 weapons/su_r_3s/short;R-3S
 weapons/su_r_3s;Izd.310 | R-3S
@@ -789,6 +797,8 @@ weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_tornado;Skyflash 3000 PreTEMP
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_temp/short;Skyflash SuperTEMP
 weapons/uk_skyflash_temp;Skyflash 6000 SuperTEMP
 weapons/us_starstreak/short;Starstreak
@@ -800,6 +810,8 @@ weapons/jp_aam3/short;AAM-3
 weapons/jp_aam3;Type 90 | AAM-3
 weapons/jp_aam4/short;AAM-4
 weapons/jp_aam4;Type 99 | AAM-4
+weapons/jp_aam4_ejection/short;AAM-4
+weapons/jp_aam4_ejection;Type 99 | AAM-4
 ;
 weapons/su_pl2/short;K/AKK2
 weapons/su_pl2;K/AKK2 Air-to-Air Missile
@@ -861,8 +873,12 @@ weapons/fr_r_550_magic_2/short;Magic 2
 weapons/fr_r_550_magic_2;R.550 Magic 2
 weapons/fr_mica_em/short;MICA EM
 weapons/fr_mica_em;MICA EM
+weapons/fr_mica_em_ejection/short;MCIA EM
+weapons/fr_mica_em_ejection;MICA EM
 weapons/fr_mica_ir/short;MICA IR
 weapons/fr_mica_ir;MICA IR
+weapons/fr_mica_ir_ejection/short;MICA IR
+weapons/fr_mica_ir_ejection;MICA IR
 weapons/atam_mistral/short;Mistral
 weapons/atam_mistral;Mistral
 weapons/atam_mistral_a129/short;Mistral
@@ -903,6 +919,8 @@ weapons/il_python_5/short;Piton 5
 weapons/il_python_5;Piton 5
 weapons/il_derby/short;Derby
 weapons/il_derby;Derby
+weapons/il_derby_ejection/short;Derby
+weapons/il_derby_ejection;Derby
 ;
 ;
 ;
@@ -918,6 +936,8 @@ weapons/us_aim7m_sparrow_default/short;AIM-7M
 weapons/us_aim7m_sparrow_default;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7m_sparrow_f_15_default/short;AIM-7M
 weapons/us_aim7m_sparrow_f_15_default;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
+weapons/us_aim7m_sparrow_f_15_ejection_default/short;AIM-7M
+weapons/us_aim7m_sparrow_f_15_ejection_default;Guided Missile, Intercept-Aerial, AIM-7M Sparrow
 weapons/us_aim7p_sparrow_fa_18_default/short;AIM-7P-2
 weapons/us_aim7p_sparrow_fa_18_default;Guided Missile, Intercept-Aerial, AIM-7P-2 Sparrow
 weapons/us_aim9b_sidewinder_default/short;AIM-9B
@@ -968,8 +988,12 @@ weapons/us_aim_120a_default_ejection/short;AIM-120A
 weapons/us_aim_120a_default_ejection;Guided Missile, Intercept-Aerial, AIM-120A AMRAAM
 weapons/us_aim_120b_default/short;AIM-120B
 weapons/us_aim_120b_default;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
+weapons/us_aim_120b_ejection_default/short;AIM-120B
+weapons/us_aim_120b_ejection_default;Guided Missile, Intercept-Aerial, AIM-120B AMRAAM
 weapons/us_aim_120c_5_default/short;AIM-120C-5
 weapons/us_aim_120c_5_default;Guided Missile, Intercept-Aerial, AIM-120C-5 AMRAAM
+weapons/us_aim_120c_5_ejection_default/short;AIM-120C-5
+weapons/us_aim_120c_5_ejection_default;Guided Missile, Intercept-Aerial, AIM-120C-5 AMRAAM
 weapons/us_aim_120d_default/short;AIM-120D-1
 weapons/us_aim_120d_default;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
 weapons/us_aim_120d_default_ejection/short;AIM-120D-1
@@ -983,8 +1007,12 @@ weapons/sws_flz_lwf_63_80/short;Flz.Lwf. LL 63/80
 weapons/sws_flz_lwf_63_80;Flugzeug Lenkwaffe Luft-Luft 63/80 SIWA
 weapons/us_aim_120b_default_switzerland/short;Flz.Lwf. LL 97
 weapons/us_aim_120b_default_switzerland;Flugzeug Lenkwaffe Luft-Luft 97 AMRAAM
+weapons/us_aim_120b_ejection_default_switzerland/short;Flz.Lwf. LL 97
+weapons/us_aim_120b_ejection_default_switzerland;Flugzeug Lenkwaffe Luft-Luft 97 AMRAAM
 weapons/us_aim_120c_5_default_switzerland/short;Flz.Lwf. LL 97/17
 weapons/us_aim_120c_5_default_switzerland;Flugzeug Lenkwaffe Luft-Luft 97/17 AMRAAM
+weapons/us_aim_120c_5_ejection_default_switzerland/short;Flz.Lwf. LL 97/17
+weapons/us_aim_120c_5_ejection_default_switzerland;Flugzeug Lenkwaffe Luft-Luft 97/17 AMRAAM
 ;
 weapons/su_r_3s_default/short;R-3S
 weapons/su_r_3s_default;Izd.310 | R-3S
@@ -1041,6 +1069,8 @@ weapons/uk_skyflash_aim_7_dogfight_default/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_default;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_tornado_default;Skyflash 3000 PreTEMP
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default/short;Skyflash
+weapons/uk_skyflash_aim_7_dogfight_tornado_ejection_default;Skyflash 3000 PreTEMP
 weapons/r_darter_default/short;R-Darter
 weapons/r_darter_default;V4 R-Darter
 ;
@@ -1048,6 +1078,8 @@ weapons/jp_aam3_default/short;AAM-3
 weapons/jp_aam3_default;Type 90 | AAM-3
 weapons/jp_aam4_default/short;AAM-4
 weapons/jp_aam4_default;Type 99 | AAM-4
+weapons/jp_aam4_ejection_default/short;AAM-4
+weapons/jp_aam4_ejection_default;Type 99 | AAM-4
 ;
 weapons/su_pl2_default/short;K/AKK2
 weapons/su_pl2_default;K/AKK2 Air-to-Air Missile
@@ -1093,8 +1125,12 @@ weapons/fr_r_550_magic_2_default/short;Magic 2
 weapons/fr_r_550_magic_2_default;R.550 Magic 2
 weapons/fr_mica_em_default/short;MICA EM
 weapons/fr_mica_em_default;MICA EM
+weapons/fr_mica_em_ejection_default/short;MICA EM
+weapons/fr_mica_em_ejection_default;MICA EM
 weapons/fr_mica_ir_default/short;MICA IR
 weapons/fr_mica_ir_default;MICA IR
+weapons/fr_mica_ir_ejection_default/short;MICA IR
+weapons/fr_mica_ir_ejection_default;MICA IR
 ;
 weapons/swd_rb24_default/short;rb 24B
 weapons/swd_rb24_default;jaktrobot 24B
@@ -1121,6 +1157,8 @@ weapons/il_python_5_default/short;Piton 5
 weapons/il_python_5_default;Piton 5
 weapons/il_derby_default/short;Derby
 weapons/il_derby_default;Derby
+weapons/il_derby_ejection_default/short;Derby
+weapons/il_derby_ejection_default;Derby
 ;
 ;
 ;

@@ -1658,7 +1658,8 @@ sensors/sw_ps-37;PS-37/A
 sensors/sw_ps-42_track;PS-42/A
 sensors/sw_ps-42_search;PS-42/A
 sensors/sw_ps-46a;PS-46/A
-sensors/sw_es_05;ES-05A Raven
+sensors/sw_es_05;"ES-05/A Raven
+IRST: Skyward-G"
 ;
 sensors/il_el_m_2001b;EL/M-2001B
 sensors/il_el_m_2032;EL/M-2032
