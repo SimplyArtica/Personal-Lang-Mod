@@ -127,6 +127,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Updated new loading screen titles:
 		- F-35A → F-35A-3F
 		- J-35 → J35
+	- Added missing text for recent event names (Coastal Defender, and Dragon Tank)
 
 
  - ### Fixes:
