@@ -261,9 +261,9 @@ modification/lancaster_m1_flyers_vest/desc;Provides gunnery crew with protective
 modification/wellington_m1_flyers_vest;Protective Vests
 modification/wellington_m1_flyers_vest/desc;Provides gunnery crew with protective vests to protect against fragmentation of enemy flak shells.
 ;
-modification/uk_terma_mcp_false_thermal_targets;Terma MCP
+modification/uk_terma_mcp_false_thermal_targets;MCP
 modification/uk_terma_mcp_false_thermal_targets/desc;Allows the installation of the Terma Modular Countermeasure Pod, giving access to additional countermeasures, as well as a MAW system.
-modification/PIDS_false_thermal_targets;Terma PIDS
+modification/PIDS_false_thermal_targets;PIDS
 modification/PIDS_false_thermal_targets/desc;Allows the installation of the Terma Pylon Integrated Dispenser System, giving access to additional countermeasures, as well as a MAW system.
 ;
 modification/countermeasures_belt_pack;Chaff
@@ -738,8 +738,8 @@ modification/cn_pl12a;PL12AE
 modification/cn_pl12a/desc;Allows the installation of PL12AE ARH guided air-to-air missiles.
 modification/cn_pl15;K/AKK15
 modification/cn_pl15/desc;Allows the mounting of K/AKK15 ARH guided air-to-air missiles.
-modification/cn_ty_90;K/AKK90A
-modification/cn_ty_90/desc;Allows the mounting of K/AKK90A IR guided air-to-air missiles.
+modification/cn_ty_90;AKK90A
+modification/cn_ty_90/desc;Allows the mounting of AKK90A IR guided air-to-air missiles.
 ;
 modification/it_aspide;Aspide-1A
 modification/it_aspide/desc;Allows the mounting of Aspide-1A SARH guided air-to-air missiles.
@@ -845,6 +845,8 @@ modification/us_agm_130;AGM-130
 modification/us_agm_130/desc;Allows the mounting of AGM-130 IR guided bombs.
 modification/us_agm154_jsow;AGM-154A-1
 modification/us_agm154_jsow/desc;Allows the mounting of AGM-154A-1 satellite guided bombs.
+modification/us_agm154c1_jsow;AGM-154C-1
+modification/us_agm154c1_jsow/desc;Allows the mounting of AGM-154C-1 IR guided bombs.
 modification/us_agm_179;AGM-179D (SAL)
 modification/us_agm_179/desc;Allows the mounting of AGM-179D JAGM-MR laser guided air-to-ground missiles.
 modification/us_agm_179_ir;AGM-179D (IR)
@@ -1069,6 +1071,10 @@ modification/asm;Anti-Ship Missiles
 modification/asm/desc;Allows the mounting of the following anti-ship missiles: {unlockWeapons}
 modification/tv_atgm;TV Guided AGM
 modification/tv_atgm/desc;Allows the mounting of the following TV guided air-to-ground missiles: {unlockWeapons}
+modification/gps_atgm;GPS AGM
+modification/gps_atgm/desc;Allows the mounting of the following satellite guided air-to-ground missiles: {unlockWeapons}
+modification/ir_atgm;IR AGM
+modification/ir_atgm/desc;Allows the mounting of the following IR guided air-to-ground missiles: {unlockWeapons}
 ;
 ;
 <GBU Mods>;

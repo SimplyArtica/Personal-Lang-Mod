@@ -44,7 +44,7 @@ mig_23mf_germany_0;"<color=#87a4f5>OKB-155 — Mikoyan-Gurevich Design Bureau</c
 <color=#b77272>Flogger-B</color>"
 il_2_1942_luftwaffe_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 ▀Il-2
-<color=#c0c0c0>(1942)</color>
+<color=#c0c0c0>Modifikatsiya 1942</color>
 <color=#b77272>Bark</color>"
 ;
 mi_8tb_0;"<color=#87a4f5>Mil Moscow Helicopter Plant</color>
@@ -75,11 +75,11 @@ Yak-9P
 <color=#b77272>Frank</color>"
 yak-15_early_0;"<color=#87a4f5>OKB-115 — Yakovlev Design Bureau</color>
 Yak-15
-<color=#c0c0c0>(1946)</color>
+<color=#c0c0c0>Modifikatsiya 1946</color>
 <color=#b77272>Feather</color>"
 yak-15_0;"<color=#87a4f5>OKB-115 — Yakovlev Design Bureau</color>
 Yak-15
-<color=#c0c0c0>(1947)</color>
+<color=#c0c0c0>Modifikatsiya 1947</color>
 <color=#b77272>Feather</color>"
 yak-17_0;"<color=#87a4f5>OKB-115 — Yakovlev Design Bureau</color>
 Yak-17
@@ -99,7 +99,7 @@ MiG-29Kr
 <color=#b77272>Fulcrum-D</color>"
 su_33_0;"<color=#87a4f5>Sukhoi Aviation Military Industrial Combine</color>
 Su-33
-<color=#c0c0c0>(2017)</color>
+<color=#c0c0c0>Modifikatsiya 2017</color>
 <color=#b77272>Flanker-D</color>"
 mig-9_0;"<color=#87a4f5>OKB-155 — Mikoyan-Gurevich Design Bureau</color>
 MiG-9
@@ -149,11 +149,10 @@ MiG-35
 <color=#b77272>Fulcrum-F</color>"
 la-7_0;"<color=#87a4f5>OKB-301 — Lavochkin Design Bureau</color>
 La-7
-<color=#c0c0c0>(1944)</color>
 <color=#b77272>Fin</color>"
 la-7b-20_0;"<color=#87a4f5>OKB-301 — Lavochkin Design Bureau</color>
 La-7
-<color=#c0c0c0>(1945)</color>
+<color=#c0c0c0>S pushkami B-20</color>
 <color=#b77272>Fin</color>"
 la-9_0;"<color=#87a4f5>OKB-301 — Lavochkin Design Bureau</color>
 La-9
@@ -196,11 +195,11 @@ U-2LSh
 <color=#b77272>Mule</color>"
 il-10_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-10
-<color=#c0c0c0>(1945)</color>
+<color=#c0c0c0>Modifikatsiya 1945</color>
 <color=#b77272>Beast</color>"
 il-10_1946_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-10
-<color=#c0c0c0>(1947)</color>
+<color=#c0c0c0>Modifikatsiya 1947</color>
 <color=#b77272>Beast</color>"
 il_28_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-28
@@ -279,7 +278,6 @@ b_25j_30_vvs_ussr_0;"<color=#87a4f5>North American Aviation</color>
 <color=#b77272>Bank</color>"
 la-7_dolgushin_0;"<color=#87a4f5>OKB-301 — Lavochkin Design Bureau</color>
 La-7
-<color=#c0c0c0>(1944)</color>
 <color=#b77272>Fin</color>
 <color=#ffe66d>Sergei Dolgushin</color>"
 be_6_0;"<color=#87a4f5>OKB-49 — Beriev Design Bureau</color>
@@ -332,26 +330,26 @@ su_25k_0;"<color=#87a4f5>OKB-51 — Sukhoi Design Bureau</color>
 <color=#b77272>Frogfoot</color>"
 il_2_1941_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2
-<color=#c0c0c0>(1941)</color>
+<color=#c0c0c0>Modifikatsiya 1941</color>
 <color=#b77272>Bark</color>"
 il-2i_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2
-<color=#c0c0c0>(1942)</color>
+<color=#c0c0c0>Modifikatsiya 1942</color>
 <color=#b77272>Bark</color>"
 il_2_37_1943_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2-37
 <color=#b77272>Bark</color>"
 il_2m_1943_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2
-<color=#c0c0c0>(1943)</color>
+<color=#c0c0c0>Modifikatsiya 1943</color>
 <color=#b77272>Bark</color>"
 il-2m_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2
-<color=#c0c0c0>(1944)</color>
+<color=#c0c0c0>Modifikatsiya 1944</color>
 <color=#b77272>Bark</color>"
 il-2m_mstitel_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-2 «Mstitel»
-<color=#c0c0c0>(1944)</color>
+<color=#c0c0c0>Modifikatsiya 1944</color>
 <color=#b77272>Bark</color>"
 mbr-2_0;"<color=#87a4f5>OKB-49 — Beriev Design Bureau</color>
 MBR-2bis
@@ -578,7 +576,7 @@ j_10a_0;"<color=#87a4f5>AVIC Chengdu Aircraft Corporation</color>
 J10A Měng Lóng
 <color=#b77272>Firebird</color>"
 j_10c_0;"<color=#87a4f5>AVIC Chengdu Aircraft Corporation</color>
-J10C Měng Lóng
+J10CE Měng Lóng
 <color=#b77272>Firebird</color>"
 il-10_1946_china_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 ␗IL-10
@@ -695,3 +693,5 @@ loading_bg/login_layer_su_30sm;Su-30SM “Flanker-H”
 loading_bg/login_layer_mig_25pd;MiG-25PD “Foxbat-E”
 loading_bg/login_layer_nuclear_thunder_tu_95m;Tu-95M “Bear-A”
 loading_bg/login_layer_aircraft_marathon_sky_farmer;☪F6C “Farmer”
+loading_bg/login_layer_j16;J16 "Flanker-N"
+loading_bg/login_layer_su_35s;Su-35S "Flanker-M"

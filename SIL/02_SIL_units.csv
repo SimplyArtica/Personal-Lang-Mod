@@ -972,7 +972,7 @@ f_16a_block_15_adf_2;F-16;
 f_16c_block_50_shop;F-16C-50;
 f_16c_block_50_0;"<color=#87a4f5>General Dynamics Corporation</color>
 F-16C-50D-CF Fighting Falcon
-<color=#c0c0c0>Common Configuration Implementation Program 2007</color>";
+<color=#c0c0c0>Common Configuration Implementation Program</color>";
 f_16c_block_50_1;F-16C;
 f_16c_block_50_2;F-16;
 f_16c_block_52_aesa_shop;F-16C-52 (PoBIT);
@@ -2630,7 +2630,7 @@ germ_vk_3002m_1;VK 30.02 (M);
 germ_vk_3002m_2;Medium Tank;
 germ_pzkpfw_V_ausf_d_panther_shop;Panther D;
 germ_pzkpfw_V_ausf_d_panther_0;"<color=#c8a5b2>Sd.Kfz.171</color>
-Panzerkampfwagen V Panther Ausf. D";
+Panzerkampfwagen Panther Ausf. D";
 germ_pzkpfw_V_ausf_d_panther_1;Panther D;
 germ_pzkpfw_V_ausf_d_panther_2;Medium Tank;
 germ_pzkpfw_V_ausf_a_panther_shop;Panther A;
@@ -2640,12 +2640,12 @@ germ_pzkpfw_V_ausf_a_panther_1;Panther A;
 germ_pzkpfw_V_ausf_a_panther_2;Medium Tank;
 germ_pzkpfw_V_ausf_g_panther_shop;Panther G;
 germ_pzkpfw_V_ausf_g_panther_0;"<color=#c8a5b2>Sd.Kfz.171</color>
-Panzerkampfwagen V Panther Ausf. G";
+Panzerkampfwagen Panther Ausf. G";
 germ_pzkpfw_V_ausf_g_panther_1;Panther G;
 germ_pzkpfw_V_ausf_g_panther_2;Medium Tank;
 germ_pzkpfw_V_ausf_f_panther_shop;Panther F;
 germ_pzkpfw_V_ausf_f_panther_0;"<color=#c8a5b2>Sd.Kfz.171</color>
-Panzerkampfwagen V Panther Ausf. F";
+Panzerkampfwagen Panther Ausf. F";
 germ_pzkpfw_V_ausf_f_panther_1;Panther F;
 germ_pzkpfw_V_ausf_f_panther_2;Medium Tank;
 germ_leopard_I_shop;KPz Leopard 1;
@@ -3440,13 +3440,15 @@ f-4f_kws_lv_2;◄F-4;
 ef_2000_block_10_shop;Eurofighter (P3Ea);
 ef_2000_block_10_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 Eurofighter Typhoon
-<color=#c0c0c0>Tranche 2 | Phase 3 Enhancement A</color>";
+<color=#c0c0c0>Tranche 2</color>
+<color=#c0c0c0>Phase 3 Enhancement A</color>";
 ef_2000_block_10_1;Eurofighter;
 ef_2000_block_10_2;Eurofighter;
 ef_2000_aesa_shop;Eurofighter (P3Ec);
 ef_2000_aesa_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 Eurofighter Typhoon
-<color=#c0c0c0>Tranche 3A | Phase 3 Enhancement C</color>";
+<color=#c0c0c0>Tranche 3A</color>
+<color=#c0c0c0>Phase 3 Enhancement C</color>";
 ef_2000_aesa_1;Eurofighter;
 ef_2000_aesa_2;Eurofighter;
 he51a1_shop;He 51 A-1;
@@ -3671,7 +3673,8 @@ tornado_ids_de_assta1_2;◄Tornado;
 tornado_ids_de_assta3_sle_shop;◄IDS-Tornado (SLE);
 tornado_ids_de_assta3_sle_0;"<color=#87a4f5>Messerschmitt-Bölkow-Blohm</color>
 ◄IDS-Tornado
-<color=#c0c0c0>Avionics System Software Tornado in Ada 3.1 | Service Life Extension</color>";
+<color=#c0c0c0>Avionics System Software Tornado in Ada 3.1</color>
+<color=#c0c0c0>Service Life Extension</color>";
 tornado_ids_de_assta3_sle_1;◄IDS-Tornado;
 tornado_ids_de_assta3_sle_2;◄Tornado;
 f_35a_germany_shop;◄F-35A-4;
@@ -6535,7 +6538,7 @@ p-63a-5_ussr_2;▂P-63;
 il_8_1944_shop;Il-8;
 il_8_1944_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 Il-8
-<color=#c0c0c0>(1944)</color>";
+<color=#c0c0c0>Modifikatsiya 1944</color>";
 il_8_1944_1;Il-8;
 il_8_1944_2;Il-8;
 p-47d_ussr_shop;▂P-47D-27;
@@ -7820,13 +7823,15 @@ f-4m_fgr2_2;Phantom;
 ef_2000_fgr4_shop;Typhoon F.G.R. 4;
 ef_2000_fgr4_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 Typhoon F.G.R. Mk.4
-<color=#c0c0c0>Tranche 2 | Project Centurion</color>";
+<color=#c0c0c0>Tranche 2</color>
+<color=#c0c0c0>Project Centurion</color>";
 ef_2000_fgr4_1;Typhoon F.G.R. 4;
 ef_2000_fgr4_2;Typhoon;
 ef_2000_typhoon_aesa_shop;Typhoon F.G.R. 4 (ZK355);
 ef_2000_typhoon_aesa_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 Typhoon F.G.R. Mk.4
-<color=#c0c0c0>Tranche 3 | Project Centurion</color>
+<color=#c0c0c0>Tranche 3</color>
+<color=#c0c0c0>Project Centurion</color>
 <color=#fcba03>ZK355</color>";
 ef_2000_typhoon_aesa_1;Typhoon F.G.R. 4;
 ef_2000_typhoon_aesa_2;Typhoon;
@@ -10943,11 +10948,11 @@ j_10c_0;"<color=#87a4f5>AVIC Chengdu Aircraft Corporation</color>
 J10CE Měng Lóng";
 j_10c_1;J10C;
 j_10c_2;J10;
-il-10_1946_china_shop;␗Il-10 (1947);
+il-10_1946_china_shop;␗Il-10;
 il-10_1946_china_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 ␗Il-10
-<color=#c0c0c0>Xiūgǎi 47</color>";
-il-10_1946_china_1;␗Il-10 (1947);
+<color=#c0c0c0>Xiūgǎi 1947</color>";
+il-10_1946_china_1;␗Il-10;
 il-10_1946_china_2;␗Il-10;
 q_5_early_shop;Q5;
 q_5_early_0;"<color=#87a4f5>Nanchang Aircraft Manufacturing Corporation</color>
@@ -11043,7 +11048,8 @@ j_7d_1;J7D;
 j_7d_2;J7;
 jh_7a_prototype_shop;JH7A (No.1);
 jh_7a_prototype_0;"<color=#87a4f5>AVIC Xi’an Aircraft Industrial Corporation</color>
-JH7A Fēi Bào (Prototype No.1)";
+JH7A Fēi Bào
+<color=#c0c0c0>Prototype No.1</color>";
 jh_7a_prototype_1;JH7A;
 jh_7a_prototype_2;JH7;
 su_30mkk_shop;␗Su-30MKK;
@@ -11588,13 +11594,15 @@ f_16a_block_15_adf_italy_2;⛨F-16;
 ef_2000a_shop;F-2000A;
 ef_2000a_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 F-2000A Typhoon
-<color=#c0c0c0>Tranche 2 | Phase 3 Enhancement A</color>";
+<color=#c0c0c0>Tranche 2</color>
+<color=#c0c0c0>Phase 3 Enhancement A</color>";
 ef_2000a_1;F-2000A;
 ef_2000a_2;F-2000;
 ef_2000a_aesa_shop;F-2000A (P4E);
 ef_2000a_aesa_0;"<color=#87a4f5>Eurofighter Jagdflugzeug GmbH</color>
 F-2000A Typhoon
-<color=#c0c0c0>Tranche 4 | Phase 4 Enhancement</color>";
+<color=#c0c0c0>Tranche 4</color>
+<color=#c0c0c0>Phase 4 Enhancement</color>";
 ef_2000a_aesa_1;F-2000A;
 ef_2000a_aesa_2;F-2000;
 cr_32_shop;C.R.32;
@@ -13365,11 +13373,11 @@ fr_destroyer_desaix_class_kleber_0;"<color=#87a4f5>Contre-Torpilleur de Classe D
 Kléber (D 602)";
 fr_destroyer_desaix_class_kleber_1;Kléber;
 fr_destroyer_desaix_class_kleber_2;Desaix Class [DD];
-fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Duchaffault;
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Jurien de la Gravière;
 fr_destroyer_jurien_de_la_graviere_class_duchaffault_0;"<color=#87a4f5>Contre-Torpilleur de Classe Jurien de la Gravière</color>
-Duchaffault (T 14)
+DJurien de la Gravière
 <color=#c0c0c0>1948 Refit</color>";
-fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Duchaffault;
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Jurien de la Gravière;
 fr_destroyer_jurien_de_la_graviere_class_duchaffault_2;Jurien de la Gravière Class [DD];
 fr_destroyer_aigle_class_milan_shop;Milan;
 fr_destroyer_aigle_class_milan_0;"<color=#87a4f5>Contre-Torpilleur de Classe Aigle</color>
@@ -14203,7 +14211,7 @@ mosquito_j30_sweden_2;J 30;
 saab_jas39d_shop;JAS 39D;
 saab_jas39d_0;"<color=#87a4f5>Saab AB</color>
 JAS 39D Gripen
-<color=#c0c0c0>Modifiering 2008</color>";
+<color=#c0c0c0>Materielsystem 20 Block I</color>";
 saab_jas39d_1;JAS 39D;
 saab_jas39d_2;JAS 39;
 ;;
@@ -14631,7 +14639,7 @@ f_16i_sufa_1;F-16I;
 f_16i_sufa_2;F-16;
 f_15i_raam_shop;F-15I;
 f_15i_raam_0;"<color=#87a4f5>Boeing Military Airplane Company</color>
-F-15I-MC Ra’amKW 1 A
+F-15I-MC Ra’am
 <color=#c0c0c0>shinuy 2006</color>";
 f_15i_raam_1;F-15I;
 f_15i_raam_2;F-15;
@@ -15035,11 +15043,11 @@ mi_24p_hungary_2;◔Mi-24;
 ;;
 <HUN Aviation>;;
 ;;
-il-10_1946_hungary_shop;◔Il-10 (1947);
+il-10_1946_hungary_shop;◔Il-10;
 il-10_1946_hungary_0;"<color=#87a4f5>OKB-39 — Ilyushin Design Bureau</color>
 ◔Il-10 Párduc
-<color=#c0c0c0>(1947)</color>";
-il-10_1946_hungary_1;◔Il-10 (1947);
+<color=#c0c0c0>Módosítás 1947</color>";
+il-10_1946_hungary_1;◔Il-10;
 il-10_1946_hungary_2;◔Il-10;
 tu-2_postwar_late_hungary_shop;◔Tu-2S-59;
 tu-2_postwar_late_hungary_0;"<color=#87a4f5>OKB-156 — Tupolev Design Bureau</color>
@@ -15559,7 +15567,8 @@ f_16am_block_15_mlu_belgium_1;♚F-16A;
 f_16am_block_15_mlu_belgium_2;♚F-16;
 f_16a_block_15_ocu_belgium_shop;♚F-16A-15OCU;
 f_16a_block_15_ocu_belgium_0;"<color=#87a4f5>General Dynamics Corporation</color>
-♚F-16A-15OCU-CF Fighting Falcon";
+♚F-16A-15-CF Fighting Falcon
+<color=#c0c0c0>Operation Capability Upgrade</color>";
 f_16a_block_15_ocu_belgium_1;♚F-16A;
 f_16a_block_15_ocu_belgium_2;♚F-16;
 r_38_belgium_shop;R.38;
@@ -15840,7 +15849,7 @@ saab_105oe_2;⛛J 105;
 hunter_f58a_1971_switzerland_shop;◌Hunter Mk.58A;
 hunter_f58a_1971_switzerland_0;"<color=#87a4f5>Hawker Aircraft Ltd.</color>
 ◌Hunter F. Mk.58A
-<color=#c0c0c0>(1971)</color>";
+<color=#c0c0c0>Änderung 1971</color>";
 hunter_f58a_1971_switzerland_1;◌Hunter Mk.58;
 hunter_f58a_1971_switzerland_2;◌Hunter;
 mirage_3s_c70_switzerland_shop;◌Mirage III S (C.70);
@@ -18120,7 +18129,7 @@ shop/group/maryland_group;Martin/M.B.;
 shop/group/leo_451_group;LeO 451;
 shop/group/so_4050_vautour_group;Vautour II;
 shop/group/fr_vtb_group;VTB (8/11/14);
-shop/group/fr_destroyer_kleber_duchaffault_group;Kléber/Duchaffault
+shop/group/fr_destroyer_kleber_duchaffault_group;Kléber/Jurien
 shop/group/sw_cv_90_ifv_group;CV90;
 shop/group/sw_strv_101_103a_group;strv 101/103A;
 shop/group/sw_strv_104_103c_group;strv 104/103C;

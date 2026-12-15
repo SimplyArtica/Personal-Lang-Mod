@@ -58,6 +58,13 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Manufactrer names of Soviet aircraft formatted to look a bit nicer. (XXXX Design Bureau | OKB-## → OKB-## — XXXX Design Bureau)
 	- VBCI 2 (MCT-30) → VBCI MK2 (MCT-30)
 	- Changed Finnish F-18C and F/A-18C MLU-2 nickname from "Hornet" to "Taivaan Helmi"
+	- Removed year information from F-16C-50 stat card.
+	- Removed "V" from the stat card of the Panther A, G, and F. (It was dropped after 1943, of which only Panther D predates)
+	- Split up the modification info of the Typhoons a bit more for better aesthetics.
+	- Updated year specification of Hunter Mk.58A to new format. (was forgotten)
+	- Updated year specification of Il-8 to new format. (was forgotten)
+	- Moved "(Prototype No.1)" to it's own line in JH7A (No.1) stat card.
+	- Added "Operation Capability Upgrade" to the stat card of Belgian F-16A-15OCU. 
 
  
  - ### Weaponry:
@@ -77,12 +84,14 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- Qadr → GBU-67/9A
 		- Kh-59MK2 cluster → Kh-59MK2 (Cluster)
 		- Kh-69 cluster → Kh-69 (Cluster)
+		- AGM-154C1 →AGM-154C-1
+		- GB6A → GB6A Cluster
 	- Added the various depth charge bombs from the Submarine test event.
 	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
 	- Reworked all of the us guided missile stat cards.
 	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
 	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
-	- TY90 → K/AKK90A
+	- TY90 → AKK90A
 	- Python 3 → Piton 3
 
 
@@ -98,7 +107,8 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 		- Python 5 → Piton 5
 	- All Chinese missile modifications updated to new names, as with the weapons themselves.
 	- Python 3 → Piton 3
-	- Kh-36 → Kh-36 / 69
+	- Terma PIDS → PIDS
+	- Terma MCP → MCP
 
 
  - ### Sensors:
@@ -107,12 +117,16 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- 1493 → Model 1493
 	- AN/APG-81 → Added IRST information
 	- KLJ-35 → Added IRST information
+	- Countermeasure text changed. "26 mm" and "50 mm" are no more. Instead, they are listed as "Countermeasures [S]" and "Countermeasures [L]" respectively.
 
 
- - #### Other:
+ - ### Other:
 
 	- Removed hyphen from Chinese engine names. (ex. WP-6a → WP6A)
 	- GTD-1250 Uprated → GTD-1250G
+	- Updated new loading screen titles:
+		- F-35A → F-35A-3F
+		- J-35 → J35
 
 
  - ### Fixes:
@@ -122,6 +136,9 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed incorrect color of manufacturer in several addon files.
 	- Fixed string for VBCI 2 (MCT-30).
 	- Fixed the name of J16 being broken in the team list (for real this time (THANK GOD)).
+	- Fixed incorrect name of J10CE in Nato Name addon file.
+	- Fixed all year specifications in the Nato Name addon file, because it was forgotten when that entire update happened.
+	- Fixed an extremely bad typo in F-15I stat card. (shockingly, "F-15I Ra'amKW 1 A" was not correct lmao)
 
 
  - ### Add-On Files:
@@ -131,6 +148,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Added new vehicles to NATO file (Su-35S → Flanker-M)
 	- Added new vehicles to Israeli Nickname file. (F-35I → Adir)
 	- Added new vehicles to Finnish Designation file (F-35A-3F → JF)
+	- Added missing loading screens to NATO file. (Su-35S "Flanker-M" and J16 "Flanker-N")
 
 
 
