@@ -927,9 +927,9 @@ weapons/il_derby_ejection;Derby
 <Default AAM>;
 ;
 weapons/us_aim4f_falcon_default/short;AIM-4F
-weapons/us_aim4f_falcon_default;Guided Missile, Intercept-Aerial, AIM-4F Super Falcon
+weapons/us_aim4f_falcon_default;Guided Missile, Intercept-Aerial, AIM-4F Falcon
 weapons/us_aim4g_falcon_default/short;AIM-4G
-weapons/us_aim4g_falcon_default;Guided Missile, Intercept-Aerial, AIM-4G Super Falcon
+weapons/us_aim4g_falcon_default;Guided Missile, Intercept-Aerial, AIM-4G Falcon
 weapons/us_aim7f_sparrow_default/short;AIM-7F
 weapons/us_aim7f_sparrow_default;Guided Missile, Intercept-Aerial, AIM-7F Sparrow
 weapons/us_aim7m_sparrow_default/short;AIM-7M
