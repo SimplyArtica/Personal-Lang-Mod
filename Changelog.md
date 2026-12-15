@@ -94,6 +94,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
 	- TY90 → AKK90A
 	- Python 3 → Piton 3
+	- Expanded the stat card of the MICA EM (and new IR)
 
 
  - ### Modifications:

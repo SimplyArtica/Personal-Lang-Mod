@@ -872,13 +872,13 @@ weapons/fr_r_550_magic;R.550 Magic 1
 weapons/fr_r_550_magic_2/short;Magic 2
 weapons/fr_r_550_magic_2;R.550 Magic 2
 weapons/fr_mica_em/short;MICA EM
-weapons/fr_mica_em;MICA EM
+weapons/fr_mica_em;Missile d'Interception, de Combat et d'Auto-défense - Électromagnétique
 weapons/fr_mica_em_ejection/short;MCIA EM
-weapons/fr_mica_em_ejection;MICA EM
+weapons/fr_mica_em_ejection;Missile d'Interception, de Combat et d'Auto-défense - Électromagnétique
 weapons/fr_mica_ir/short;MICA IR
-weapons/fr_mica_ir;MICA IR
+weapons/fr_mica_ir;Missile d'Interception, de Combat et d'Auto-défense - Infrarouge
 weapons/fr_mica_ir_ejection/short;MICA IR
-weapons/fr_mica_ir_ejection;MICA IR
+weapons/fr_mica_ir_ejection;Missile d'Interception, de Combat et d'Auto-défense - Infrarouge
 weapons/atam_mistral/short;Mistral
 weapons/atam_mistral;Mistral
 weapons/atam_mistral_a129/short;Mistral
@@ -1124,13 +1124,13 @@ weapons/fr_matra_super_530d_default;Super 530D
 weapons/fr_r_550_magic_2_default/short;Magic 2
 weapons/fr_r_550_magic_2_default;R.550 Magic 2
 weapons/fr_mica_em_default/short;MICA EM
-weapons/fr_mica_em_default;MICA EM
+weapons/fr_mica_em_default;Missile d'Interception, de Combat et d'Auto-défense - Électromagnétique
 weapons/fr_mica_em_ejection_default/short;MICA EM
-weapons/fr_mica_em_ejection_default;MICA EM
+weapons/fr_mica_em_ejection_default;Missile d'Interception, de Combat et d'Auto-défense - Électromagnétique
 weapons/fr_mica_ir_default/short;MICA IR
-weapons/fr_mica_ir_default;MICA IR
+weapons/fr_mica_ir_default;Missile d'Interception, de Combat et d'Auto-défense - Infrarouge
 weapons/fr_mica_ir_ejection_default/short;MICA IR
-weapons/fr_mica_ir_ejection_default;MICA IR
+weapons/fr_mica_ir_ejection_default;Missile d'Interception, de Combat et d'Auto-défense - Infrarouge
 ;
 weapons/swd_rb24_default/short;rb 24B
 weapons/swd_rb24_default;jaktrobot 24B
