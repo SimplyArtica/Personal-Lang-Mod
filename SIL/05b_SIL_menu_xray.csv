@@ -23,6 +23,7 @@ armor_class/cn_era_type_59d_turret;ERA
 armor_class/cn_era_type_59d_hull;ERA 
 armor_class/ERA_FY_1D1;FY1D1 ERA 
 armor_class/ERA_FY_2;FY2 ERA 
+armor_class/ERA_FY_2SH;FY2SH ERA
 armor_class/ERA_FY_4;FY4 ERA 
 armor_class/ERA_FY_5;FY5 ERA 
 ;
@@ -1045,9 +1046,9 @@ engine_model/mtr390-2c;MTR390-2c
 engine_model/mtr390-e;MTR390-E
 engine_model/avon_105;Avon Mk.105
 engine_model/avon_116;Avon Mk.116
-engine_model/wp-7b;WP-7b
-engine_model/wp-6a;WP-6a
-engine_model/wp-6a-iii;WP-6A-III
+engine_model/wp-7b;WP7b
+engine_model/wp-6a;WP6A
+engine_model/wp-6a-iii;WP6A-III
 engine_model/m-85;M-85
 engine_model/m-86;M-86
 engine_model/am_34nb;AM-34NB
@@ -1082,7 +1083,7 @@ engine_model/avon_302;Avon Mk.302
 engine_model/r2800-83wa;R2800-83WA
 engine_model/j57_p_7;J57P7
 engine_model/j57_p_8;J57P8
-engine_model/wp-5;WP-5
+engine_model/wp-5;WP5
 engine_model/kasei_25;Kasei 25
 engine_model/pegasus_30;Pegasus 30
 engine_model/avon_202;Avon Mk.202
@@ -1104,7 +1105,7 @@ engine_model/r2800-59;R-2800-59
 engine_model/r2800-43;R-2800-43
 engine_model/adour_mk102;Adour Mk.102
 engine_model/al_7f_1_250;AL-7F-1-250
-engine_model/wp-6;WP-6
+engine_model/wp-6;WP6
 engine_model/d-1a;D-1a
 engine_model/rd-36-35fv;RD-36-35FV
 engine_model/r-27v-300;R-27V-300
@@ -1161,10 +1162,10 @@ engine_model/avon_208;Avon Mk.208
 engine_model/r-11af-300;R-11AF-300
 engine_model/verdon_350;Verdon-350
 engine_model/r-29-300;R-29-300
-engine_model/wp-7f;WP-7F
+engine_model/wp-7f;WP7F
 engine_model/j85_ge_21a;J85-GE-21A
 engine_model/derwent-9;Derwent 9
-engine_model/wp-13f;WP-13F
+engine_model/wp-13f;WP13F
 engine_model/sc3-g;SC3-G
 engine_model/sakae_31a;Sakae 31a
 engine_model/gyron_junior_dgj_2;Gyron Junior DGJ.2 (Mk.101)
@@ -1193,7 +1194,7 @@ engine_model/j75-p-19w;J75-P-19W
 engine_model/j79_ge_j1e;J79-GE-J1E
 engine_model/j79_ge_10;J79-GE-10
 engine_model/j79_ge_10b;J79-GE-10B
-engine_model/wp-13a-ii;WP-13A-II
+engine_model/wp-13a-ii;WP13A-II
 engine_model/atar_9k_50;Atar 9K-50
 engine_model/tf30_p_412a;TF30-P-412A
 engine_model/RSr_2_Soar;RSr.2 Soar
@@ -1211,12 +1212,12 @@ engine_model/cts800-4a;CTS800-4a
 engine_model/avon_115;Avon Mk.115
 engine_model/f100_pw_220;F100-PW-220
 engine_model/rd-33;RD-33
-engine_model/wp-13f1;WP-13FI
+engine_model/wp-13f1;WP13FI
 engine_model/rd-41;RD-41
 engine_model/r79v-300;R79V-300
 engine_model/250c30;250-C30
 engine_model/250c30r;250-C30R
-engine_model/wp-13b-ii;WP-13B-II
+engine_model/wp-13b-ii;WP13B-II
 engine_model/f110-ge-400;F110-GE-400
 engine_model/f110-ge-100;F110-GE-100
 engine_model/f110-ge-129;F110-GE-129
@@ -1227,7 +1228,7 @@ engine_model/rd-33_serie_2;RD-33 series 2
 engine_model/rd-33_serie_3;RD-33 series 3
 engine_model/tf30_p_3;TF30-P-3
 engine_model/tv3_117vm;TV3-117VM
-engine_model/ws_9;WS-9
+engine_model/ws_9;WS9
 engine_model/f100_pw_100;F100-PW-100
 engine_model/al_31f;AL-31F
 engine_model/rm12;RM12
@@ -1376,6 +1377,18 @@ engine_model/l60_mk_7;L60 Mk 7
 engine_model/l60_mk_13;L60 Mk 13
 engine_model/CT7-8E;CT7-8E
 engine_model/sa_12200_vd;SA 12200 VD
+engine_model/f135_pw_100;F135-PW-100
+engine_model/ws_21;WS21
+engine_model/10zf_22wt;10ZF 22WT
+engine_model/meteor_mk_1;Meteor 1
+engine_model/meteor_mk_3;Meteor 3
+engine_model/meteor_mk_4;Meteor 4
+engine_model/meteor_mk_4a;Meteor 4A
+engine_model/meteor_mk_4b;Meteor 4B
+engine_model/meteor_mk_5;Meteor V
+engine_model/spa_18_vt;18 VT
+engine_model/merlin-2;Merlin-II
+engine_model/gtd_1400;GTD-1250G
 ;
 ;
 ;
@@ -1409,6 +1422,10 @@ transmission_model/tn_12;TN12
 transmission_model/tn_12_mk3;TN12 Mk3
 transmission_model/tn_37;TN37
 transmission_model/mt_75t;MT-75T
+transmission_model/type_41;Type H41
+transmission_model/type_z_51r;Type Z.51R
+transmission_model/type_h_51d;Type H51D
+transmission_model/type_z_5;Type Z5
 ;
 ;
 ;
@@ -1525,6 +1542,8 @@ sensors/us_an_apg_76_an_asx_1;AN/APG-76
 sensors/us_an_apg_78;AN/APG-78
 sensors/us_an_apg_78_v6;AN/APG-78(V)6
 sensors/us_an_apg_79;AN/APG-79
+sensors/us_an_apg_81;"AN/APG-81
+IRST: AN/AAQ-40 EOTS"
 sensors/us_an_apg_82_v_1;AN/APG-82(V)1
 sensors/us_an_apg_83;AN/APG-83 SABR
 sensors/us_an_apq_159_v;AN/APQ-159(V)
@@ -1589,7 +1608,7 @@ sensors/uk_ai;AI.23
 sensors/uk_ari_5390;Blue Parrot
 sensors/uk_ari_5820;ARI 5820
 sensors/uk_ari_23264_1;ARI 23264/1
-sensors/uk_marconi_type_226;226
+sensors/uk_marconi_type_226;Model 226
 sensors/uk_ferranti_blue_vixen;Blue Vixen
 sensors/uk_ferranti_blue_fox;Blue Fox
 sensors/uk_marconi_ai_mk24_stage_2g;AI.24 Foxhunter (Stage 2G)
@@ -1608,11 +1627,15 @@ sensors/cn_type_208a;SL-5A
 sensors/cn_jl_7a;JL-7A
 sensors/cn_jl_10a;JL-10A
 sensors/cn_jl_10ag;JL-10AG
-sensors/cn_type_1473;KLJ-3
-sensors/cn_type_1492;KLJ-1
-sensors/cn_type_1493_pd;"1493
+sensors/cn_type_1473;Model 1473
+sensors/cn_type_1492;Model 1492
+sensors/cn_type_1493_pd;"Model 1493
 IRST: EORD-31"
 sensors/cn_klj_10a;"KLJ-10A
+IRST: EORD-31"
+sensors/cn_klj_j16;"KLJ-16
+IRST: EORD-31"
+sensors/cn_klj_j35;"KLJ-35
 IRST: EORD-31"
 ;
 sensors/us_r21g_m1;R21G
@@ -1635,9 +1658,11 @@ sensors/sw_ps-37;PS-37/A
 sensors/sw_ps-42_track;PS-42/A
 sensors/sw_ps-42_search;PS-42/A
 sensors/sw_ps-46a;PS-46/A
-sensors/sw_es_05;ES-05A Raven
+sensors/sw_es_05;"ES-05/A Raven
+IRST: Skyward-G"
 ;
 sensors/il_el_m_2001b;EL/M-2001B
+sensors/il_el_m_2032;EL/M-2032
 sensors/il_el_m_2052;EL/M-2052
 ;
 ;
@@ -1652,6 +1677,8 @@ sensors/de_roland_sr;MPDR-16
 sensors/de_roland_fr;Domino 30
 sensors/de_gepard_fr;SAZ pulse doppler monopulse
 sensors/de_hensoldt_trml_4b;TRML-4D
+sensors/de_polux_track;Pollux
+sensors/de_trs_3000_search;TRS 3030 Triton
 ;
 sensors/su_1rl33;1RL33
 sensors/su_1rl34;1RL34
@@ -1667,6 +1694,7 @@ sensors/su_9s18m3;9S18M3
 sensors/su_viking;Viking
 ;
 sensors/uk_marconi_s_400;S-400
+sensors/uk_eds_ra_20_s_search;RA-20S
 ;
 sensors/jp_type_81_search;Type 81 TA
 sensors/jp_type_03_search;Type 03 TA
@@ -1791,6 +1819,7 @@ sensors/su_spo-150-30;L-150-30
 sensors/su_spo-150-30m;L-150-30M
 sensors/su_spo-150-30m1;L-150-30M1
 sensors/su_spo-150-30sm;L-150-30SM
+sensors/su_spo-150-35;L-150-35
 ;
 sensors/uk_ari_18223;ARI 18223
 sensors/uk_ari_18228;ARI 18228
@@ -1806,6 +1835,7 @@ sensors/cn_helicopter_z10me_rwr;YH-96ME
 sensors/it_ralm-101;RALM-101
 ;
 sensors/fr_serval_rwr;SERVAL
+sensors/fr_spectra_rwr;SPECTRA DAR
 ;
 sensors/sw_app_f9_5;APP F9/5
 ;
@@ -1820,6 +1850,7 @@ sensors/us_an_avr-2;AN/AVR-2
 sensors/su_l-140;L-140
 sensors/cn_helicopter_z_lws;LWS
 sensors/su_mig_35_lws;SOLO
+sensors/fr_spectra_lws;SPECTRA DAL
 ;
 ;
 ;
@@ -1829,6 +1860,7 @@ sensors/il_paws_2;PAWS-2
 sensors/su_l_370_2;L-370-2
 sensors/cn_helicopter_z_mlws;MLWS
 sensors/su_mig_35_mlws;S-OAR
+sensors/fr_spectra_mlws;SPECTRA DDM-NG
 ;
 ;
 ;

@@ -540,17 +540,19 @@ title/title_world_on_fire;World on Fire
 title_world_on_fire/desc;Bonus for purchasing the “Never Changes” pack.
 title/title_never_pass_a_fault;Never Pass a Fault
 title_never_pass_a_fault/desc;Bonus for purchasing the “Never Pass a Fault” bundle for Canadian Armed Forces Day.
+title/title_keyboard_snail;Forum Survivor
+title_keyboard_snail/desc;Commemorative title for the closure of the War Thunder .
 ;
 ;
 ;
 <Ground Pre-Order Titles>;
 ;
 title/title_predator;Predator
-title_predator/desc;Bonus for pre-ordering the Leopard 1 A1A1 (L/44)
+title_predator/desc;Bonus for pre-ordering the KPz Leopard 1 MPI
 title/title_undefeated;Undefeated
 title_undefeated/desc;Bonus for pre-ordering the T-55AM-1
 title/title_triarius;Triarius
-title_triarius/desc;Bonus for pre-ordering the 105/25 M43 (Grp.Cor.)
+title_triarius/desc;Bonus for pre-ordering the 105/25 M.42L (Grp.Cor.)
 title/title_sentinel;Sentinel
 title_sentinel/desc;Bonus for pre-ordering the ⛨M60A1 (Div.Cor.)
 title/title_scourge;Scourge
@@ -560,7 +562,7 @@ title_fuji_school_brigade/desc;Bonus for pre-ordering the Type 74 TK (G)
 title/title_devil_dog;Devil Dog
 title_devil_dog/desc;Bonus for pre-ordering the Click-Bait
 title/title_bedouin;Bedouin
-title_bedouin/desc;Bonus for pre-ordering the Super AMX-30
+title_bedouin/desc;Bonus for pre-ordering the Super AMX 30
 title/title_nomad;Nomad
 title_nomad/desc;Bonus for pre-ordering the OF-40 Mk.2 (MTCA)
 title/title_guardian_of_empire;Guardian of Empire
@@ -568,9 +570,9 @@ title_guardian_of_empire/desc;Bonus for pre-ordering the ␗T-62 (№545)
 title/title_jungle_warrior;Jungle Warrior
 title_jungle_warrior/desc;Bonus for pre-ordering the ☀M4A4 (1st P.T.G.)
 title/title_god_of_thunder;God of Thunder
-title_god_of_thunder/desc;Bonus for pre-ordering the Strv 103-0
+title_god_of_thunder/desc;Bonus for pre-ordering the strv S
 title/title_sleipnir;Sleipnir
-title_sleipnir/desc;Bonus for pre-ordering the Sav fm/48
+title_sleipnir/desc;Bonus for pre-ordering the sav fm/48
 title/title_iron_claw;Iron Claw
 title_iron_claw/desc;Bonus for pre-ordering the Rooikat 105
 title/title_berserker;Berserker
@@ -578,11 +580,11 @@ title_berserker/desc;Bonus for pre-ordering the CV90105 (XC-8)
 title/title_bengal_tiger;Bengal tiger
 title_bengal_tiger/desc;Bonus for pre-ordering the ╷T-69 II G
 title/title_savate_master;Savate Master
-title_savate_master/desc;Bonus for pre-ordering the SOMUA SM
+title_savate_master/desc;Bonus for pre-ordering the SM
 title/title_green_dragon;Green Dragon
-title_green_dragon/desc;Bonus for pre-ordering the ZTZ96A (P)
+title_green_dragon/desc;Bonus for pre-ordering the ZTZ96A (JD3)
 title/title_experimental;Experimental
-title_experimental/desc;Bonus for pre-ordering the Turm III
+title_experimental/desc;Bonus for pre-ordering the EpbTrg (T III F)
 title/title_demon_camber;Demon of Camber
 title_demon_camber/desc;Bonus for pre-ordering the Type 16 MCV (15th R.D.R.)
 title/title_djinn_of_all_deserts;Djinn of All Deserts
@@ -592,21 +594,21 @@ title_blue_blood/desc;Bonus for pre-ordering the Christian II
 title/title_hidalgo;Hidalgo
 title_hidalgo/desc;Bonus for pre-ordering the ♰VRCC
 title/title_blacksmith_of_victory;Blacksmith of Victory
-title_blacksmith_of_victory/desc;Bonus for pre-ordering the Obj.140
+title_blacksmith_of_victory/desc;Bonus for pre-ordering the Obj. 140
 title/title_soviet_hammer;Soviet Hammer
 title_soviet_hammer/desc;Bonus for pre-ordering the IS-6
 title/title_battering_ram;Battering Ram
-title_battering_ram/desc;Bonus for pre-ordering the Obj.120
+title_battering_ram/desc;Bonus for pre-ordering the Obj. 120
 title/title_musketeer;Musketeer
 title_musketeer/desc;Bonus for pre-ordering the B1 ter
 title/title_desert_wolf;Desert Wolf
 title_desert_wolf/desc;Bonus for pre-ordering the M4A1 (FL 10)
 title/title_bite_hard;Bite Hard
-title_bite_hard/desc;Bonus for pre-ordering the AMX-13-75-SS11
+title_bite_hard/desc;Bonus for pre-ordering the Char 13t-75 (SS 11)
 title/title_rattlesnake;Rattlesnake
-title_rattlesnake/desc;Bonus for pre-ordering the ▃Magach 3
+title_rattlesnake/desc;Bonus for pre-ordering the ▃Magach 3 (Baltan)
 title/title_fire_breathing;Fire-Breathing
-title_fire_breathing/desc;Bonus for pre-ordering the AMX-30 B (1967)
+title_fire_breathing/desc;Bonus for pre-ordering the AMX 30
 title/title_whispering_death;Whispering Death
 title_whispering_death/desc;Bonus for pre-ordering the XM1 (GM)
 title/title_royal_engineer;Royal Engineer
@@ -614,27 +616,27 @@ title_royal_engineer/desc;Bonus for pre-ordering the Centurion Mk.5 AVRE
 title/title_red_scare;Red Scare
 title_red_scare/desc;Bonus for pre-ordering the M1 [KVT]
 title/title_god_of_vengeance;God of Vengeance
-title_god_of_vengeance/desc;Bonus for pre-order the K9 VIDAR
+title_god_of_vengeance/desc;Bonus for pre-order the ◢K9 (VIDAR)
 title/title_golden_tank;Golden Tank
-title_golden_tank/desc;Bonus for pre-ordering the Type 90 TK (B) (Fuji)
+title_golden_tank/desc;Bonus for pre-ordering the Type 90 TK (B) (Fuji A.I.R.)
 title/title_purple_thunder;Purple Thunder
-title_purple_thunder/desc;Bonus for pre-ordering the Merkava S.3D (Ra'am Segol)
+title_purple_thunder/desc;Bonus for pre-ordering the Merkava 3D (Ra'am Segol)
 title/title_royal_canadian;Royal Canadian
 title_royal_canadian/desc;Bonus for pre-ordering the ▄Leopard 2 A4M
 title/title_honour_and_glory;Honour and Glory
 title_honour_and_glory/desc;Bonus for pre-ordering the T-80UE-1
 title/title_rapid_deploy;Rapid Deployment
-title_rapid_deploy/desc;Bonus for pre-ordering the RDF / LT
+title_rapid_deploy/desc;Bonus for pre-ordering the RDF/LT
 title/title_no_one_but_us;No one but us
-title_no_one_but_us/desc;Bonus for pre-ordering the BMD-4M
+title_no_one_but_us/desc;Bonus for pre-ordering the BMD-4M (Bakhcha-U)
 title/title_dial_m_for_marder;Dial M for Marder
 title_dial_m_for_marder/desc;Bonus for pre-ordering the ◄Clovis
 title/title_opposing_force;Opposing Force
-title_opposing_force/desc;Bonus for pre-ordering the Type 74 TK (Red Star)
+title_opposing_force/desc;Bonus for pre-ordering the Type 74 TK (Fuji T.E.U.)
 title/title_iron_heart;Iron Heart
 title_iron_heart/desc;Bonus for pre-ordering the Ariete (20° Corso)
 title/title_will_to_uphold;Will to Uphold
-title/will_to_uphold/desc;Bonus for pre-ordering the Leopard 2 A4NL (OTCo)
+title/will_to_uphold/desc;Bonus for pre-ordering the ◘Leopard 2 A4NL (OTCRij)
 title/title_hell_on_wheels;Hell on Wheels
 title_hell_on_wheels/desc;Bonus for pre-ordering the “Hell on Wheels” bundle pack
 title/title_fear_naught;Fear Naught
@@ -662,7 +664,15 @@ title_ling_fan/desc;Bonus for purchasing Ling’s ZTZ90-IIM
 title/title_spearhead_force;Spearhead Force
 title_spearhead_force/desc;Bonus for pre-ordering the SPz Puma (PzGrBtl 33)
 title/title_desert_predator;Desert Predator
-title_desert_predator/desc;Bonus for pre-ordering the M60A1 RISE/P (!!WIP!!)
+title_desert_predator/desc;Bonus for pre-ordering the Predator
+title/title_fighting_for_justice;Fighting for Justice
+title_fighting_for_justice/desc;Bonus for pre-ordering the PLZ45
+title/title_sting_like_a_ray;Sting Like a Ray
+title_sting_like_a_ray/desc;Bonus for pre-ordering the Stingray II
+title/title_war_elephant;War Elephant
+title_war_elephant/desc;Bonus for pre-ordering the Olifant Mk.1B
+title/title_rebellious;Rebellious
+title_rebellious/desc;Bonus for pre-ordering the VBCI MK2 (RCT40)
 ;
 ;
 ;
@@ -681,7 +691,7 @@ title_pioneering/desc;Bonus for pre-ordering the J7D
 title/title_swing_wing;Swing Wing
 title_swing_wing/desc;Bonus for pre-ordering the MiG-23ML
 title/title_lion_cub;Lion Cub
-title_lion_cub/desc;Bonus for pre-ordering the Kfir C1P
+title_lion_cub/desc;Bonus for pre-ordering the Kfir Gderot
 title/title_star_fighter;Star Fighter
 title_star_fighter/desc;Bonus for pre-ordering the ☪F-104S.CB
 title/title_devils_disciple;The Devil's Disciple
@@ -701,7 +711,7 @@ title_war_kite/desc;Bonus for pre-ordering the Milan S
 title/title_flying_tiger;Flying Tiger
 title_flying_tiger/desc;Bonus for pre-ordering the Hawk 81A-3
 title/title_viking;Viking
-title_viking/desc;Bonus for pre-ordering the J 29D
+title_viking/desc;Bonus for pre-ordering the J 29D (Alt.2)
 title/title_tornado;Tornado
 title_tornado/desc;Bonus for pre-ordering the Pyörremyrsky
 title/title_sky_dragon;Sky Dragon
@@ -723,7 +733,7 @@ title_sergey_strikes_back/desc;Bonus for pre-ordering the Su-25TM
 title/title_the_red_dragon;The Red Dragon
 title_the_red_dragon/desc;Bonus for pre-ordering the ▆F5
 title/title_ferocious;Ferocious
-title_ferocious/desc;Bonus for pre-ordering the ◄Tornado IDS (WTD 61)
+title_ferocious/desc;Bonus for pre-ordering the ◄IDS-Tornado (WTD 61)
 title/title_legionnaire;Legionnaire
 title_legionnaire/desc;Bonus for pre-ordering the C.R.32bis
 title/title_centurion;Centurion
@@ -755,7 +765,7 @@ title_freedom_fighter/desc;Bonus for pre-ordering the ◘NF-5A
 title/title_bird_of_passage;Bird of Passage
 title_bird_of_passage/desc;Bonus for pre-ordering the ⚚L-39ZA
 title/title_viper_zero;Viper Zero
-title_viper_zero/desc;Bonus for pre-ordering the XF-2A (ADTW)
+title_viper_zero/desc;Bonus for pre-ordering the XF-2A
 title/title_alpine_tiger;Alpine Tiger
 title_alpine_tiger/desc;Bonus for pre-ordering the ◌F/A-18C
 title/title_slashing_pike;Slashing Pike
@@ -768,13 +778,29 @@ title/title_maverick;Maverick
 title_maverick/desc;Bonus for pre-ordering the F-14D-160
 title/title_balkan_attack_wing;Balkan Attack Wing
 title_balkan_attack_wing/desc;Bonus for pre-ordering the ¤J-22M1A
+title/title_blitzwing;Blitzwing
+title_blitzwing/desc;Bonus for pre-ordering the Ar 234 B-2 (W.B. 151)
+title/title_trustworthy_teacher;Trustworthy Teacher
+title_trustworthy_teacher/desc;Bonus for pre-ordering the Hawk T. 1A (FRP)
+title/title_gambling_dragon;Gambling Dragon
+title_gambling_dragon/desc;Bonus for pre-ordering the Q5D
+title/title_devilish_sting;Devilish Sting
+title_devilish_sting/desc;Bonus for pre-ordering the F/A-18D-52
+title/title_the_smart_fighter;The Smart Fighter
+title_the_smart_fighter/desc;Bonus for pre-ordering the JAS 39 (39-5)
+title/title_wings_of_the_desert;Wings of the Desert
+title_wings_of_the_desert/desc;Bonus for pre-ordering the ☬Mirage 2000-9EAD
+title/title_phantom_strike;Phantom Strike
+title_phantom_strike/desc;Bonus for pre-ordering the ◄F-4F (WTD 61)
+title/title_retribution_from_above;Retribution From Above
+title_retribution_from_above/desc;Bonus for pre-ordering the ¤MiG-29M2
 ;
 ;
 ;
 <Heli Pre-Order Titles>;
 ;
 title/title_janissary;Janissary
-title_janissary/desc;Bonus for pre-ordering the T129B
+title_janissary/desc;Bonus for pre-ordering the ☪T129B
 title/title_sharp-toothed;Sharp-Toothed
 title_sharp-toothed/desc;Bonus for pre-ordering the ⚚Mi-24D
 title/title_pathfinder;Pathfinder
@@ -784,7 +810,7 @@ title_stinger/desc;Bonus for pre-ordering the BO 105 CB-2
 title/title_skylark;Skylark
 title_skylark/desc;Bonus for pre-ordering the ╏IAR-316B
 title/title_orochi;Orochi
-title_orochi/desc;Bonus for pre-ordering the ▅AH-1S (4th ATHU)
+title_orochi/desc;Bonus for pre-ordering the ▅AH-1S (4th A.T.H.U.)
 title/title_silver_cat;Silver Cat
 title_silver_cat/desc;Bonus for pre-ordering the G-LYNX
 title/title_golden_eye;Golden Eye
@@ -796,11 +822,11 @@ title_black_shark/desc;Bonus for pre-ordering the Ka-50
 title/title_fearless;Fearless
 title_fearless/desc;Bonus for pre-ordering the A129 (ATP)
 title/title_support_and_destruction;Support and Destruction
-title_support_and_destruction/desc;Bonus for pre-ordering the HA-28 Tigre
+title_support_and_destruction/desc;Bonus for pre-ordering the ♰HA-28 Tigre
 title/title_the_duke;The Duke
 title_the_duke/desc;Bonus for pre-ordering the RAH-66A Comanche
 title/title_daiku;Daikyu
-title_daiku_desc;Bonus for pre-ordering the AH-64DJP (74502)
+title_daiku_desc;Bonus for pre-ordering the ▅AH-64DJP (3rd A.T.H.U.)
 ;
 ;
 ;
@@ -850,6 +876,10 @@ title/title_wonder_of_the_seas;Wonder of the Seas
 title_wonder_of_the_seas/desc;Bonus for pre-ordering the Nelson
 title/title_glorious_corsair;Glorious Corsair
 title_glorious_corsair/desc;Bonus for pre-ordering the Jean Bart
+title/title_veni_vidi_vici;Veni, Vidi, Vici
+title_veni_vidi_vici/desc;Bonus for pre-ordering the Giulio Cesare
+title/title_the_kings_speech;The King's Speech
+title_the_kings_speech/desc;Bonus for pre-ordering the Duke of York
 ;
 ;
 ;
@@ -858,42 +888,50 @@ title_glorious_corsair/desc;Bonus for pre-ordering the Jean Bart
 ;Champion of the 1st Season Battle Pass
 ;Reward for completing Season 1 of the Battle Pass “75th Anniversary of the Great Victory”
 title/title_primus_pilus;Primus Pilus
-title_primus_pilus/desc;"Reward for completing Season 2 of the Battle Pass ""Steel Centurion"""
+title_primus_pilus/desc;Reward for completing Season 2 of the Battle Pass ”Steel Centurion”
 title/title_fullsterkur;Fullsterkur
-title_fullsterkur/desc;"Reward for completing Season 3 of the Battle Pass ""Strength Athletics"""
+title_fullsterkur/desc;Reward for completing Season 3 of the Battle Pass ”Strength Athletics”
 title/title_voltigeur;Voltigeur
-title_voltigeur/desc;"Reward for completing Season 4 of the Battle Pass ""Fearless Voltigeur"""
+title_voltigeur/desc;Reward for completing Season 4 of the Battle Pass ”Fearless Voltigeur”
 title/title_river_hunter;River Hunter
-title_river_hunter/desc;"Reward for completing Season 5 of the Battle Pass ""River Hunter"""
+title_river_hunter/desc;Reward for completing Season 5 of the Battle Pass ”River Hunter”
 title/title_150_level_attack_pilot;Level 150 Attack Pilot
-title_150_level_attack_pilot/desc;"Reward for completing Season 6 of the Battle Pass ""Firepower"""
+title_150_level_attack_pilot/desc;Reward for completing Season 6 of the Battle Pass ”Firepower”
 title/title_skillful_mahout;Skillful Mahout
-title_skillful_mahout/desc;"Reward for completing Season 7 of the Battle Pass ""Armored Elephant"""
+title_skillful_mahout/desc;Reward for completing Season 7 of the Battle Pass ”Armored Elephant”
 title/title_test_engineer;Test engineer
-title_test_engineer/desc;"Reward for completing Season 8 of the Battle Pass ""Field Testing"""
+title_test_engineer/desc;Reward for completing Season 8 of the Battle Pass ”Field Testing”
 title/title_firebringer;Firebringer
-title_firebringer/desc;"Reward for completing Season 9 of the Battle Pass ""Smell of Victory"""
+title_firebringer/desc;Reward for completing Season 9 of the Battle Pass ”Smell of Victory”
 title/title_chevalier;Chevalier
-title_chevalier/desc;"Reward for completing Season 10 of the Battle Pass ""Royal Guard"""
+title_chevalier/desc;Reward for completing Season 10 of the Battle Pass ”Royal Guard”
 title/title_dashing_hussar;Dashing Hussar
-title_dashing_hussar/desc;"Reward for completing Season 11 of the Battle Pass ""Her Majesty's Hussar"""
+title_dashing_hussar/desc;Reward for completing Season 11 of the Battle Pass ”Her Majesty's Hussar”
 title/title_ambush_master;Ambush Master
-title_ambush_master/desc;"Reward for completing Season 12 of the Battle Pass ""Armour Breaking Ambusher"""
+title_ambush_master/desc;Reward for completing Season 12 of the Battle Pass ”Armour Breaking Ambusher”
 title/title_storm_rider;Rider on the Storm
-title_storm_rider/desc;"Reward for completing Season 13 of the Battle Pass ""Tropical Storm"""
+title_storm_rider/desc;Reward for completing Season 13 of the Battle Pass ”Tropical Storm”
 title/title_screaming_eagle;Screaming Eagle
 title_screaming_eagle/desc;Reward for completing Season 14 of the Battle Pass “Airborne General”
 title/title_tiger_from_north;Tiger from the North
-title_tiger_from_north/desc;"Reward for completing Season 15 of the Battle Pass ""Northern King"""
+title_tiger_from_north/desc;Reward for completing Season 15 of the Battle Pass ”Northern King”
 title/title_skilled_marksman;Skilled Marksman
-title_skilled_marksman/desc;"Reward for completing Season 16 of the Battle Pass ""Skilled Marksman"""
+title_skilled_marksman/desc;Reward for completing Season 16 of the Battle Pass ”Skilled Marksman”
 title/title_master_harpooner;Master Harpooner
-title_master_harpooner/desc;"Reward for completing Season 17 of the Battle Pass ""Guided Fury"""
+title_master_harpooner/desc;Reward for completing Season 17 of the Battle Pass ”Guided Fury”
 title/title_last_legionnaire;The Last Legionnare
 title_last_legionnaire/desc;Reward for completing Season 18 of the Battle Pass “The Last Legionnaire”
 title/title_tester_first_sample;Tester of the First Sample
 title_tester_first_sample/desc;Reward for completing Season 19 of the Battle Pass “First Sample”
 title/title_flying_dragon;Flying Dragon
-title_flying_dragon/desc;"Reward for completing Season 20 of the Battle Pass ""Flying Dragon"""
+title_flying_dragon/desc;Reward for completing Season 20 of the Battle Pass ”Flying Dragon”
+title/title_brave_archer;Brave Archer
+title_brave_archer/desc;Reward for completing Season 21 of the Battle Pass ”Brave Archer”
 title/title_elusive_musketeer;The Elusive Musketeer
-title_elusive_musketeer/desc;Reward for completing Season 21 of the Battle Pass “The Elusive Musketeer”
+title_elusive_musketeer/desc;Reward for completing Season 22 of the Battle Pass “The Elusive Musketeer”
+title/title_apollo_chariot;Apollo's Chariot
+title_apollo_chariot/desc;Reward for completing Season 23 of the Battle Pass ”Apollo's Chariot”
+title/title_handyman;Handyman
+title_handyman/desc;Reward for completing Season 24 of the Battle Pass ”Do It Yourself”
+title/title_steel_fury;Steel Fury
+title_steel_fury/desc;Reward for completing Season 25 of the Battle Pass ”Steel Fury”

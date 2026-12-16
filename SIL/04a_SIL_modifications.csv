@@ -261,9 +261,9 @@ modification/lancaster_m1_flyers_vest/desc;Provides gunnery crew with protective
 modification/wellington_m1_flyers_vest;Protective Vests
 modification/wellington_m1_flyers_vest/desc;Provides gunnery crew with protective vests to protect against fragmentation of enemy flak shells.
 ;
-modification/uk_terma_mcp_false_thermal_targets;Terma MCP
+modification/uk_terma_mcp_false_thermal_targets;MCP
 modification/uk_terma_mcp_false_thermal_targets/desc;Allows the installation of the Terma Modular Countermeasure Pod, giving access to additional countermeasures, as well as a MAW system.
-modification/PIDS_false_thermal_targets;Terma PIDS
+modification/PIDS_false_thermal_targets;PIDS
 modification/PIDS_false_thermal_targets/desc;Allows the installation of the Terma Pylon Integrated Dispenser System, giving access to additional countermeasures, as well as a MAW system.
 ;
 modification/countermeasures_belt_pack;Chaff
@@ -506,6 +506,9 @@ modification/new_main_caliber_cannons/desc;Replacing the gun liner reduces fire 
 modification/ship_mortar;Mortar
 modification/ship_mortar/desc;Allows the installation and use of a mortar.
 ;
+modification/ship_main_deguassing;Degaussing Coils
+modification/ship_main_degaussing/desc;Degaussing coils weaken the magnetic field of the hull and shorten the distance at which the magnetic fuses of torpedoes trigger.
+;
 ;
 ;
 <AAM Mods>;
@@ -558,6 +561,10 @@ modification/us_aim_9p;AIM-9P-1
 modification/us_aim_9p/desc;Allows the mounting of AIM-9P-1 Sidewinder IR guided air-to-air missiles.
 modification/us_aim_9p4;AIM-9P-4
 modification/us_aim_9p4/desc;Allows the mounting of AIM-9P-4 Sidewinder IR guided air-to-air missiles.
+modification/us_aim_9p5;AIM-9P-5
+modification/us_aim_9p5/desc;Allows the mounting of AIM-9P-5 Sidewinder IR guided air-to-air missiles.
+modification/us_aim_9x_block_2;AIM-9X
+modification/us_aim_9x_block_2/desc;Allows the mounting of AIM-9X Sidewinder IIR guided air-to-air missiles.
 modification/us_aim_26b;AIM-26B;
 modification/us_aim_26b/desc;Allows the mounting of AIM-26B SARH guided air-to-air missiles.;
 modification/us_aim_54a;AIM-54A
@@ -583,6 +590,8 @@ modification/stinger_aam/desc;Allows the mounting of ATAS IR guided air-to-air m
 ;
 modification/de_x4_ruhrstahl;X-4
 modification/de_x4_ruhrstahl/desc;Allows the mounting of X-4 wire guided air-to-air missiles.
+modification/de_aim2000;IRIS-T
+modification/de_aim2000/desc;Allows the mouting of IRIS-T IIR guided air-to-air missiles.
 modification/sws_flz_lwf_63;Flz.Lwf. LL 63
 modification/sws_flz_lwf_63/desc;Allows the mounting of Flz.Lwf.LL 63 SIWA IR guided air-to-air missiles.
 modification/sws_flz_lwf_63_75;Flz.Lwf. LL 63/75
@@ -656,12 +665,18 @@ modification/mig_29_r_73;R-73
 modification/mig_29_r_73/desc;Allows the mounting of R-73 IR guided air-to-air missiles.
 modification/mig_29_r_73e;R-73E
 modification/mig_29_r_73e/desc;Allows the mounting of R-73E IR guided air-to-air missiles
+modification/su_r_74m;R-74M
+modification/su_r_74m/desc;Allows the mounting of R-74M IR guided air-to-air missiles.
+modification/su_r_74m2;R-74M2
+modification/su_r_74m2/desc;Allows the mounting of R-74M2 IR guided air-to-air missiles.
 modification/yak_141_r_77;R-77
 modification/yak_141_r_77/desc;Allows the mounting of R-77 ARH guided air-to-air missiles.
 modification/su_r_77_1;R-77-1
 modification/su_r_77_1/desc;Allows the mounting of R-77-1 ARH guided air-to-air missiles.
 modification/j_11a_rvv_ae;RVV-AE
 modification/j_11a_rvv_ae/desc;Allows the mounting of RVV-AE ARH guided air-to-air missiles.
+modification/su_rvv_md;RVV-MD
+modification/su_rvv_md/desc;Allows the mounting of RVV-MD IR guided air-to-air missiles.
 modification/su_rvv_sd;RVV-SD
 modification/su_rvv_sd/desc;Allows the mounting of RVV-SD ARH guided air-to-air missiles.
 modification/su_r_98mr;R-98MR;
@@ -681,6 +696,8 @@ modification/aam_redtop;Red Top
 modification/aam_redtop/desc;Allows the mounting of Red Top IR guided air-to-air missiles.
 modification/uk_aim_sraam;SRAAM
 modification/uk_aim_sraam/desc;Allows the mounting of SRAAM IR guided air-to-air missiles.
+modification/uk_aim132;ASRAAM
+modification/uk_aim132/desc;Allows the mounting of ASRAAM IIR guided air-to-air missiles.
 modification/uk_skyflash;Skyflash
 modification/uk_skyflash/desc;Allows the mounting of Skyflash SARH guided air-to-air missiles.
 modification/uk_skyflash_temp;Skyflash SuperTEMP
@@ -694,31 +711,35 @@ modification/jp_aam3;AAM-3
 modification/jp_aam3/desc;Allows the mounting of AAM-3 IR guided air-to-air missiles.
 modification/jp_aam4;AAM-4
 modification/jp_aam4/desc;Allows the mounting of AAM-4 ARH guided air-to-air missiles.
+modification/jp_aam5;AAM-5
+modification/jp_aam5/desc;Allows the mounting of AAM-5 IIR guided air-to-air missiles.
 ;
-modification/mig_19_pl2;PL2
-modification/mig_19_pl2/desc;Allows the mounting of PL2 IR guided air-to-air missiles.
-modification/j_7_pl5b;PL5B
-modification/j_7_pl5b/desc;Allows the mounting of PL5B IR guided air-to-air missiles.
-modification/cn_pl5c;PL5C
-modification/cn_pl5c/desc;Allows the mounting of PL5C IR guided air-to-air missiles.
-modification/cn_pl5e2;PL5EII
-modification/cn_pl5e2/desc;Allows the mounting of PL5EII IR guided air-to-air missiles.
-modification/j_7_pl7;PL7
-modification/j_7_pl7/desc;Allows the mounting of PL7 IR guided air-to-air missiles.
-modification/cn_pl8;PL8A
-modification/cn_pl8/desc;Allows the mounting of PL8A IR guided air-to-air missiles.
-modification/cn_pl8b;PL8B
-modification/cn_pl8b/desc;Allows the mounting of PL8B IR guided air-to-air missiles.
-modification/cn_pl12;PL12
-modification/cn_pl12/desc;Allows the mounting of PL12 ARH guided air-to-air missiles.
+modification/mig_19_pl2;K/AKK2
+modification/mig_19_pl2/desc;Allows the mounting of K/AKK2 IR guided air-to-air missiles.
+modification/j_7_pl5b;K/AKK5B
+modification/j_7_pl5b/desc;Allows the mounting of K/AKK5B IR guided air-to-air missiles.
+modification/cn_pl5c;K/AKK5C
+modification/cn_pl5c/desc;Allows the mounting of K/AKK5C IR guided air-to-air missiles.
+modification/cn_pl5e2;K/AKK5E2
+modification/cn_pl5e2/desc;Allows the mounting of K/AKK5E2 IR guided air-to-air missiles.
+modification/j_7_pl7;K/AKK7
+modification/j_7_pl7/desc;Allows the mounting of K/AKK7 IR guided air-to-air missiles.
+modification/cn_pl8;K/AKK8
+modification/cn_pl8/desc;Allows the mounting of K/AKK8 IR guided air-to-air missiles.
+modification/cn_pl8b;K/AKK8B
+modification/cn_pl8b/desc;Allows the mounting of K/AKK8B IR guided air-to-air missiles.
+modification/cn_pl10;K/AKK10
+modification/cn_pl10/desc;Allows the mounting of K/AKK10 IIR guided air-to-air missiles.
+modification/cn_pl12;K/AKK12
+modification/cn_pl12/desc;Allows the mounting of K/AKK12 ARH guided air-to-air missiles.
 modification/cn_sd10;SD10A
 modification/cn_sd10/desc;Allows the installation of SD10A ARH guided air-to-air missiles.
 modification/cn_pl12a;PL12AE
 modification/cn_pl12a/desc;Allows the installation of PL12AE ARH guided air-to-air missiles.
-modification/cn_pl15;PL15
-modification/cn_pl15/desc;Allows the mounting of PL15 ARH guided air-to-air missiles.
-modification/cn_ty_90;TY90
-modification/cn_ty_90/desc;Allows the mounting of TY90 IR guided air-to-air missiles.
+modification/cn_pl15;K/AKK15
+modification/cn_pl15/desc;Allows the mounting of K/AKK15 ARH guided air-to-air missiles.
+modification/cn_ty_90;AKK90A
+modification/cn_ty_90/desc;Allows the mounting of AKK90A IR guided air-to-air missiles.
 ;
 modification/it_aspide;Aspide-1A
 modification/it_aspide/desc;Allows the mounting of Aspide-1A SARH guided air-to-air missiles.
@@ -743,6 +764,8 @@ modification/fr_matra_r_550_magic_2;Magic 2
 modification/fr_matra_r_550_magic_2/desc;Allows the mounting of Magic 2 IR guided air-to-air missiles.
 modification/fr_mica_em;MICA EM
 modification/fr_mica_em/desc;Allows the mounting of MICA EM ARH guided air-to-air missiles.
+modification/fr_mica_ir;MICA IR
+modification/fr_mica_ir/desc;Allows the mounting of MICA IR IIR guided air-to-air missiles.
 modification/heli_atam_mistral;Mistral
 modification/heli_atam_mistral/desc;Allows the mounting of Mistral IR guided air-to-air missiles.
 ;
@@ -767,8 +790,12 @@ modification/fr_aam_shafrir;Shafrir 1
 modification/fr_aam_shafrir/desc;Allows the mounting of Shafrir 1 IR guided air-to-air missiles.
 modification/fr_aam_shafrir_2;Shafrir 2
 modification/fr_aam_shafrir_2/desc;Allows the mounting of Shafrir 2 IR guided air-to-air missiles.
-modification/il_python_3;Python 3
-modification/il_python_3/desc;Allows the mounting of Python 3 IR guided air-to-air missiles.
+modification/il_python_3;Piton 3
+modification/il_python_3/desc;Allows the mounting of Piton 3 IR guided air-to-air missiles.
+modification/il_python_4;Piton 4
+modification/il_python_4/desc;Allows the mounting of Piton 4 IR guided air-to-air missiles.
+modification/il_python_5;Piton 5
+modification/il_python_5/desc;Allows the mounting of Piton 5 IIR guided air-to-air missiles.
 modification/il_derby;Derby
 modification/il_derby/desc;Allows the mounting of Derby ARH guided air-to-air missiles.
 ;
@@ -818,6 +845,8 @@ modification/us_agm_130;AGM-130
 modification/us_agm_130/desc;Allows the mounting of AGM-130 IR guided bombs.
 modification/us_agm154_jsow;AGM-154A-1
 modification/us_agm154_jsow/desc;Allows the mounting of AGM-154A-1 satellite guided bombs.
+modification/us_agm154c1_jsow;AGM-154C-1
+modification/us_agm154c1_jsow/desc;Allows the mounting of AGM-154C-1 IR guided bombs.
 modification/us_agm_179;AGM-179D (SAL)
 modification/us_agm_179/desc;Allows the mounting of AGM-179D JAGM-MR laser guided air-to-ground missiles.
 modification/us_agm_179_ir;AGM-179D (IR)
@@ -842,6 +871,8 @@ modification/us_agm_65;AGM-65
 modification/us_agm_65/desc;Allows the mounting of the following variants of the AGM-65 Maverick: {unlockWeapons}
 modification/anti_radiation_missile_agm_122;AGM-122
 modification/anti_radiation_missile_agm_122/desc;Allows the mounting of AGM-122 Sidearm anti-radiation missiles.
+modification/ir_bina;Bīnā
+modification/ir_bina/desc;Allows the mounting of Bīnā laser guided air-to-ground missiles.
 ;
 modification/flz_lwf_lb_66;Flz.Lwf. LB 66
 modification/flz_lwf_lb_66/desc;Allows the mounting of Flz.Lwf.LB 66 radio guided air-to-ground missiles.
@@ -874,10 +905,10 @@ modification/su_25_x29te;Kh-29TE
 modification/su_25_x29te/desc;Allows the mounting of Kh-29TE TV guided air-to-ground missiles.
 modification/su_x29te_x59m;Kh-29 / 59
 modification/su_x29te_x59m/desc;Allows the mounting of Kh-29TE and Kh-59M TV guided air-to-ground missiles.
-modification/su_grom;Kh-36
-modification/su_grom/desc;Allows the mounting of Kh-36 Grom satellite guided bombs.
-modification/su_grom_e;Kh-36
-modification/su_grom_e/desc;Allows the mounting of Kh-36 Grom-E satellite guided bombs.
+modification/su_grom;Kh-36 / 69
+modification/su_grom/desc;Allows the mounting of the following types of long range munitions: {unlockWeapons}
+modification/su_grom_e;Kh-36 / 69
+modification/su_grom_e/desc;Allows the mounting of the following types of long range munitions: {unlockWeapons}
 modification/su_25_x38ml;Kh-38ML
 modification/su_25_x38ml/desc;Allows the mounting of Kh-38ML laser guided air-to-ground missiles.
 modification/su_25_x38mt;Kh-38MT
@@ -971,14 +1002,14 @@ modification/cn_fire_snake_90a;HF20
 modification/cn_fire_snake_90a/desc;Allows the mounting of HF20 launchers, firing Fire Snake 90A laser guided rockets.
 modification/cn_ba_11;BA-11A
 modification/cn_ba_11/desc;Allows the mounting of BA-11A IR guided air-to-ground missiles.
-modification/cn_yj_81k;YJ81
-modification/cn_yj_81k/desc;Allows the mounting of YJ81 ARH guided anti-ship missiles.
-modification/ch_yj_83k_missile;YJ83K
-modification/ch_yj_83k_missile/desc;Allows the mounting of YJ83K ARH guided anti-ship missiles.
-modification/ch_kd_88;KD88
-modification/ch_kd_88/desc;Allows the mounting of KD88 TV guided air-to-ground missiles.
-modification/ch_kd_88a;KD88A
-modification/ch_kd_88a/desc;Allows the mounting of KD88A IR guided air-to-ground missiles.
+modification/cn_yj_81k;H/AKJ08
+modification/cn_yj_81k/desc;Allows the mounting of H/AKJ08 ARH guided anti-ship missiles.
+modification/ch_yj_83k_missile;H/AKJ83
+modification/ch_yj_83k_missile/desc;Allows the mounting of H/AKJ83 ARH guided anti-ship missiles.
+modification/ch_kd_88;K/AKD88
+modification/ch_kd_88/desc;Allows the mounting of K/AKD88 TV guided air-to-ground missiles.
+modification/ch_kd_88a;K/AKD88A
+modification/ch_kd_88a/desc;Allows the mounting of K/AKD88A IR guided air-to-ground missiles.
 ;
 modification/tr_cirit_x4;CIRIT
 modification/tr_cirit_x4/desc;Allows the mounting of CIRIT laser guided rockets.
@@ -1040,6 +1071,10 @@ modification/asm;Anti-Ship Missiles
 modification/asm/desc;Allows the mounting of the following anti-ship missiles: {unlockWeapons}
 modification/tv_atgm;TV Guided AGM
 modification/tv_atgm/desc;Allows the mounting of the following TV guided air-to-ground missiles: {unlockWeapons}
+modification/gps_atgm;GPS AGM
+modification/gps_atgm/desc;Allows the mounting of the following satellite guided air-to-ground missiles: {unlockWeapons}
+modification/ir_atgm;IR AGM
+modification/ir_atgm/desc;Allows the mounting of the following IR guided air-to-ground missiles: {unlockWeapons}
 ;
 ;
 <GBU Mods>;
@@ -1106,6 +1141,10 @@ modification/us_ljdam;LJDAM
 modification/us_ljdam/desc;Allows the mounting of the following LJDAM guided bombs: {unlockWeapons}
 modification/us_gbu_53;GBU-53/B
 modification/us_gbu_53/desc;Allows the mounting of GBU-53/B IR guided bombs.
+modification/ir_yasin;Yāsīn
+modification/ir_yasin/desc;Allows the mounting of Yāsīn satellite guided bombs.
+modification/ir_qadr;GBU-67/9A
+modification/ir_qadr/desc;Allows the mounting of GBU-67/9A Qadr TV guided bombs.
 ;
 modification/de_hosbo_glide_bomb;HOSBO
 modification/de_hosbo_glide_bomb/desc;Allows the mounting of HOSBO IR guided bombs.
@@ -1234,6 +1273,8 @@ modification/su_hod_pod;Khod
 modification/su_hod_pod/desc;Allows the mounting of the Khod targeting pod.
 modification/t_220;T/220
 modification/t_220/desc;Allows the mounting of the T/220 targeting pod.
+modification/oghab_11;Oghab-11
+modification/oghab_11/desc;Allows the mounting of the Oghab-11 targeting pod.
 ;
 modification/uk_tiald;TIALD
 modification/uk_tiald/desc;Allows the mounting of the TIALD targeting pod.
@@ -2015,6 +2056,10 @@ modification/f8u_zuni;LAU-33/A
 modification/f8u_zuni/desc;Allows the mounting of LAU-33/A launchers, firing Zuni unguided rockets.
 modification/ir_yasser;Yāsir
 modification/ir_yasser/desc;Allows the mounting of Yāsir unguided rockets.
+modification/ir_fadak_1;Fadak-1
+modification/ir_fadak_1/desc;Allows the mounting of the following unguided rockets: {unlockWeapons}
+modification/ir_shafagh;Shafagh
+modification/ir_shafagh/desc;Allows the mounting of Safagh unguided rockets.
 ;
 modification/bf_110f-2_rz65;RZ 65
 modification/bf_110f-2_rz65/desc;Allows the mounting of RZ 65 unguided rockets.

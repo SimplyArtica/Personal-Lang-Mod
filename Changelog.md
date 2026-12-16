@@ -1,6 +1,165 @@
 # Changelog
 
-This document contains all the changes within the mod from version 2.1.0.0 onwards. 
+This document contains all the changes within the mod from version 2.1.0.0 onwards. beh
+
+
+
+## **2.3.0.0**
+
+ - ### Vehicle Changes:
+
+	- #### Implemented all vehicles from "Spectre 35" update and "Dragon Tank" event.
+		- M1134 → M1134 ATGMV
+		- HIMAG → HIMAG-A
+		- F-35A → F-35A-3F
+		- Mark VI → MK VI
+		- USS Juneau → Juneau
+		- USS Dolphin → Dolphin
+		- USS Cachalot → Cachalot
+		- USS Porpoise → Porpoise
+		- Leopard A3A1 → KPz Leopard 1 A3A1
+		- F-4F KWS-LV WTD61 → F-4F (WTD 61)
+		- F-35A → F-35A-4
+		- U-27 → U 27
+		- U-292 → U 292
+		- U-167 → U 167
+		- U-45 → U 45
+		- MiG-29M2 - Added Egyptian icon
+		- MiG-29K - Added Indian icon
+		- F-35A → F-35A-3F - Added RAAF icon
+		- HMS King George V → King George V
+		- MMPM → BXD10 (MMPM)
+		- F-16BM → F-16BM-15
+		- F-35A → F-35A-3F
+		- T-34-85 (TPO-50) → T-34 (TPO-50)
+		- VN20 → VN20 (AUS1)
+		- J-15 → J15
+		- J-35 → J35
+		- C1 HITFACT Mk.2 → Ariete (HITFACT)
+		- F-35A → F-35A-3F - Added Italian icon
+		- VBCI/T40 → VBCI MK2 (RCT40)
+		- Mirage 2000-9EAD - Added a new UAE icon
+		- F-35A → F-35A-3F - Added Dutch icon
+		- F-35A → F-35A-3F - Added Finnish icon, added Finnish nickname "Sisu"
+	- Added line about AN/ALE-40 countermeasure dispensers to the stat cards of the various F-5As.
+	- F/A-18A-18 → FA-18A-18
+	- F/A-18C-30 → FA-18C-30
+	- F/A-18C-48 → FA-18C-48
+	- F/A-18D-52 → FA-18D-52
+	- F/A-18E-2 → FA-18E-2
+	- Qiqihar → Yínchuān
+	- Type 054A → Zhōushān
+	- JAS 39A → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 18.7". Added separate line about it having Cobra HMD.
+	- JAS 39C → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
+	- JAS 39D → Removed "Modifering 2008" from stat card, and replaced with "Materielsystem 20 Block I".
+	- JAS 39E → JAS 39E (MS 21). Added "Materielsystem 21" to the stat card.
+	- Gripen C → Added "Materielsystem 20 Block I" to the stat card.
+	- JAS 39EBS HU → JAS 39EBS HU C. Added "Materielsystem 20 Block I" to the stat card.
+	- Removed block and factory code information from both Australian AF/A-18s.
+	- Manufactrer names of Soviet aircraft formatted to look a bit nicer. (XXXX Design Bureau | OKB-## → OKB-## — XXXX Design Bureau)
+	- VBCI 2 (MCT-30) → VBCI MK2 (MCT-30)
+	- Changed Finnish F-18C and F/A-18C MLU-2 nickname from "Hornet" to "Taivaan Helmi"
+	- Removed year information from F-16C-50 stat card.
+	- Removed "V" from the stat card of the Panther A, G, and F. (It was dropped after 1943, of which only Panther D predates)
+	- Split up the modification info of the Typhoons a bit more for better aesthetics.
+	- Updated year specification of Hunter Mk.58A to new format. (was forgotten)
+	- Updated year specification of Il-8 to new format. (was forgotten)
+	- Moved "(Prototype No.1)" to it's own line in JH7A (No.1) stat card.
+	- Added "Operation Capability Upgrade" to the stat card of Belgian F-16A-15OCU.
+	- Added unique UAE icon ahead of AMV (2K23) name.
+
+ 
+ - ### Weaponry:
+
+	- #### Added all new weapons from "Spectre 35" update.
+		- ASRAAM → ASRAAM Blk.2
+		- PL-10 → K/AKK10
+		- MICA-IR → MICA IR
+		- RB 98 → rb 98
+		- Python 4 → Piton 4
+		- Python 5 → Piton 5
+		- Mk 20 Rockeye → MK 20
+		- Kosaw → Kowsar
+		- Bina → Bīnā
+		- Yasin → Yāsīn
+		- Qadr → GBU-67/9A
+		- Kh-59MK2 cluster → Kh-59MK2 (Cluster)
+		- Kh-69 cluster → Kh-69 (Cluster)
+		- AGM-154C1 →AGM-154C-1
+		- GB6A → GB6A Cluster
+	- Added the various depth charge bombs from the Submarine test event.
+	- Added missing entries for all the weaponry found on Oliver H. Perry, Halsey, Type 054A, and Type 052D.
+	- Reworked all of the us guided missile stat cards.
+	- Reworked the German bombs formatting. Along with this, S.C. 250 JA has been renamed to S.C. 250 B
+	- Reworked Chinese air-launched missiles to use their respective designations under the PLA Unifed Designation System. (ex. PL10 → K/AKK10, YJ83K → H/AKJ83, etc.)
+	- TY90 → AKK90A
+	- Python 3 → Piton 3
+	- Expanded the stat card of the MICA EM (and new IR)
+
+
+ - ### Modifications:
+
+	- #### Added new modifications from "Spectre 35" update.
+		- AIM-2000 → IRIS-T
+		- AIM-132 → ASRAAM
+		- PL-10 → K/AKK10
+		- MICA-IR → MICA IR
+		- RB 98 → rb 98
+		- Python 4 → Piton 4
+		- Python 5 → Piton 5
+	- All Chinese missile modifications updated to new names, as with the weapons themselves.
+	- Python 3 → Piton 3
+	- Terma PIDS → PIDS
+	- Terma MCP → MCP
+
+
+ - ### Sensors:
+
+	- 226 → Model 226
+	- 1493 → Model 1493
+	- AN/APG-81 → Added IRST information (AN/AAQ-40)
+	- KLJ-35 → Added IRST information (EORD-31)
+	- Countermeasure text changed. "26 mm" and "50 mm" are no more. Instead, they are listed as "Countermeasures [S]" and "Countermeasures [L]" respectively.
+	- ES-05A Raven → ES-05/A Raven - Added missing IRST information (Skyward-G)
+
+
+ - ### Other:
+
+	- Removed hyphen from Chinese engine names. (ex. WP-6a → WP6A)
+	- GTD-1250 Uprated → GTD-1250G
+	- Updated new loading screen titles:
+		- F-35A → F-35A-3F
+		- J-35 → J35
+	- Added missing text for recent event names. (Coastal Defender, and Dragon Tank)
+	- Added 2 dozen missing titles from pre-orders, battle passes, and other events. (I just completely forgot about titles the last 6 months oops)
+	- Updated the names of vehicles in the description of MANY pre-order titles.
+
+
+ - ### Fixes:
+	
+	- Fixed string for FS Mk. 3 APFSDS.
+	- Fixed typo in one of the M117 bombs.
+	- Fixed incorrect color of manufacturer in several addon files.
+	- Fixed string for VBCI 2 (MCT-30).
+	- Fixed the name of J16 being broken in the team list (for real this time (THANK GOD)).
+	- Fixed incorrect name of J10CE in Nato Name addon file.
+	- Fixed all year specifications in the Nato Name addon file, because it was forgotten when that entire update happened.
+	- Fixed an extremely bad typo in F-15I stat card. (shockingly, "F-15I Ra'amKW 1 A" was not correct lmao)
+	- Fixed title description for Predator pre-order title (I literally left it WIP on accident whoops)
+
+
+ - ### Add-On Files:
+	
+	- Added file to revert US FA-18 names back to F/A-18.
+	- Added file to revert Chinese missiles back to the more commonly known designations.
+	- Added new vehicles to NATO file (Su-35S → Flanker-M)
+	- Added new vehicles to Israeli Nickname file. (F-35I → Adir)
+	- Added new vehicles to Finnish Designation file (F-35A-3F → JF)
+	- Added missing loading screens to NATO file. (Su-35S "Flanker-M" and J16 "Flanker-N")
+
+
+
+
 
 
 
