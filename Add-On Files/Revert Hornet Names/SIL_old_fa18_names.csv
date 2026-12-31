@@ -29,4 +29,17 @@ FA-18E-2-MC Super Hornet"
 fa_18e_block_2_1;F/A-18E
 fa_18e_block_2_2;F/A-18
 ;
+fa_18a_raaf_shop;╨F/A-18A
+fa_18a_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
+╨F/A-18A Hornet"
+fa_18a_raaf_1;╨F/A-18A
+fa_18a_raaf_2;╨F/A-18
+fa_18a_hug_2_raaf_shop;╨F/A-18A (HUG)
+fa_18a_hug_2_raaf_0;"<color=#87a4f5>Aerospace Technologies of Australia</color>
+╨F/A-18A Hornet
+<color=#c0c0c0>Hornet Upgrade Program 2.4</color>"
+fa_18a_hug_2_raaf_1;╨F/A-18A
+fa_18a_hug_2_raaf_2;╨F/A-18
+;
 shop/group/f_18_group;F/A-18
+shop/group/fa_18a_raaf_group;╨F/A-18A

@@ -437,10 +437,10 @@ us_m3_bradley_0;"Cavalry Fighting Vehicle, M3
 <color=#849eb0>General Bradley</color>";
 us_m3_bradley_1;M3 CFV;
 us_m3_bradley_2;Infantry Fighting Vehicle;
-us_m1134_shop;M1134 ATGMV;
+us_m1134_shop;M1134;
 us_m1134_0;"Vehicle, Antitank Guided Missile, M1134
 <color=#849eb0>Stryker</color>";
-us_m1134_1;M1134 ATGMV;
+us_m1134_1;M1134;
 us_m1134_2;Missile Carrier;
 us_m3a3_bradley_shop;M3A3 CFV;
 us_m3a3_bradley_0;"Cavalry Fighting Vehicle, M3A3
@@ -1945,11 +1945,11 @@ USS Atlanta (CL-51)";
 us_cruiser_atlanta_class_atlanta_1;Atlanta;
 us_cruiser_atlanta_class_atlanta_2;Atlanta Class [CL];
 us_cruiser_juneau_class_shop;Juneau;
-us_cruiser_juneau_class_0;"<color=#87a4f5>Juneau Class Light Cruiser</color>
+us_cruiser_juneau_class_0;"<color=#87a4f5>Juneau Class Anti-Aircraft Light Cruiser</color>
 USS Juneau (CLAA-119)
 <color=#c0c0c0>1952 Refit</color>";
 us_cruiser_juneau_class_1;Juneau;
-us_cruiser_juneau_class_2;Juneau Class [CL];
+us_cruiser_juneau_class_2;Juneau Class [CLAA];
 us_cruiser_worcester_class_roanoke_shop;Roanoke;
 us_cruiser_worcester_class_roanoke_0;"<color=#87a4f5>Worcester Class Light Cruiser</color>
 USS Roanoke (CL-145)";
@@ -2119,7 +2119,7 @@ USS Alaska (CB-1)";
 us_battlecruiser_alaska_class_1;Alaska;
 us_battlecruiser_alaska_class_2;Alaska Class [CB];
 us_sub_dolphin_shop;Dolphin;
-us_sub_dolphin_0;"<color=#87a4f5>V-Boat</color>
+us_sub_dolphin_0;"<color=#87a4f5>Dolphin Class Submarine</color>
 USS Dolphin (SS-169)";
 us_sub_dolphin_1;Dolphin;
 us_sub_dolphin_2;V-Boat [DD];
@@ -17986,7 +17986,7 @@ shop/group/meteor4_group;Meteor F. 4/8;
 shop/group/firefly_group;Firefly;
 shop/group/seafire_group;Seafire;
 shop/group/sea_hawk_group;Sea Hawk/Venom;
-shop/group/fa_18a_raaf_group;╨F/A-18A;
+shop/group/fa_18a_raaf_group;╨AF/A-18A;
 shop/group/blenheim_group;Blenheim/Beaufort;
 shop/group/beaufighter_group;Beaufighter;
 shop/group/mosquito_group;Mosquito;

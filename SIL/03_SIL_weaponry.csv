@@ -688,7 +688,7 @@ weapons/ir_fakour_90/short;Fakūr-90
 weapons/ir_fakour_90;AIM-F90 Fakūr-90
 ;
 weapons/de_aim2000_iris_t/short;IRIS-T;
-weapons/de_aim2000_iris_t;Infra-Red Imaging System – Thrust Vector Controlled
+weapons/de_aim2000_iris_t;Lenkflugkörper IRIS-T
 weapons/sws_flz_lwf_63/short;Flz.Lwf. LL 63
 weapons/sws_flz_lwf_63;Flugzeug Lenkwaffe Luft-Luft 63 SIWA
 weapons/sws_flz_lwf_63_75/short;Flz.Lwf. LL 63/75
@@ -792,7 +792,7 @@ weapons/uk_redtop;Red Top
 weapons/uk_sraam/short;SRAAM
 weapons/uk_sraam;SRAAM “Taildog”
 weapons/uk_aim132_asraam/short;ASRAAM Block 2
-weapons/uk_aim132_asraam;Advanced Short Range Air to Air Missile Block 2
+weapons/uk_aim132_asraam;Guided Missile, Intercept, Aerial, K146A2, ASRAAM Block 2
 weapons/uk_skyflash_aim_7_dogfight/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado/short;Skyflash
@@ -996,13 +996,13 @@ weapons/us_aim_120c_5_ejection_default/short;AIM-120C-5
 weapons/us_aim_120c_5_ejection_default;Guided Missile, Intercept-Aerial, AIM-120C-5 AMRAAM
 weapons/us_aim_120d_default/short;AIM-120D-1
 weapons/us_aim_120d_default;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
-weapons/us_aim_120d_default_ejection/short;AIM-120D-1
-weapons/us_aim_120d_default_ejection;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
+weapons/us_aim_120d_ejection_default/short;AIM-120D-1
+weapons/us_aim_120d_ejection_default;Guided Missile, Intercept-Aerial, AIM-120D-1 AMRAAM
 ;
 weapons/de_x4_ruhrstahl/short;X-4
 weapons/de_x4_ruhrstahl;Ruhrstahl X-4
 weapons/de_aim2000_iris_t_default/short;IRIS-T
-weapons/de_aim2000_iris_t_default;Infra-Red Imaging System – Thrust Vector Controlled
+weapons/de_aim2000_iris_t_default;Lenkflugkörper IRIS-T
 weapons/sws_flz_lwf_63_80/short;Flz.Lwf. LL 63/80
 weapons/sws_flz_lwf_63_80;Flugzeug Lenkwaffe Luft-Luft 63/80 SIWA
 weapons/us_aim_120b_default_switzerland/short;Flz.Lwf. LL 97
@@ -1064,7 +1064,7 @@ weapons/uk_firestreak_default;Firestreak
 weapons/uk_sraam_default/short;SRAAM
 weapons/uk_sraam_default;SRAAM “Taildog”
 weapons/uk_aim132_asraam_default/short;ASRAAM Block 2
-weapons/uk_aim132_asraam_default;Advanced Short Range Air to Air Missile Block 2
+weapons/uk_aim132_asraam_default;Guided Missile, Intercept, Aerial, K146A2, ASRAAM Block 2
 weapons/uk_skyflash_aim_7_dogfight_default/short;Skyflash
 weapons/uk_skyflash_aim_7_dogfight_default;Skyflash 3000 PreTEMP
 weapons/uk_skyflash_aim_7_dogfight_tornado_default/short;Skyflash
@@ -1099,7 +1099,7 @@ weapons/cn_pl12_default/short;K/AKK12
 weapons/cn_pl12_default;K/AKK12 Air-to-Air Missile
 weapons/cn_pl12a_default/short;PL12AE
 weapons/cn_pl12a_default;Pī Lì 12AE Air-to-Air Missile
-weapons/cn_pl12a_ejection_default/short;
+weapons/cn_pl12a_ejection_default/short;PL12AE
 weapons/cn_pl12a_ejection_default;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_pl12a_foldable_ejection_default/short;PL12AE
 weapons/cn_pl12a_foldable_ejection_default;Pī Lì 12AE Air-to-Air Missile
@@ -1558,6 +1558,8 @@ weapons/cn_yj91_l_113/short;K/AKD91 (PRGS-6VP)
 weapons/cn_yj91_l_113;K/AKD91 Air-to-Surface Missile (PRGS-6VP)
 weapons/cn_yj91a/short;K/AKD91A
 weapons/cn_yj91a;K/AKD91A Air-to-Surface Missile
+weapons/cn_ld8/short;LD8B
+weapons/cn_ld8;Léidiàn 8B Air-to-Surface Missile
 weapons/cn_ld10/short;LD10
 weapons/cn_ld10;Léidiàn 10 Air-to-Surface Missile
 weapons/cn_ld10_ejection/short;LD10
@@ -1574,8 +1576,8 @@ weapons/fr_as37_c_band;AS.37 Martel (I Band)
 weapons/fr_as37_armat/short;AS.37 ARMAT
 weapons/fr_as37_armat;AS.37 Martel ARMAT
 ;
-weapons/is_delilah_arm/short;Delilah (ARM)
-weapons/is_delilah_arm;Delilah (ARM)
+weapons/is_delilah_arm/short;STAR-1
+weapons/is_delilah_arm;STAR-1
 ;
 ;
 ;

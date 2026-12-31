@@ -783,6 +783,8 @@ modification/swd_rb74;rb 74
 modification/swd_rb74/desc;Allows the mounting of rb 74 IR guided air-to-air missiles.
 modification/swd_rb74m;rb 74 (REMO)
 modification/swd_rb74m/desc;Allows the mounting of rb 74 (REMO) IR guided air-to-air missiles.
+modification/swd_rb98;rb 98
+modification/swd_rb98/desc;Allows the mounting of rb 98 IIR guided air-to-air missiles.
 modification/swd_rb99;rb 99
 modification/swd_rb99/desc;Allows the mounting of rb 99 ARH guided air-to-air missiles.
 ;

@@ -1586,6 +1586,8 @@ sensors/su_n_010m;"N010M Zhuk-M
 IRST: OEPS-29"
 sensors/su_n_010m_ols_ue;"N010M Zhuk-M
 IRST: OLS-UE"
+sensors/su_n_010me_ols_ue;"N010ME Zhuk-ME
+IRST: OLS-UE"
 sensors/su_n_010a;"N010AE Zhuk-AE
 IRST: OLS-UE"
 sensors/su_n_011m;"N011M Bars
@@ -1601,6 +1603,8 @@ IRST: OEPS-29E"
 sensors/su_n_025;N025 Almaz
 sensors/su_n_035e;"N035 Irbis
 IRST: OEPS-30"
+sensors/su_n_035e_ols_35;"N035 Irbis
+IRST: OLS-35"
 sensors/su_rn_01_arbalet;RN-01 Crossbow
 ;
 sensors/uk_ai_mk18;AI.18
