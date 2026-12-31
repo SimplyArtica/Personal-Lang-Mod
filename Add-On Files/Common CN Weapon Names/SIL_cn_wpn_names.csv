@@ -47,6 +47,10 @@ weapons/cn_pl10_default/short;PL10
 weapons/cn_pl10_default;Pī Lì 10 Air-to-Air Missile
 weapons/cn_pl12_default/short;PL12
 weapons/cn_pl12_default;Pī Lì 12 Air-to-Air Missile
+weapons/cn_pl12a_default/short;PL12AE
+weapons/cn_pl12a_default;Pī Lì 12AE Air-to-Air Missile
+weapons/cn_pl12a_ejection_default/short;PL12AE
+weapons/cn_pl12a_ejection_default;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_pl15_default/short;PL15
 weapons/cn_pl15_default;Pī Lì 15 Air-to-Air Missile
 

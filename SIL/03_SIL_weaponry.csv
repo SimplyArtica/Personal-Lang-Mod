@@ -1099,7 +1099,7 @@ weapons/cn_pl12_default/short;K/AKK12
 weapons/cn_pl12_default;K/AKK12 Air-to-Air Missile
 weapons/cn_pl12a_default/short;PL12AE
 weapons/cn_pl12a_default;Pī Lì 12AE Air-to-Air Missile
-weapons/cn_pl12a_ejection_default/short;
+weapons/cn_pl12a_ejection_default/short;PL12AE
 weapons/cn_pl12a_ejection_default;Pī Lì 12AE Air-to-Air Missile
 weapons/cn_pl12a_foldable_ejection_default/short;PL12AE
 weapons/cn_pl12a_foldable_ejection_default;Pī Lì 12AE Air-to-Air Missile
@@ -1558,6 +1558,8 @@ weapons/cn_yj91_l_113/short;K/AKD91 (PRGS-6VP)
 weapons/cn_yj91_l_113;K/AKD91 Air-to-Surface Missile (PRGS-6VP)
 weapons/cn_yj91a/short;K/AKD91A
 weapons/cn_yj91a;K/AKD91A Air-to-Surface Missile
+weapons/cn_ld8/short;LD8
+weapons/cn_ld8;Léidiàn 8 Air-to-Surface Missile
 weapons/cn_ld10/short;LD10
 weapons/cn_ld10;Léidiàn 10 Air-to-Surface Missile
 weapons/cn_ld10_ejection/short;LD10
@@ -1574,8 +1576,8 @@ weapons/fr_as37_c_band;AS.37 Martel (I Band)
 weapons/fr_as37_armat/short;AS.37 ARMAT
 weapons/fr_as37_armat;AS.37 Martel ARMAT
 ;
-weapons/is_delilah_arm/short;Delilah (ARM)
-weapons/is_delilah_arm;Delilah (ARM)
+weapons/is_delilah_arm/short;STAR-1
+weapons/is_delilah_arm;STAR-1
 ;
 ;
 ;
