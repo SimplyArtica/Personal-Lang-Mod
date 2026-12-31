@@ -18,6 +18,7 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- IRIS-T → Stat card changed to "Lenkflugkörper IRIS-T"
 	- ASRAAM Block 2 → Stat card changed to "Guided Missile, Intercept, Aerial, K146A2, ASRAAM Block 2"
 	- They aren't in game yet, but changed Delilah (ARM) to STAR-1.
+	- Added LD8 text, as it is being added to J35.
 
  
  - ### Fixes:
@@ -26,6 +27,11 @@ This document contains all the changes within the mod from version 2.1.0.0 onwar
 	- Fixed string related to default AIM-120D-1 on F-35s.
 	- Added missing strings for N035 on Su-35S, and N010ME on Indian MiG-29K.
 	- Fixed missing text for stock PL12AE "Ejection" (Stock PL12AE on several Chinese top tiers).
+
+
+ - ### Other:
+	
+	- Added new NCTR texts for various radars in Nuclear Escalation.
 
 
  - ### Add-On Files:
